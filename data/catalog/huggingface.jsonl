@@ -38,6 +38,9 @@
 {"id":"hy-mt2-1-8b","name":"Hy-MT2-1.8B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy-MT2-1.8B","params_b":2.04,"license":"apache-2.0"}
 {"id":"hy-mt2-30b-a3b","name":"Hy-MT2-30B-A3B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy-MT2-30B-A3B","params_b":30.06,"license":"apache-2.0"}
 {"id":"hy-mt2-7b","name":"Hy-MT2-7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy-MT2-7B","params_b":8.03,"license":"apache-2.0"}
+{"id":"hy-mt3-1-8b","name":"Hy-MT3-1.8B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy-MT3-1.8B","params_b":1.79,"license":"apache-2.0"}
+{"id":"hy-mt3-30b-a3b","name":"Hy-MT3-30B-A3B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy-MT3-30B-A3B","params_b":30.06,"license":"apache-2.0"}
+{"id":"hy-mt3-7b","name":"Hy-MT3-7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy-MT3-7B","params_b":7.5,"license":"apache-2.0"}
 {"id":"hy4","name":"Hy4","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy4","params_b":774.43,"license":"tencent-hy-license"}
 {"id":"hy4-flash","name":"Hy4 flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/tencent/Hy4-flash","license":"tencent-hy-license"}
 {"id":"inkling-2-mini","name":"Inkling 2 Mini","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/thinkingmachines/Inkling-2-Mini","license":"apache-2.0"}
@@ -79,6 +82,7 @@
 {"id":"minicpm5-1b","name":"MiniCPM5-1B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openbmb/MiniCPM5-1B","params_b":1.08,"license":"apache-2.0"}
 {"id":"minimax-m3-1-flash","name":"MiniMax M3.1 Flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash","license":"minimax-community"}
 {"id":"minotaur-13b-fixed","name":"Minotaur 13B (fixed)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openaccess-ai-collective/minotaur-13b-fixed","license":"apache-2.0"}
+{"id":"moondream3-1-9b-a2b","name":"Moondream 3.1","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/moondream/moondream3.1-9B-A2B","params_b":9.27,"license":"moondream-model-license-1.0"}
 {"id":"mythomax-l2-13b","name":"MythoMax L2 13B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/Gryphe/MythoMax-L2-13b","license":"other"}
 {"id":"nemotron-3-5-content-safety","name":"Nemotron 3.5 Content Safety","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety","params_b":4.3,"license":"openmdw-license-agreement"}
 {"id":"nemotron-3-content-safety","name":"Nemotron 3 Content Safety","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/nvidia/Nemotron-3-Content-Safety","params_b":4.3,"license":"nvidia-nemotron-open-model-license"}
@@ -126,6 +130,7 @@
 {"id":"tiny-aya-water","name":"Tiny Aya Water","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/CohereLabs/tiny-aya-water","params_b":3.35,"license":"cc-by-nc-4.0"}
 {"id":"trinity-nano-preview","name":"Trinity Nano Preview","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/arcee-ai/Trinity-Nano-Preview","params_b":6.12,"license":"openmdw-1.1"}
 {"id":"trurl-2-13b-academic","name":"Trurl 2 13B Academic","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/Voicelab/trurl-2-13b-academic"}
+{"id":"ui-tars-1-5-7b","name":"UI-TARS 1.5 7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B","params_b":8.29,"license":"apache-2.0"}
 {"id":"unslopnemo-12b","name":"UnslopNemo 12B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/TheDrummer/UnslopNemo-12B-v4.1","params_b":12.25}
 {"id":"vicuna-13b-v1-3","name":"Vicuna 13B v1.3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-13b-v1.3"}
 {"id":"vicuna-7b-v1-3","name":"Vicuna 7B v1.3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-7b-v1.3"}

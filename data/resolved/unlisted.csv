@@ -480,7 +480,6 @@ trae,TRAE,swe-bench,1
 trae-plus-claude-sonnet-4-plus-opus-4-plus-sonnet-3-7-plus-gemini-2-5-pro,TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro,swe-bench,1
 trae-plus-doubao-seed-code,TRAE + Doubao-Seed-Code,swe-bench,1
 ugaiforge,ugaiforge,swe-bench,1
-ui-tars-1-5-7b,ui-tars-1.5-7b,kagi,4
 universal-3-5-pro,universal-3-5-pro,vals,5
 universal-language-model,universal-language-model,vals,4
 valkyrie-49b-v1,valkyrie-49b-v1,kagi,4

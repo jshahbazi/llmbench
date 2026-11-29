@@ -2063,7 +2063,7 @@ kagi,arcee-ai/maestro-reasoning,maestro-reasoning,unlisted,
 kagi,arcee-ai/spotlight,spotlight,unlisted,
 kagi,arcee-ai/virtuoso-large,virtuoso-large,unlisted,
 kagi,baidu/ernie-4.5-300b-a47b,ernie-4-5-300b-a47b,exact,
-kagi,bytedance/ui-tars-1.5-7b,ui-tars-1-5-7b,unlisted,
+kagi,bytedance/ui-tars-1.5-7b,ui-tars-1-5-7b,exact,
 kagi,chatgpt-4o (points to gpt 5.3),chatgpt-4o-latest-20250326,variant,other:points to gpt 5.3
 kagi,claude-3-haiku,claude-3-haiku-20240307,exact,
 kagi,claude-4-5-opus,claude-opus-4-5,exact,

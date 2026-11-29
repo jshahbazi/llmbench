@@ -750,7 +750,7 @@
  },
  {
   "id": "humanitys-last-exam",
-  "label": "Humanity's Last Exam",
+  "label": "Humanity’s Last Exam",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1009,7 +1009,7 @@
  },
  {
   "id": "mls-bench-lite",
-  "label": "MLS-Bench-Lite",
+  "label": "MLS Bench Lite",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1422,7 +1422,7 @@
  },
  {
   "id": "swe-bench-pro",
-  "label": "SWE-Bench Pro",
+  "label": "SWE Bench Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1471,7 +1471,7 @@
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE-Marathon 1.1",
+  "label": "SWE Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1520,14 +1520,14 @@
  },
  {
   "id": "terminal-bench/v2",
-  "label": "Terminal Bench 2.0",
+  "label": "Terminal-Bench 2.0",
   "direction": "higher",
   "unit": "percent",
   "headline": true
  },
  {
   "id": "terminal-bench/v2.1",
-  "label": "Terminal-Bench 2.1",
+  "label": "Terminal Bench 2.1",
   "direction": "higher",
   "unit": "percent",
   "headline": true
