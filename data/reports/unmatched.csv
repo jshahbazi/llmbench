@@ -125,6 +125,7 @@ vals,decision/joey-1,joey-1,1,8,
 vals,decision/mammoth-1,mammoth-1,1,8,
 vals,decision/microsoft-decision-1,microsoft-decision-1,1,8,
 vals,decision/microsoft-decision-1.1,microsoft-decision-1-1,1,8,
+vals,decision/qwen-decision-model,qwen-decision-model,1,8,
 vals,decision/solar-decide,solar-decide,1,8,
 vals,decision/solar-decide-flash,solar-decide-flash,1,8,
 vals,decision/tev1-4b-experimental,tev1-4b,1,8,
@@ -333,6 +334,7 @@ swe-bench,SWE-Llama,swe-llama,3,3,
 vals,anthropic/claude-sonnet-4-6-claude-code,claude-sonnet-4-6-claude-code,1,3,claude-sonnet-4-6 claude-sonnet-4-20250514 claude
 vals,logicalintelligence/alephprover,alephprover,1,3,
 vectara-hhem,antgroup/finixs132b,finixs132b,1,3,
+vectara-hhem,mistralai/mistral-small-2603,mistral-small-2603,1,3,mistral-small-2402 mistral-small-2409 mistral-small-3
 vectara-hhem,xai-org/grok-4-fast-non-reasoning,grok-4-fast-non-reasoning,1,3,grok-4-fast grok-4-0709 grok-4-1-fast-non-reasoning
 arena,nvila-internal-15b-v1,nvila-internal-15b-v1,1,2,
 elimination-game,Claude 3.7 Sonnet Thinking 16K,claude-3-7-sonnet-thinking-16k,1,2,claude-3-7-sonnet-20250219 claude

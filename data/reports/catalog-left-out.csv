@@ -34,6 +34,7 @@ models-dev,qwen3-8-max-preview,Qwen3.8 Max Preview,Alibaba,2026-07-19,qwen3-8-2-
 models-dev,qwen3-max,Qwen3 Max,Alibaba,2025-09-23,qwen3-max-2025-09-23 qwen3-max-2026-01-23 qwen3-max-preview
 models-dev,qwen4-max,Qwen4 Max,Alibaba,2026-11-16,qwen4-max-preview qwen-max-2024-09-19 qwen-max-2025-01-25
 models-dev,seed-2-1-pro,Seed 2.1 Pro,bytedance-seed,2026-06-23,seed-2-1-pro-preview seed-2-0-pro
+models-dev,step-5,Step 5,StepFun (China),2026-11-30,step-5-preview step-2 step-3
 epoch-models,amazon-nova-lite,Amazon Nova Lite,Amazon,2024-12,
 epoch-models,amazon-nova-micro,Amazon Nova Micro,Amazon,2024-12,
 epoch-models,amazon-nova-premier,Amazon Nova Premier,Amazon,2025-04,

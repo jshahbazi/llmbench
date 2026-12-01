@@ -1783,6 +1783,7 @@ epoch,gpt-6-sol_max,gpt-6-sol,variant,effort:max
 epoch,gpt-6.1-sol_max,gpt-6-1-sol,variant,effort:max
 epoch,gpt-6.1-terra_max,gpt-6-1-terra,variant,effort:max
 epoch,gpt-6.2-astra_max,gpt-6-2-astra,variant,effort:max
+epoch,gpt-6.2-sol_max,gpt-6-2-sol,variant,effort:max
 epoch,gpt-oss-120b,gpt-oss-120b,exact,
 epoch,gpt-oss-120b_high,gpt-oss-120b,variant,effort:high
 epoch,gpt-oss-120b_medium,gpt-oss-120b,variant,effort:medium
@@ -3124,6 +3125,7 @@ matharena,Gemini 4 Argon (high),gemini-4-argon,variant,effort:high
 matharena,Gemini 4 Carbon (high),gemini-4-carbon,variant,effort:high
 matharena,Gemini 4 Carbon (low),gemini-4-carbon,variant,effort:low
 matharena,Gemini 4 Hydrogen (low),gemini-4-hydrogen,variant,effort:low
+matharena,Gemini 4 Neon (high),gemini-4-neon,variant,effort:high
 matharena,Gemini Deep Think 3 (12/25),gemini-deep-think-3,unlisted,other:12/25
 matharena,Gemini IMO Deep Think,gemini-imo-deep-think,unlisted,
 matharena,Gemma 4 26B A4B (off),gemma-4-26b-a4b,variant,other:off
@@ -4308,6 +4310,7 @@ vals,decision/mammoth-1,mammoth-1,unlisted,
 vals,decision/mercury-decide,mercury-decide,exact,
 vals,decision/microsoft-decision-1,microsoft-decision-1,unlisted,
 vals,decision/microsoft-decision-1.1,microsoft-decision-1-1,unlisted,
+vals,decision/qwen-decision-model,qwen-decision-model,unlisted,
 vals,decision/solar-decide,solar-decide,unlisted,
 vals,decision/solar-decide-flash,solar-decide-flash,unlisted,
 vals,decision/tev1-4b-experimental,tev1-4b,unlisted,stage:exp
@@ -4595,6 +4598,7 @@ vectara-hhem,mistralai/mistral-3-large-2512,mistral-large-3,alias,
 vectara-hhem,mistralai/mistral-large-2411,mistral-large-2,alias,
 vectara-hhem,mistralai/mistral-medium-2508,mistral-medium-3-1,alias,
 vectara-hhem,mistralai/mistral-small-2501,mistral-small-3,alias,
+vectara-hhem,mistralai/mistral-small-2603,mistral-small-2603,unlisted,snapshot:2603
 vectara-hhem,moonshotai/Kimi-K2-Instruct,kimi-k2,exact,
 vectara-hhem,moonshotai/Kimi-K2-Instruct-0905,kimi-k2-0905,exact,
 vectara-hhem,moonshotai/Kimi-K2.5,kimi-k2-5,exact,
@@ -4633,6 +4637,8 @@ vectara-hhem,qwen/qwen3.5-27b,qwen3-5-27b,exact,
 vectara-hhem,qwen/qwen3.5-35b-a3b,qwen3-5-35b-a3b,exact,
 vectara-hhem,qwen/qwen3.5-flash-2026-02-23,qwen3-5-flash,variant,snapshot:2026-02-23
 vectara-hhem,qwen/qwen3.5-plus-2026-02-15,qwen3-5-plus,variant,snapshot:2026-02-15
+vectara-hhem,qwen/qwen3.6-27b,qwen3-6-27b,exact,
+vectara-hhem,qwen/qwen3.8-flash,qwen3-8-flash,exact,
 vectara-hhem,snowflake/snowflake-arctic-instruct,snowflake-arctic-instruct,exact,
 vectara-hhem,xai-org/grok-3,grok-3-beta,variant,
 vectara-hhem,xai-org/grok-4-1-fast-non-reasoning,grok-4-1-fast-non-reasoning,exact,

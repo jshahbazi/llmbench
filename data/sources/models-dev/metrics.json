@@ -750,7 +750,7 @@
  },
  {
   "id": "humanitys-last-exam",
-  "label": "Humanity’s Last Exam",
+  "label": "Humanity's Last Exam",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1422,7 +1422,7 @@
  },
  {
   "id": "swe-bench-pro",
-  "label": "SWE Bench Pro",
+  "label": "SWE-Bench Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1464,7 +1464,7 @@
  },
  {
   "id": "swe-marathon",
-  "label": "SWE Marathon",
+  "label": "SWE-Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1527,7 +1527,7 @@
  },
  {
   "id": "terminal-bench/v2.1",
-  "label": "Terminal Bench 2.1",
+  "label": "Terminal-Bench 2.1",
   "direction": "higher",
   "unit": "percent",
   "headline": true

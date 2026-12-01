@@ -16,3 +16,12 @@
 {"t":"2026-11-25T08:46:26Z","key":"moonshotai/Kimi-K2-Instruct","model":"moonshotai/Kimi-K2-Instruct","metric":"Hallucination Rate","op":"add","to":"13.9 %","rev":"fc55a656b3824ed37a18cda44e4b4e6cc98bb9da"}
 {"t":"2026-11-25T08:46:26Z","key":"moonshotai/Kimi-K2-Instruct","model":"moonshotai/Kimi-K2-Instruct","metric":"Factual Consistency Rate","op":"add","to":"86.1 %","rev":"fc55a656b3824ed37a18cda44e4b4e6cc98bb9da"}
 {"t":"2026-11-25T08:46:26Z","key":"moonshotai/Kimi-K2-Instruct","model":"moonshotai/Kimi-K2-Instruct","metric":"Answer Rate","op":"add","to":"97.0 %","rev":"fc55a656b3824ed37a18cda44e4b4e6cc98bb9da"}
+{"t":"2026-12-01T02:29:28Z","key":"mistralai/mistral-small-2603","model":"mistralai/mistral-small-2603","metric":"Hallucination Rate","op":"add","to":"9.5 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"mistralai/mistral-small-2603","model":"mistralai/mistral-small-2603","metric":"Factual Consistency Rate","op":"add","to":"90.5 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"mistralai/mistral-small-2603","model":"mistralai/mistral-small-2603","metric":"Answer Rate","op":"add","to":"85.8 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"qwen/qwen3.6-27b","model":"qwen/qwen3.6-27b","metric":"Hallucination Rate","op":"add","to":"9.9 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"qwen/qwen3.6-27b","model":"qwen/qwen3.6-27b","metric":"Factual Consistency Rate","op":"add","to":"90.1 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"qwen/qwen3.6-27b","model":"qwen/qwen3.6-27b","metric":"Answer Rate","op":"add","to":"99.8 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"qwen/qwen3.8-flash","model":"qwen/qwen3.8-flash","metric":"Hallucination Rate","op":"add","to":"13.3 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"qwen/qwen3.8-flash","model":"qwen/qwen3.8-flash","metric":"Factual Consistency Rate","op":"add","to":"86.7 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}
+{"t":"2026-12-01T02:29:28Z","key":"qwen/qwen3.8-flash","model":"qwen/qwen3.8-flash","metric":"Answer Rate","op":"add","to":"99.9 %","rev":"b127d29eb3aaae4e3686e20345af9850dcd678d1"}

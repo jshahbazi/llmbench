@@ -781,3 +781,15 @@
 {"t":"2026-11-28T07:59:13Z","key":"eci|RedPajama-INCITE-7B-Base","model":"RedPajama-INCITE-7B-Base","metric":"eci","op":"change","from":"57.7","to":"58.47"}
 {"t":"2026-11-28T07:59:13Z","key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","metric":"eci","op":"change","from":"55.52","to":"56.37"}
 {"t":"2026-11-28T07:59:13Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"48.88","to":"49.94"}
+{"t":"2026-12-01T02:29:28Z","key":"gpqa_diamond|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"gpqa_diamond","op":"add","to":"0.9621212121212122"}
+{"t":"2026-12-01T02:29:28Z","key":"frontiermath_tiers_1_3_v2|muse-ember-1.0_max","model":"muse-ember-1.0_max","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.7263157894736842"}
+{"t":"2026-12-01T02:29:28Z","key":"frontiermath_tiers_1_3_v2|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.9263157894736842"}
+{"t":"2026-12-01T02:29:28Z","key":"frontiermath_tier_4_v2|muse-ember-1.0_max","model":"muse-ember-1.0_max","metric":"frontiermath_tier_4_v2","op":"add","to":"0.43902439024390244"}
+{"t":"2026-12-01T02:29:28Z","key":"frontiermath_tier_4_v2|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"frontiermath_tier_4_v2","op":"add","to":"0.9512195121951219"}
+{"t":"2026-12-01T02:29:28Z","key":"otis_mock_aime_2024_2025|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"otis_mock_aime_2024_2025","op":"add","to":"1.0"}
+{"t":"2026-12-01T02:29:28Z","key":"simpleqa_verified|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"simpleqa_verified","op":"add","to":"0.708"}
+{"t":"2026-12-01T02:29:28Z","key":"chess_puzzles|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"chess_puzzles","op":"add","to":"0.78"}
+{"t":"2026-12-01T02:29:28Z","key":"mystery_game_puzzles|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"mystery_game_puzzles","op":"add","to":"0.93"}
+{"t":"2026-12-01T02:29:28Z","key":"mirrorcode|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"mirrorcode","op":"add","to":"0.7"}
+{"t":"2026-12-01T02:29:28Z","key":"furniture_assembly|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"furniture_assembly","op":"add","to":"0.9083333333333333"}
+{"t":"2026-12-01T02:29:28Z","key":"spireclimb|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"spireclimb","op":"add","to":"0.19833333333333333"}

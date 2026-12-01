@@ -1,8 +1,8 @@
 {
-  "upstream_revision": "fc55a656b3824ed37a18cda44e4b4e6cc98bb9da",
-  "upstream_revision_date": "2026-11-24T18:24:26Z",
-  "payload_hash": "c059e783c6a8543c16abebf29fbb5ffb695e1b0aeb90cc94708601bdc7fea165",
-  "row_count": 117,
+  "upstream_revision": "b127d29eb3aaae4e3686e20345af9850dcd678d1",
+  "upstream_revision_date": "2026-11-30T23:56:24Z",
+  "payload_hash": "14fbdfc6e0045345e71d43ce87b6c96f3320f291431f1cbc105ac8934662b002",
+  "row_count": 120,
   "baseline_at": "2026-11-13T02:50:01Z",
-  "changed_at": "2026-11-25T08:46:26Z"
+  "changed_at": "2026-12-01T02:29:28Z"
 }

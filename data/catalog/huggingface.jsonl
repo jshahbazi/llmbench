@@ -17,6 +17,7 @@
 {"id":"command-a-reasoning-08-2025","name":"Command A Reasoning (08-2025)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/CohereLabs/command-a-reasoning-08-2025","params_b":111.06,"license":"cc-by-nc-4.0"}
 {"id":"command-a-vision-07-2025","name":"Command A Vision (07-2025)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/CohereLabs/command-a-vision-07-2025","params_b":111.87,"license":"cc-by-nc-4.0"}
 {"id":"cydonia-24b-v4-1","name":"Cydonia 24B V4.1","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/TheDrummer/Cydonia-24B-v4.1","params_b":23.57}
+{"id":"daisyrose-27b","name":"DaisyRose-27B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/RadixArk/DaisyRose-27B","params_b":27.78,"license":"apache-2.0"}
 {"id":"deepseek-ocr-2","name":"DeepSeek OCR 2","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/deepseek-ai/DeepSeek-OCR-2","params_b":3.39,"license":"apache-2.0"}
 {"id":"deepseek-v4-1-flash-1017","name":"DeepSeek V4.1 Flash 1017","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017","license":"mit"}
 {"id":"devstral-small-2507","name":"Devstral Small","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/mistralai/Devstral-Small-2507","params_b":23.57,"license":"apache-2.0"}
@@ -95,6 +96,7 @@
 {"id":"north-mini-code-1-0","name":"North Mini Code","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/CohereLabs/North-Mini-Code-1.0","params_b":30.48,"license":"apache-2.0"}
 {"id":"nous-hermes-13b","name":"Nous-Hermes-13b","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/NousResearch/Nous-Hermes-13b","license":"gpl"}
 {"id":"oasst-pythia-12b-sft-v8-7k-steps","name":"OpenAssistant Pythia 12B SFT v8 (7k steps)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/OpenAssistant/pythia-12b-sft-v8-7k-steps","license":"apache-2.0"}
+{"id":"olala-mini-7a1b","name":"Olala mini 7A1B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B","params_b":6.77,"license":"apache-2.0"}
 {"id":"olmocr-2-7b","name":"olmOCR 2 7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/allenai/olmOCR-2-7B-1025","params_b":8.29,"license":"apache-2.0"}
 {"id":"open-llama-3b-v2","name":"OpenLLaMA 3B v2","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openlm-research/open_llama_3b_v2","license":"apache-2.0"}
 {"id":"open-llama-7b-v2","name":"OpenLLaMA 7B v2","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openlm-research/open_llama_7b_v2","license":"apache-2.0"}
