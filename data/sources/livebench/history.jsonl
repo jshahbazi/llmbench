@@ -65,3 +65,12 @@
 {"t":"2026-11-24T10:02:31Z","key":"v2/2026-11-06/inkling-2-small","model":"inkling-2-small","metric":"v2/2026-11-06/design","op":"add","to":65.7,"rev":"static/js/main.099aad9b.js?v=1795479051"}
 {"t":"2026-11-24T10:02:31Z","key":"v2/2026-11-06/inkling-2-small","model":"inkling-2-small","metric":"v2/2026-11-06/overall","op":"add","to":62.822,"rev":"static/js/main.099aad9b.js?v=1795479051"}
 {"t":"2026-11-24T10:02:31Z","key":"v2/2026-11-06/inkling-2-small","model":"inkling-2-small","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.1851,"rev":"static/js/main.099aad9b.js?v=1795479051"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/long_agentic","op":"add","to":43.9,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/reasoning","op":"add","to":87.7,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/coding","op":"add","to":84.4,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/browser","op":"add","to":0,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/data_analysis","op":"add","to":79.1,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/research","op":"add","to":81.7,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/design","op":"add","to":70.2,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/overall","op":"add","to":63.133,"rev":"static/js/main.539d14c6.js?v=1796176237"}
+{"t":"2026-12-02T02:55:54Z","key":"v2/2026-11-06/ergo-1.0","model":"ergo-1.0","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.4267,"rev":"static/js/main.539d14c6.js?v=1796176237"}

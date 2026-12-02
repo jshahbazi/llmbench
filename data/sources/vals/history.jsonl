@@ -1626,3 +1626,11 @@
 {"t":"2026-12-01T02:29:28Z","key":"claimbench/decision/qwen-decision-model","model":"decision/qwen-decision-model","metric":"claimbench/non-supporting-citation","op":"add","to":99.488,"rev":"vals:63:98f3f37599927204"}
 {"t":"2026-12-01T02:29:28Z","key":"claimbench/decision/qwen-decision-model","model":"decision/qwen-decision-model","metric":"claimbench/numeric-discrepancy","op":"add","to":99.491,"rev":"vals:63:98f3f37599927204"}
 {"t":"2026-12-01T02:29:28Z","key":"claimbench/decision/qwen-decision-model","model":"decision/qwen-decision-model","metric":"claimbench/subtle-contradiction","op":"add","to":93.112,"rev":"vals:63:98f3f37599927204"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/overall","op":"add","to":99.847,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/cost_per_test","op":"add","to":0.000212,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/latency","op":"add","to":0.42,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/direct-support","op":"add","to":100,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/missing-evidence","op":"add","to":100,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/non-supporting-citation","op":"add","to":99.744,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/numeric-discrepancy","op":"add","to":100,"rev":"vals:63:e16eb0dca5005ca8"}
+{"t":"2026-12-02T02:55:54Z","key":"claimbench/decision/d1.3-ultra","model":"decision/d1.3-ultra","metric":"claimbench/subtle-contradiction","op":"add","to":99.49,"rev":"vals:63:e16eb0dca5005ca8"}

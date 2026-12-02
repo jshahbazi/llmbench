@@ -793,3 +793,13 @@
 {"t":"2026-12-01T02:29:28Z","key":"mirrorcode|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"mirrorcode","op":"add","to":"0.7"}
 {"t":"2026-12-01T02:29:28Z","key":"furniture_assembly|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"furniture_assembly","op":"add","to":"0.9083333333333333"}
 {"t":"2026-12-01T02:29:28Z","key":"spireclimb|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"spireclimb","op":"add","to":"0.19833333333333333"}
+{"t":"2026-12-02T02:55:54Z","key":"gpqa_diamond|seed-1.8_high","model":"seed-1.8_high","metric":"gpqa_diamond","op":"add","to":"0.8106060606060606"}
+{"t":"2026-12-02T02:55:54Z","key":"frontiermath_tiers_1_3_v2|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.4105263157894737"}
+{"t":"2026-12-02T02:55:54Z","key":"frontiermath_tier_4_v2|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"frontiermath_tier_4_v2","op":"add","to":"0.0975609756097561"}
+{"t":"2026-12-02T02:55:54Z","key":"otis_mock_aime_2024_2025|seed-1.8_high","model":"seed-1.8_high","metric":"otis_mock_aime_2024_2025","op":"add","to":"0.8472222222222222"}
+{"t":"2026-12-02T02:55:54Z","key":"simpleqa_verified|seed-1.8_high","model":"seed-1.8_high","metric":"simpleqa_verified","op":"add","to":"0.208"}
+{"t":"2026-12-02T02:55:54Z","key":"chess_puzzles|seed-1.8_high","model":"seed-1.8_high","metric":"chess_puzzles","op":"add","to":"0.21"}
+{"t":"2026-12-02T02:55:54Z","key":"ebr_bench|gpt-6.2-sol_max","model":"gpt-6.2-sol_max","metric":"ebr_bench","op":"add","to":"0.6761904761904762"}
+{"t":"2026-12-02T02:55:54Z","key":"mirrorcode|qwen3.7-max","model":"qwen3.7-max","metric":"mirrorcode","op":"add","to":"0.1111111111111111"}
+{"t":"2026-12-02T02:55:54Z","key":"furniture_assembly|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"furniture_assembly","op":"add","to":"0.175"}
+{"t":"2026-12-02T02:55:54Z","key":"mirrorcode|kimi-k3_max","model":"kimi-k3_max","metric":"mirrorcode","op":"remove","from":"0.5444444444444444"}

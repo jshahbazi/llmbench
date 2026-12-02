@@ -631,7 +631,7 @@
  },
  {
   "id": "gdp-pdf",
-  "label": "GDP.PDF",
+  "label": "GDP.pdf",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1009,7 +1009,7 @@
  },
  {
   "id": "mls-bench-lite",
-  "label": "MLS Bench Lite",
+  "label": "MLS-Bench-Lite",
   "direction": "higher",
   "unit": "percent",
   "headline": true
