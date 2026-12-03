@@ -1,3 +1,4 @@
+{"key":"Amazon Ergo 1.0 (high)","model":"Amazon Ergo 1.0 (high)","scores":{"Score %":"75.2"},"extra":{"#Puzzles":"940"}}
 {"key":"Arcee Trinity Large Thinking","model":"Arcee Trinity Large Thinking","scores":{"Score %":"16.5"},"extra":{"#Puzzles":"940"}}
 {"key":"Baidu Ernie 5.0","model":"Baidu Ernie 5.0","scores":{"Score %":"10.3"},"extra":{"#Puzzles":"940"}}
 {"key":"Baidu Ernie 5.1","model":"Baidu Ernie 5.1","scores":{"Score %":"23.4"},"extra":{"#Puzzles":"940"}}
@@ -134,6 +135,7 @@
 {"key":"Qwen3.8-27B","model":"Qwen3.8-27B","scores":{"Score %":"54.5"},"extra":{"#Puzzles":"940"}}
 {"key":"Step 3.5 Flash","model":"Step 3.5 Flash","scores":{"Score %":"28.4"},"extra":{"#Puzzles":"940"}}
 {"key":"Step 3.7 Flash (high reasoning)","model":"Step 3.7 Flash (high reasoning)","scores":{"Score %":"39.7"},"extra":{"#Puzzles":"940"}}
+{"key":"Step 5 (high reasoning)","model":"Step 5 (high reasoning)","scores":{"Score %":"42.0"},"extra":{"#Puzzles":"940"}}
 {"key":"Step 5 Preview (high reasoning)","model":"Step 5 Preview (high reasoning)","scores":{"Score %":"76.6"},"extra":{"#Puzzles":"940"}}
 {"key":"Tencent Hy3 (high)","model":"Tencent Hy3 (high)","scores":{"Score %":"41.2"},"extra":{"#Puzzles":"940"}}
 {"key":"Tencent Hy3 (non-thinking)","model":"Tencent Hy3 (non-thinking)","scores":{"Score %":"6.9"},"extra":{"#Puzzles":"940"}}

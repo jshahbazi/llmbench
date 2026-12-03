@@ -30,7 +30,7 @@ chatgpt-4o-latest-2025-02-15,chatgpt-4o-latest (2025-02-15),aider-polyglot,3
 chatgpt-4o-latest-2025-03-29,chatgpt-4o-latest (2025-03-29),aider-polyglot,3
 chatgpt-4o-latest-2025-04-25,chatgpt-4o-latest (2025-04-25),eqbench3,2
 chirp-3,chirp_3,vals,5
-classify-1,classify-1,vals,8
+classify-1,classify-1,vals,11
 claude-3-5-sonnet,Claude 3.5 Sonnet,epoch matharena creative-writing-longform llm-chess,12
 claude-3-5-sonnet-v2,claude-3-5-sonnet-v2,llm-chess,4
 claude-3-7-sonnet-thinking-10000,claude-3-7-sonnet_thinking_10000,llm-chess,4
@@ -68,7 +68,7 @@ claude-sonnet-4-thinking-16k,Claude Sonnet 4 Thinking 16K,elimination-game step-
 claude-sonnet-5-range,claude-sonnet-5-range,vals,5
 clef,clef,vals,11
 clef-flash,clef-flash,vals,8
-clef-omni,clef-omni,vals,8
+clef-omni,clef-omni,vals,11
 cobalt-c-high-1p00,cobalt-c-high-1p00,vals,185
 codart-ai,Codart AI,swe-bench,1
 codefuse-aais,CodeFuse-AAIS,swe-bench,1
@@ -94,7 +94,7 @@ cypher-alpha,cypher-alpha,creative-writing-v3,4
 d1,d1,vals,8
 d1-2,d1.2,vals,11
 d1-2-ultra,d1.2-ultra,vals,11
-d1-3-ultra,d1.3-ultra,vals,8
+d1-3-ultra,d1.3-ultra,vals,11
 d1-ultra,d1-ultra,vals,8
 darkest-muse-v1,Darkest-muse-v1,creative-writing-v3,4
 dars-agent,DARS Agent,swe-bench,1
@@ -399,7 +399,7 @@ qwen-3-235b-a22b-25-07-think,Qwen 3 235B A22B 25-07 Think,confabulations,3
 qwen-3-5-397b,qwen-3-5-397b,kagi,4
 qwen-3-coder,qwen-3-coder,kagi,4
 qwen-3-max-thinking,Qwen 3 Max Thinking,nyt-connections elimination-game step-game mmlu-pro,5
-qwen-decision-model,qwen-decision-model,vals,8
+qwen-decision-model,qwen-decision-model,vals,11
 qwen-max,qwen-max,llm-chess,4
 qwen-plus,qwen-plus,llm-chess,4
 qwen-plus-2025-04-28,qwen-plus (2025-04-28),epoch,1

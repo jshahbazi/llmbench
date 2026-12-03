@@ -1464,14 +1464,14 @@
  },
  {
   "id": "swe-marathon",
-  "label": "SWE-Marathon",
+  "label": "SWE Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE Marathon 1.1",
+  "label": "SWE-Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1569,7 +1569,7 @@
  },
  {
   "id": "toolathlon-verified",
-  "label": "Toolathlon-Verified",
+  "label": "Toolathlon Verified",
   "direction": "higher",
   "unit": "percent",
   "headline": true

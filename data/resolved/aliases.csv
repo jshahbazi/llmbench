@@ -796,7 +796,9 @@ cais,gpt-5.6-luna-high,gpt-5-6-luna,exact,
 cais,gpt-5.6-sol-high,gpt-5-6-sol,exact,
 cais,gpt-5.6-terra-high,gpt-5-6-terra,exact,
 cais,gpt-6-astra-high,gpt-6-astra,exact,
+cais,gpt-6-luna-high,gpt-6-luna,exact,
 cais,gpt-6.1-sol-high,gpt-6-1-sol,exact,
+cais,gpt-6.1-terra-high,gpt-6-1-terra,exact,
 cais,gpt-6.2-astra-high,gpt-6-2-astra,exact,
 cais,gpt-6.2-sol-high,gpt-6-2-sol,exact,
 cais,grok-4,grok-4-0709,variant,
@@ -1299,6 +1301,7 @@ epoch,DeepSeek-V3.2-Exp,deepseek-v3-2-exp,exact,
 epoch,DeepSeek-V4-Flash,deepseek-v4-flash,variant,
 epoch,DeepSeek-V4-Pro,deepseek-v4-pro,variant,
 epoch,Dolly 2.0-12b,dolly-2-0-12b,exact,
+epoch,Doubao Seed 1.8,doubao-seed-1-8,exact,
 epoch,Eurus-2-7B-PRIME,eurus-2-7b-prime,exact,
 epoch,Falcon 2 11B,falcon2-11b,exact,
 epoch,Falcon-180B,falcon-180b,exact,
@@ -1927,6 +1930,7 @@ epoch,qwen3.7-max,qwen3-7-max,exact,
 epoch,qwen3.7-max_none,qwen3-7-max,variant,effort:none
 epoch,qwen3.7-plus,qwen3-7-plus,exact,
 epoch,qwen3.7-plus_none,qwen3-7-plus,exact,
+epoch,qwen3.8-27b_xhigh,qwen3-8-27b,variant,effort:xhigh
 epoch,qwen3.8-max-0902_xhigh,qwen3-8-max-0902,variant,effort:xhigh
 epoch,qwen3.8-max_xhigh,qwen3-8-2-4t-a95b,variant,effort:xhigh
 epoch,qwen4-max_xhigh,qwen4-max-preview,variant,effort:xhigh
@@ -2547,6 +2551,7 @@ livebench,glm-5.1,glm-5-1,link,
 livebench,glm-5.2,glm-5-2,link,
 livebench,glm-5.3,glm-5-3,link,
 livebench,glm-5.3-flash,glm-5-3-flash,link,
+livebench,glm-5.4,glm-5-4,exact,
 livebench,glm-5v-turbo,glm-5v-turbo,exact,
 livebench,gpt-3.5-turbo-0125,gpt-3-5-turbo-0125,exact,
 livebench,gpt-4-0125-preview,gpt-4-0125-preview,exact,
@@ -3557,6 +3562,7 @@ models-dev,zhipuai/glm-4.7-flash,glm-4-7-flash,exact,
 models-dev,zhipuai/glm-5.2,glm-5-2,exact,
 models-dev,zhipuai/glm-5.3,glm-5-3,exact,
 models-dev,zhipuai/glm-5.3-flash,glm-5-3-flash,exact,
+nyt-connections,Amazon Ergo 1.0 (high),ergo-1-0,maker,effort:high
 nyt-connections,Arcee Trinity Large Thinking,arcee-trinity-large-thinking,unlisted,
 nyt-connections,Baidu Ernie 5.0,ernie-5-0-0110,maker,
 nyt-connections,Baidu Ernie 5.1,ernie-5-1,maker,
@@ -3693,6 +3699,7 @@ nyt-connections,Qwen3.6-35B-A3B,qwen3-6-35b-a3b,exact,
 nyt-connections,Qwen3.8-27B,qwen3-8-27b,exact,
 nyt-connections,Step 3.5 Flash,step-3-5-flash,exact,
 nyt-connections,Step 3.7 Flash (high reasoning),step-3-7-flash,variant,effort:high
+nyt-connections,Step 5 (high reasoning),step-5-preview,variant,effort:high
 nyt-connections,Step 5 Preview (high reasoning),step-5-preview,variant,effort:high
 nyt-connections,Tencent Hy3 (high),hy3,maker,effort:high
 nyt-connections,Tencent Hy3 (non-thinking),hy3,maker,reasoning:non-thinking
@@ -4235,6 +4242,7 @@ vals,alibaba/qwen3.8-27b,qwen3-8-27b,exact,
 vals,alibaba/qwen3.8-max,qwen3-8-2-4t-a95b,variant,
 vals,alibaba/qwen3.8-max-internal,qwen3-8-max-internal,unlisted,
 vals,alibaba/qwen4-max,qwen4-max-preview,variant,
+vals,amazon/ergo-1.0,ergo-1-0,exact,
 vals,ant/ling-3.0-flash-2607,ling-3-0-flash,variant,snapshot:2607
 vals,ant/ling-3.0-flash-af-rc3,ling-3-0-flash-af-rc3,unlisted,
 vals,anthropic/claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,exact,

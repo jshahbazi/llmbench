@@ -803,3 +803,257 @@
 {"t":"2026-12-02T02:55:54Z","key":"mirrorcode|qwen3.7-max","model":"qwen3.7-max","metric":"mirrorcode","op":"add","to":"0.1111111111111111"}
 {"t":"2026-12-02T02:55:54Z","key":"furniture_assembly|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"furniture_assembly","op":"add","to":"0.175"}
 {"t":"2026-12-02T02:55:54Z","key":"mirrorcode|kimi-k3_max","model":"kimi-k3_max","metric":"mirrorcode","op":"remove","from":"0.5444444444444444"}
+{"t":"2026-12-03T07:43:29Z","key":"furniture_assembly|qwen3.8-27b_xhigh","model":"qwen3.8-27b_xhigh","metric":"furniture_assembly","op":"add","to":"0.15"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Fable 5.2","model":"Claude Fable 5.2","metric":"eci","op":"change","from":"173.16","to":"172.87"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 4 Neon","model":"Gemini 4 Neon","metric":"eci","op":"change","from":"171.79","to":"171.58"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6.2 Astra","model":"GPT-6.2 Astra","metric":"eci","op":"change","from":"171.64","to":"171.38"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 4 Carbon","model":"Gemini 4 Carbon","metric":"eci","op":"change","from":"169.1","to":"168.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6 Astra","model":"GPT-6 Astra","metric":"eci","op":"change","from":"169.09","to":"168.87"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6.1 Sol","model":"GPT-6.1 Sol","metric":"eci","op":"change","from":"168.49","to":"168.29"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 5.5","model":"Claude Opus 5.5","metric":"eci","op":"change","from":"168.51","to":"168.27"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6.2 Sol","model":"GPT-6.2 Sol","metric":"eci","op":"change","from":"162.63","to":"168.08"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6.1 Terra","model":"GPT-6.1 Terra","metric":"eci","op":"change","from":"167.35","to":"167.13"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Fable 5.1","model":"Claude Fable 5.1","metric":"eci","op":"change","from":"166.94","to":"166.71"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 4 Hydrogen","model":"Gemini 4 Hydrogen","metric":"eci","op":"change","from":"166.53","to":"166.29"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 4 Argon","model":"Gemini 4 Argon","metric":"eci","op":"change","from":"166.52","to":"166.28"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Sonnet 5.5","model":"Claude Sonnet 5.5","metric":"eci","op":"change","from":"166.43","to":"166.15"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 5","model":"Claude Opus 5","metric":"eci","op":"change","from":"164.63","to":"164.41"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Fable 5","model":"Claude Fable 5","metric":"eci","op":"change","from":"164.12","to":"163.93"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6 Sol","model":"GPT-6 Sol","metric":"eci","op":"change","from":"163.69","to":"163.54"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.6 Sol","model":"GPT-5.6 Sol","metric":"eci","op":"change","from":"162.97","to":"162.79"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.5 Pro","model":"GPT-5.5 Pro","metric":"eci","op":"change","from":"162.78","to":"162.69"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Wonder","model":"Muse Wonder","metric":"eci","op":"change","from":"161.84","to":"161.66"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K3.1 Pro","model":"Kimi K3.1 Pro","metric":"eci","op":"change","from":"161.11","to":"160.92"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.6 Terra","model":"GPT-5.6 Terra","metric":"eci","op":"change","from":"160.74","to":"160.62"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.4 Pro","model":"GPT-5.4 Pro","metric":"eci","op":"change","from":"160.3","to":"160.19"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Haiku 5.5","model":"Claude Haiku 5.5","metric":"eci","op":"change","from":"160.19","to":"160.08"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.5","model":"GPT-5.5","metric":"eci","op":"change","from":"160.19","to":"160.05"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen4-Max","model":"Qwen4-Max","metric":"eci","op":"change","from":"159.97","to":"159.8"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 4.8","model":"Claude Opus 4.8","metric":"eci","op":"change","from":"159.87","to":"159.71"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek V4.1 Flash 1017","model":"DeepSeek V4.1 Flash 1017","metric":"eci","op":"change","from":"159.39","to":"159.23"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.8 Flash","model":"Gemini 3.8 Flash","metric":"eci","op":"change","from":"158.8","to":"158.6"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K3","model":"Kimi K3","metric":"eci","op":"change","from":"158.55","to":"158.37"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.7 Flash","model":"Gemini 3.7 Flash","metric":"eci","op":"change","from":"158.39","to":"158.21"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Ember","model":"Muse Ember","metric":"eci","op":"change","from":"158.7","to":"158.14"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Spark 1.3","model":"Muse Spark 1.3","metric":"eci","op":"change","from":"158.2","to":"158.05"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.4","model":"GPT-5.4","metric":"eci","op":"change","from":"157.88","to":"157.77"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4.6","model":"Grok 4.6","metric":"eci","op":"change","from":"157.75","to":"157.63"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.8 Max","model":"Qwen 3.8 Max","metric":"eci","op":"change","from":"157.55","to":"157.45"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 4.7","model":"Claude Opus 4.7","metric":"eci","op":"change","from":"157.48","to":"157.34"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.2 Pro","model":"GPT-5.2 Pro","metric":"eci","op":"change","from":"157.36","to":"157.33"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GLM-5.3","model":"GLM-5.3","metric":"eci","op":"change","from":"157.03","to":"156.87"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek V4.1 Flash","model":"DeepSeek V4.1 Flash","metric":"eci","op":"change","from":"156.98","to":"156.86"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Sonnet 5","model":"Claude Sonnet 5","metric":"eci","op":"change","from":"156.87","to":"156.75"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.6 Luna","model":"GPT-5.6 Luna","metric":"eci","op":"change","from":"156.73","to":"156.68"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-6 Luna","model":"GPT-6 Luna","metric":"eci","op":"change","from":"156.4","to":"156.36"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4.7","model":"Grok 4.7","metric":"eci","op":"change","from":"156.38","to":"156.21"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 4.6","model":"Claude Opus 4.6","metric":"eci","op":"change","from":"156.34","to":"156.21"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.1 Pro","model":"Gemini 3.1 Pro","metric":"eci","op":"change","from":"156.26","to":"156.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek V4 Pro 0813","model":"DeepSeek V4 Pro 0813","metric":"eci","op":"change","from":"155.98","to":"155.85"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.8 Max (0902)","model":"Qwen3.8 Max (0902)","metric":"eci","op":"change","from":"155.95","to":"155.84"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Spark Open","model":"Muse Spark Open","metric":"eci","op":"change","from":"155.47","to":"155.42"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.5 Flash","model":"Gemini 3.5 Flash","metric":"eci","op":"change","from":"155.45","to":"155.32"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.6 Flash","model":"Gemini 3.6 Flash","metric":"eci","op":"change","from":"155.25","to":"155.14"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4.5","model":"Grok 4.5","metric":"eci","op":"change","from":"154.97","to":"154.88"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Spark 1.2","model":"Muse Spark 1.2","metric":"eci","op":"change","from":"154.97","to":"154.84"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Spark 1.1","model":"Muse Spark 1.1","metric":"eci","op":"change","from":"154.86","to":"154.8"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral Large 4","model":"Mistral Large 4","metric":"eci","op":"change","from":"154.6","to":"154.48"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.2","model":"GPT-5.2","metric":"eci","op":"change","from":"154.52","to":"154.46"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.7-Max","model":"Qwen3.7-Max","metric":"eci","op":"change","from":"154.64","to":"154.39"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek V4 Flash 0731","model":"DeepSeek V4 Flash 0731","metric":"eci","op":"change","from":"154.45","to":"154.34"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GLM-5.3-Flash","model":"GLM-5.3-Flash","metric":"eci","op":"change","from":"153.76","to":"153.58"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Muse Spark","model":"Muse Spark","metric":"eci","op":"change","from":"153.16","to":"153.05"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GLM-5.2","model":"GLM-5.2","metric":"eci","op":"change","from":"153.05","to":"153.02"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3 Pro","model":"Gemini 3 Pro","metric":"eci","op":"change","from":"153.03","to":"152.99"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Sonnet 4.6","model":"Claude Sonnet 4.6","metric":"eci","op":"change","from":"152.88","to":"152.74"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral Large 4 Preview","model":"Mistral Large 4 Preview","metric":"eci","op":"change","from":"152.78","to":"152.72"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.8 27B","model":"Qwen 3.8 27B","metric":"eci","op":"change","from":"152.69","to":"152.56"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3 Flash","model":"Gemini 3 Flash","metric":"eci","op":"change","from":"152.37","to":"152.31"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4.20","model":"Grok 4.20","metric":"eci","op":"change","from":"152.34","to":"152.2"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K2.6","model":"Kimi K2.6","metric":"eci","op":"change","from":"151.74","to":"151.72"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 4.5","model":"Claude Opus 4.5","metric":"eci","op":"change","from":"151.84","to":"151.7"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Inkling 2 Mini","model":"Inkling 2 Mini","metric":"eci","op":"change","from":"153.0","to":"151.67"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5 Pro","model":"GPT-5 Pro","metric":"eci","op":"change","from":"151.29","to":"151.33"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K2.7 Code","model":"Kimi K2.7 Code","metric":"eci","op":"change","from":"151.13","to":"151.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.1","model":"GPT-5.1","metric":"eci","op":"change","from":"150.96","to":"150.91"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Beam 1.0","model":"Beam 1.0","metric":"eci","op":"change","from":"150.85","to":"150.8"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Inkling-Small","model":"Inkling-Small","metric":"eci","op":"change","from":"150.84","to":"150.72"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GLM-5.1","model":"GLM-5.1","metric":"eci","op":"change","from":"150.71","to":"150.63"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V4-Pro","model":"DeepSeek-V4-Pro","metric":"eci","op":"change","from":"150.22","to":"150.15"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4.3 Beta","model":"Grok 4.3 Beta","metric":"eci","op":"change","from":"149.95","to":"149.93"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.6 Max (Preview)","model":"Qwen 3.6 Max (Preview)","metric":"eci","op":"change","from":"149.88","to":"149.79"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.4 Mini","model":"GPT-5.4 Mini","metric":"eci","op":"change","from":"149.38","to":"149.36"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.6 Plus","model":"Qwen 3.6 Plus","metric":"eci","op":"change","from":"148.88","to":"148.9"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K2.5","model":"Kimi K2.5","metric":"eci","op":"change","from":"148.79","to":"148.77"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Inkling","model":"Inkling","metric":"eci","op":"change","from":"148.44","to":"148.35"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.7-Plus","model":"Qwen3.7-Plus","metric":"eci","op":"change","from":"147.96","to":"147.9"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.5 397B-A17B","model":"Qwen3.5 397B-A17B","metric":"eci","op":"change","from":"147.92","to":"147.88"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|MiniMax-M3","model":"MiniMax-M3","metric":"eci","op":"change","from":"147.82","to":"147.81"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Sonnet 4.5","model":"Claude Sonnet 4.5","metric":"eci","op":"change","from":"147.59","to":"147.53"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|o3-pro","model":"o3-pro","metric":"eci","op":"change","from":"147.46","to":"147.43"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.5 Plus (hosted 397B-A17B)","model":"Qwen 3.5 Plus (hosted 397B-A17B)","metric":"eci","op":"change","from":"147.29","to":"147.24"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|o3","model":"o3","metric":"eci","op":"change","from":"147.06","to":"147.03"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Nemotron 3 Ultra","model":"Nemotron 3 Ultra","metric":"eci","op":"change","from":"147.0","to":"146.97"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4","model":"Grok 4","metric":"eci","op":"change","from":"146.97","to":"146.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V4-Flash","model":"DeepSeek-V4-Flash","metric":"eci","op":"change","from":"146.83","to":"146.87"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.6 27B","model":"Qwen3.6 27B","metric":"eci","op":"change","from":"146.75","to":"146.77"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GLM-5","model":"GLM-5","metric":"eci","op":"change","from":"146.49","to":"146.45"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5.4 Nano","model":"GPT-5.4 Nano","metric":"eci","op":"change","from":"146.38","to":"146.39"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V3.2","model":"DeepSeek-V3.2","metric":"eci","op":"change","from":"146.24","to":"146.21"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5 mini","model":"GPT-5 mini","metric":"eci","op":"change","from":"146.06","to":"146.04"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.5 Flash-Lite","model":"Gemini 3.5 Flash-Lite","metric":"eci","op":"change","from":"145.63","to":"145.58"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Doubao Seed 1.8","model":"Doubao Seed 1.8","metric":"eci","op":"add","to":"145.54"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K2 Thinking","model":"Kimi K2 Thinking","metric":"eci","op":"change","from":"145.47","to":"145.44"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|o4-mini","model":"o4-mini","metric":"eci","op":"change","from":"145.28","to":"145.24"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 3.1 Flash-Lite","model":"Gemini 3.1 Flash-Lite","metric":"eci","op":"change","from":"145.05","to":"145.01"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Pro (Jun 2025)","model":"Gemini 2.5 Pro (Jun 2025)","metric":"eci","op":"change","from":"144.88","to":"144.86"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 4.1","model":"Claude Opus 4.1","metric":"eci","op":"change","from":"144.75","to":"144.7"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V3.2-Exp","model":"DeepSeek-V3.2-Exp","metric":"eci","op":"change","from":"144.42","to":"144.4"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 4 Fast","model":"Grok 4 Fast","metric":"eci","op":"change","from":"144.32","to":"144.28"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.6 35B-A3B","model":"Qwen 3.6 35B-A3B","metric":"eci","op":"change","from":"144.08","to":"144.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 4 31B IT","model":"Gemma 4 31B IT","metric":"eci","op":"change","from":"144.2","to":"144.09"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.5-35B-A3B","model":"Qwen3.5-35B-A3B","metric":"eci","op":"change","from":"144.06","to":"143.99"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Pro (Mar 2025)","model":"Gemini 2.5 Pro (Mar 2025)","metric":"eci","op":"change","from":"143.97","to":"143.95"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.5 Flash (hosted 35B-A3B)","model":"Qwen 3.5 Flash (hosted 35B-A3B)","metric":"eci","op":"change","from":"143.88","to":"143.87"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen 3.6 Flash","model":"Qwen 3.6 Flash","metric":"eci","op":"change","from":"143.81","to":"143.79"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Opus 4","model":"Claude Opus 4","metric":"eci","op":"change","from":"142.86","to":"142.76"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Haiku 4.5","model":"Claude Haiku 4.5","metric":"eci","op":"change","from":"142.76","to":"142.68"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-Max","model":"Qwen3-Max","metric":"eci","op":"change","from":"142.45","to":"142.47"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Flash (Sep 2025)","model":"Gemini 2.5 Flash (Sep 2025)","metric":"eci","op":"change","from":"141.93","to":"141.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Sonnet 4","model":"Claude Sonnet 4","metric":"eci","op":"change","from":"141.87","to":"141.82"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral Medium 3.5","model":"Mistral Medium 3.5","metric":"eci","op":"change","from":"141.65","to":"141.58"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 4 26B A4B","model":"Gemma 4 26B A4B","metric":"eci","op":"change","from":"141.59","to":"141.57"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Flash (May 2025)","model":"Gemini 2.5 Flash (May 2025)","metric":"eci","op":"change","from":"141.58","to":"141.51"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Kimi K2 (Jul 2025)","model":"Kimi K2 (Jul 2025)","metric":"eci","op":"change","from":"141.23","to":"141.2"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|o1","model":"o1","metric":"eci","op":"change","from":"141.18","to":"141.17"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude 3.7 Sonnet","model":"Claude 3.7 Sonnet","metric":"eci","op":"change","from":"141.02","to":"140.99"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V3.1","model":"DeepSeek-V3.1","metric":"eci","op":"change","from":"140.88","to":"140.83"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Flash (Jun 2025)","model":"Gemini 2.5 Flash (Jun 2025)","metric":"eci","op":"change","from":"140.79","to":"140.78"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Flash (Apr 2025)","model":"Gemini 2.5 Flash (Apr 2025)","metric":"eci","op":"change","from":"140.74","to":"140.7"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|o3-mini","model":"o3-mini","metric":"eci","op":"change","from":"140.67","to":"140.69"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-R1 (May 2025)","model":"DeepSeek-R1 (May 2025)","metric":"eci","op":"change","from":"140.7","to":"140.68"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.5 Pro (May 2025)","model":"Gemini 2.5 Pro (May 2025)","metric":"eci","op":"change","from":"140.64","to":"140.6"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|gpt-oss-120b","model":"gpt-oss-120b","metric":"eci","op":"change","from":"140.22","to":"140.26"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok-3 mini","model":"Grok-3 mini","metric":"eci","op":"change","from":"139.86","to":"139.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3.5-9B","model":"Qwen3.5-9B","metric":"eci","op":"change","from":"139.51","to":"139.52"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-5 nano","model":"GPT-5 nano","metric":"eci","op":"change","from":"139.1","to":"139.17"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-R1","model":"DeepSeek-R1","metric":"eci","op":"change","from":"138.56","to":"138.57"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-235B-A22B","model":"Qwen3-235B-A22B","metric":"eci","op":"change","from":"138.39","to":"138.38"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-30B-A3B-Thinking (Jul 2025)","model":"Qwen3-30B-A3B-Thinking (Jul 2025)","metric":"eci","op":"change","from":"138.33","to":"138.37"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-235B-A22B-Instruct (Jul 2025)","model":"Qwen3-235B-A22B-Instruct (Jul 2025)","metric":"eci","op":"change","from":"137.94","to":"137.96"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok 3","model":"Grok 3","metric":"eci","op":"change","from":"137.49","to":"137.52"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|QwQ-32B","model":"QwQ-32B","metric":"eci","op":"change","from":"136.48","to":"136.52"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4.5","model":"GPT-4.5","metric":"eci","op":"change","from":"136.45","to":"136.4"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-14B","model":"Qwen3-14B","metric":"eci","op":"change","from":"136.09","to":"136.13"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4.1","model":"GPT-4.1","metric":"eci","op":"change","from":"136.08","to":"136.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V3 (Mar 2025)","model":"DeepSeek-V3 (Mar 2025)","metric":"eci","op":"change","from":"135.25","to":"135.27"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|gpt-oss-20b","model":"gpt-oss-20b","metric":"eci","op":"change","from":"134.93","to":"134.97"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-30B-A3B-Instruct (Jul 2025)","model":"Qwen3-30B-A3B-Instruct (Jul 2025)","metric":"eci","op":"change","from":"134.91","to":"134.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-30B-A3B","model":"Qwen3-30B-A3B","metric":"eci","op":"change","from":"134.18","to":"134.26"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4.1 mini","model":"GPT-4.1 mini","metric":"eci","op":"change","from":"134.21","to":"134.26"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.0 Flash (Feb 2025)","model":"Gemini 2.0 Flash (Feb 2025)","metric":"eci","op":"change","from":"133.98","to":"134.02"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 2.0 Flash Thinking (Jan 2025)","model":"Gemini 2.0 Flash Thinking (Jan 2025)","metric":"eci","op":"change","from":"133.66","to":"133.68"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|o1-preview","model":"o1-preview","metric":"eci","op":"change","from":"133.6","to":"133.55"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude 3.5 Sonnet (October 2024)","model":"Claude 3.5 Sonnet (October 2024)","metric":"eci","op":"change","from":"133.33","to":"133.28"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral Medium 3","model":"Mistral Medium 3","metric":"eci","op":"change","from":"132.82","to":"132.83"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 4 Maverick","model":"Llama 4 Maverick","metric":"eci","op":"change","from":"132.19","to":"132.2"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen3-8B","model":"Qwen3-8B","metric":"eci","op":"change","from":"132.1","to":"132.2"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V3","model":"DeepSeek-V3","metric":"eci","op":"change","from":"131.65","to":"131.64"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Max","model":"Qwen2.5-Max","metric":"eci","op":"change","from":"131.17","to":"131.16"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 1.5 Pro (Sept 2024)","model":"Gemini 1.5 Pro (Sept 2024)","metric":"eci","op":"change","from":"130.47","to":"130.48"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Grok-2 (Dec 2024)","model":"Grok-2 (Dec 2024)","metric":"eci","op":"change","from":"129.77","to":"129.74"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Phi-4","model":"Phi-4","metric":"eci","op":"change","from":"129.24","to":"129.29"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4o (Nov 2024)","model":"GPT-4o (Nov 2024)","metric":"eci","op":"change","from":"128.76","to":"128.75"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4o (May 2024)","model":"GPT-4o (May 2024)","metric":"eci","op":"change","from":"128.14","to":"128.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 3.1-405B","model":"Llama 3.1-405B","metric":"eci","op":"change","from":"127.89","to":"127.92"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 4 Scout","model":"Llama 4 Scout","metric":"eci","op":"change","from":"127.69","to":"127.71"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 3 27B","model":"Gemma 3 27B","metric":"eci","op":"change","from":"127.56","to":"127.61"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-72B","model":"Qwen2.5-72B","metric":"eci","op":"change","from":"127.19","to":"127.22"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4o (Aug 2024)","model":"GPT-4o (Aug 2024)","metric":"eci","op":"change","from":"127.09","to":"127.18"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 1.5 Flash (Sep 2024)","model":"Gemini 1.5 Flash (Sep 2024)","metric":"eci","op":"change","from":"127.01","to":"127.04"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4.1 nano","model":"GPT-4.1 nano","metric":"eci","op":"change","from":"126.76","to":"126.85"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral Large 2 (Jul 2024)","model":"Mistral Large 2 (Jul 2024)","metric":"eci","op":"change","from":"126.43","to":"126.48"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 3.3 70B","model":"Llama 3.3 70B","metric":"eci","op":"change","from":"126.18","to":"126.2"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4 Turbo (Apr 2024)","model":"GPT-4 Turbo (Apr 2024)","metric":"eci","op":"change","from":"125.83","to":"125.91"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude 3 Opus","model":"Claude 3 Opus","metric":"eci","op":"change","from":"125.58","to":"125.6"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 1.5 Pro (May 2024)","model":"Gemini 1.5 Pro (May 2024)","metric":"eci","op":"change","from":"125.39","to":"125.46"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4 Turbo (Nov 2023)","model":"GPT-4 Turbo (Nov 2023)","metric":"eci","op":"change","from":"124.74","to":"124.8"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4o mini","model":"GPT-4o mini","metric":"eci","op":"change","from":"123.79","to":"123.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 3.2 90B","model":"Llama 3.2 90B","metric":"eci","op":"change","from":"122.9","to":"122.95"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2-72B","model":"Qwen2-72B","metric":"eci","op":"change","from":"122.36","to":"122.41"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4 (Mar 2023)","model":"GPT-4 (Mar 2023)","metric":"eci","op":"change","from":"121.59","to":"121.63"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 3-70B","model":"Llama 3-70B","metric":"eci","op":"change","from":"121.35","to":"121.4"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-V2 (MoE-236B, May 2024)","model":"DeepSeek-V2 (MoE-236B, May 2024)","metric":"eci","op":"change","from":"120.78","to":"120.8"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemini 1.5 Flash (May 2024)","model":"Gemini 1.5 Flash (May 2024)","metric":"eci","op":"change","from":"120.6","to":"120.69"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral Large","model":"Mistral Large","metric":"eci","op":"change","from":"119.92","to":"120.01"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-4 (Jun 2023)","model":"GPT-4 (Jun 2023)","metric":"eci","op":"change","from":"119.91","to":"119.92"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude 3 Sonnet","model":"Claude 3 Sonnet","metric":"eci","op":"change","from":"119.7","to":"119.73"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mixtral 8x22B","model":"Mixtral 8x22B","metric":"eci","op":"change","from":"118.74","to":"118.79"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 2 27B","model":"Gemma 2 27B","metric":"eci","op":"change","from":"118.66","to":"118.73"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Coder-32B","model":"Qwen2.5-Coder-32B","metric":"eci","op":"change","from":"118.64","to":"118.73"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude 3 Haiku","model":"Claude 3 Haiku","metric":"eci","op":"change","from":"117.79","to":"117.86"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude 2","model":"Claude 2","metric":"eci","op":"change","from":"117.23","to":"117.32"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|phi-3-small 7.4B","model":"phi-3-small 7.4B","metric":"eci","op":"change","from":"116.33","to":"116.38"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|phi-3-medium 14B","model":"phi-3-medium 14B","metric":"eci","op":"change","from":"114.18","to":"114.26"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Claude Instant","model":"Claude Instant","metric":"eci","op":"change","from":"114.08","to":"114.22"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral NeMo","model":"Mistral NeMo","metric":"eci","op":"change","from":"113.85","to":"114.01"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|PaLM 2-L","model":"PaLM 2-L","metric":"eci","op":"change","from":"113.98","to":"113.99"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Coder-14B","model":"Qwen2.5-Coder-14B","metric":"eci","op":"change","from":"113.9","to":"113.89"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mixtral 8x7B","model":"Mixtral 8x7B","metric":"eci","op":"change","from":"113.27","to":"113.35"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-3.5 Turbo (Jan 2024)","model":"GPT-3.5 Turbo (Jan 2024)","metric":"eci","op":"change","from":"112.94","to":"112.97"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 2 9B","model":"Gemma 2 9B","metric":"eci","op":"change","from":"112.46","to":"112.51"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 3.1-8B","model":"Llama 3.1-8B","metric":"eci","op":"change","from":"110.95","to":"110.97"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|phi-3-mini 3.8B","model":"phi-3-mini 3.8B","metric":"eci","op":"change","from":"110.55","to":"110.75"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Stable Beluga 2","model":"Stable Beluga 2","metric":"eci","op":"change","from":"109.59","to":"109.7"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 3-8B","model":"Llama 3-8B","metric":"eci","op":"change","from":"109.2","to":"109.27"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Coder (7B)","model":"Qwen2.5-Coder (7B)","metric":"eci","op":"change","from":"107.8","to":"107.74"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Falcon-180B","model":"Falcon-180B","metric":"eci","op":"change","from":"107.17","to":"107.25"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|GPT-3.5 Turbo (Jun 2023)","model":"GPT-3.5 Turbo (Jun 2023)","metric":"eci","op":"change","from":"106.07","to":"106.19"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 2-70B","model":"Llama 2-70B","metric":"eci","op":"change","from":"105.81","to":"105.95"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 7B","model":"Gemma 7B","metric":"eci","op":"change","from":"103.32","to":"103.5"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Mistral 7B v0.1","model":"Mistral 7B v0.1","metric":"eci","op":"change","from":"102.95","to":"103.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Yi-9B","model":"Yi-9B","metric":"eci","op":"change","from":"102.41","to":"102.48"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen-14B","model":"Qwen-14B","metric":"eci","op":"change","from":"101.93","to":"102.18"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|LLaMA-65B","model":"LLaMA-65B","metric":"eci","op":"change","from":"101.68","to":"101.9"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek-Coder-V2-Lite-Base","model":"DeepSeek-Coder-V2-Lite-Base","metric":"eci","op":"change","from":"99.63","to":"99.88"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Falcon 2 11B","model":"Falcon 2 11B","metric":"eci","op":"change","from":"99.51","to":"99.73"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Nemotron-4 15B","model":"Nemotron-4 15B","metric":"eci","op":"change","from":"99.49","to":"99.63"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|internlm-20b","model":"internlm-20b","metric":"eci","op":"change","from":"99.14","to":"99.42"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|PaLM 2-M","model":"PaLM 2-M","metric":"eci","op":"change","from":"98.33","to":"98.5"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Coder-3B","model":"Qwen2.5-Coder-3B","metric":"eci","op":"change","from":"97.21","to":"97.37"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|LLaMA-33B","model":"LLaMA-33B","metric":"eci","op":"change","from":"96.86","to":"97.02"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 2-13B","model":"Llama 2-13B","metric":"eci","op":"change","from":"96.76","to":"96.92"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Phi-2","model":"Phi-2","metric":"eci","op":"change","from":"96.58","to":"96.66"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|StarCoder 2 15B","model":"StarCoder 2 15B","metric":"eci","op":"change","from":"96.48","to":"96.56"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Yi 6B","model":"Yi 6B","metric":"eci","op":"change","from":"94.65","to":"94.81"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|PaLM 2-S","model":"PaLM 2-S","metric":"eci","op":"change","from":"94.15","to":"94.55"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 2-34B","model":"Llama 2-34B","metric":"eci","op":"change","from":"94.21","to":"94.48"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Baichuan2-13B","model":"Baichuan2-13B","metric":"eci","op":"change","from":"92.17","to":"92.38"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Falcon-40B","model":"Falcon-40B","metric":"eci","op":"change","from":"91.11","to":"91.31"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Coder (1.5B)","model":"Qwen2.5-Coder (1.5B)","metric":"eci","op":"change","from":"89.58","to":"89.73"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen-7B","model":"Qwen-7B","metric":"eci","op":"change","from":"89.41","to":"89.69"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|LLaMA-13B","model":"LLaMA-13B","metric":"eci","op":"change","from":"85.76","to":"86.03"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|MPT-30B","model":"MPT-30B","metric":"eci","op":"change","from":"85.7","to":"86.0"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|internlm-7b","model":"internlm-7b","metric":"eci","op":"change","from":"85.0","to":"85.34"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Baichuan 2-7B","model":"Baichuan 2-7B","metric":"eci","op":"change","from":"84.05","to":"84.29"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|INTELLECT-1","model":"INTELLECT-1","metric":"eci","op":"change","from":"83.79","to":"84.1"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Llama 2-7B","model":"Llama 2-7B","metric":"eci","op":"change","from":"83.68","to":"83.93"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|LLaMA-7B","model":"LLaMA-7B","metric":"eci","op":"change","from":"77.9","to":"78.15"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek Coder 33B","model":"DeepSeek Coder 33B","metric":"eci","op":"change","from":"76.82","to":"77.26"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|vicuna-13b-v1.1","model":"vicuna-13b-v1.1","metric":"eci","op":"change","from":"76.59","to":"76.92"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Gemma 2B","model":"Gemma 2B","metric":"eci","op":"change","from":"76.36","to":"76.6"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|CodeQwen1.5-7B","model":"CodeQwen1.5-7B","metric":"eci","op":"change","from":"75.44","to":"75.91"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|chatglm2-6b","model":"chatglm2-6b","metric":"eci","op":"change","from":"74.26","to":"74.63"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|MPT-7B","model":"MPT-7B","metric":"eci","op":"change","from":"74.12","to":"74.44"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Falcon-7B","model":"Falcon-7B","metric":"eci","op":"change","from":"73.82","to":"74.1"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|StarCoder 2 7B","model":"StarCoder 2 7B","metric":"eci","op":"change","from":"73.1","to":"73.45"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|XGen-7B","model":"XGen-7B","metric":"eci","op":"change","from":"70.95","to":"71.36"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Phi-1.5","model":"Phi-1.5","metric":"eci","op":"change","from":"68.97","to":"69.41"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen2.5-Coder-0.5B","model":"Qwen2.5-Coder-0.5B","metric":"eci","op":"change","from":"68.69","to":"69.11"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|DeepSeek Coder 6.7B","model":"DeepSeek Coder 6.7B","metric":"eci","op":"change","from":"68.08","to":"68.56"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|StarCoder 2 3B","model":"StarCoder 2 3B","metric":"eci","op":"change","from":"67.24","to":"67.56"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|open_llama_7b","model":"open_llama_7b","metric":"eci","op":"change","from":"65.0","to":"65.38"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Qwen-1_8B","model":"Qwen-1_8B","metric":"eci","op":"change","from":"60.51","to":"60.86"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|RedPajama-INCITE-7B-Base","model":"RedPajama-INCITE-7B-Base","metric":"eci","op":"change","from":"58.47","to":"58.95"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","metric":"eci","op":"change","from":"56.37","to":"56.94"}
+{"t":"2026-12-03T07:43:29Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"49.94","to":"50.44"}

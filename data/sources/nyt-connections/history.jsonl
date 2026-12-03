@@ -3,3 +3,5 @@
 {"t":"2026-11-18T07:39:49Z","key":"GPT-6.2 Sol (high reasoning)","model":"GPT-6.2 Sol (high reasoning)","metric":"Score %","op":"add","to":"94.1","rev":"586f89fd6a6d00002789a9aed1425fc3d49c39a7"}
 {"t":"2026-11-18T07:39:49Z","key":"ByteDance Seed2.1 Pro","model":"ByteDance Seed2.1 Pro","metric":"Score %","op":"add","to":"77.5","rev":"586f89fd6a6d00002789a9aed1425fc3d49c39a7"}
 {"t":"2026-11-19T07:35:47Z","key":"Gemini 4 Neon (high reasoning)","model":"Gemini 4 Neon (high reasoning)","metric":"Score %","op":"add","to":"99.1","rev":"6404068e6dcae48dbf26f69cf57e270718d9f99d"}
+{"t":"2026-12-03T07:43:29Z","key":"Amazon Ergo 1.0 (high)","model":"Amazon Ergo 1.0 (high)","metric":"Score %","op":"add","to":"75.2","rev":"6e93b53591de7172f7922d6d43b6a14c72fe61fe"}
+{"t":"2026-12-03T07:43:29Z","key":"Step 5 (high reasoning)","model":"Step 5 (high reasoning)","metric":"Score %","op":"add","to":"42.0","rev":"6e93b53591de7172f7922d6d43b6a14c72fe61fe"}

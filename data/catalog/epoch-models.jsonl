@@ -34,6 +34,7 @@
 {"id":"alpaca","name":"Alpaca","category":"llm","origin":"epoch-models","provider":"Stanford University","released":"2023-03","open_weights":true,"params_b":7}
 {"id":"alphaevolve","name":"AlphaEvolve","category":"llm","origin":"epoch-models","provider":"DeepMind","released":"2025-05"}
 {"id":"altclip-m9","name":"AltCLIP_M9","category":"llm","origin":"epoch-models","provider":"Beijing Academy of Artificial Intelligence / BAAI","released":"2022-11","open_weights":true}
+{"id":"amazon-ergo","name":"Amazon Ergo","category":"llm","origin":"epoch-models","provider":"Amazon","released":"2026-12","open_weights":true}
 {"id":"amazon-nova-lite","name":"Amazon Nova Lite","category":"llm","origin":"epoch-models","provider":"Amazon","released":"2024-12","open_weights":false}
 {"id":"amazon-nova-micro","name":"Amazon Nova Micro","category":"llm","origin":"epoch-models","provider":"Amazon","released":"2024-12","open_weights":false}
 {"id":"amazon-nova-premier","name":"Amazon Nova Premier","category":"llm","origin":"epoch-models","provider":"Amazon","released":"2025-04","open_weights":false}

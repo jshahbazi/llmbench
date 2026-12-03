@@ -38,7 +38,7 @@
 {"key":"chess_puzzles|deepseek-v4-pro_high","model":"deepseek-v4-pro_high","model_label":"DeepSeek v4 Pro (high)","date":"2026-10-13T13:38:10.000Z","scores":{"chess_puzzles":"0.16"},"extra":{"mean_score":"0.16","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.036845294917747066","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FduoDEpEXouGJfYrjd5DbvN.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/duoDEpEXouGJfYrjd5DbvN.eval","id":"duoDEpEXouGJfYrjd5DbvN"}}
 {"key":"chess_puzzles|deepseek-v4-pro_max","model":"deepseek-v4-pro_max","model_label":"DeepSeek v4 Pro (max)","date":"2026-10-13T13:38:19.000Z","scores":{"chess_puzzles":"0.19"},"extra":{"mean_score":"0.19","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.039427724440366255","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDSyqeLiA9LLZF4iaxsTVHL.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/DSyqeLiA9LLZF4iaxsTVHL.eval","id":"DSyqeLiA9LLZF4iaxsTVHL"}}
 {"key":"chess_puzzles|deepseek-v4-pro_none","model":"deepseek-v4-pro_none","model_label":"DeepSeek v4 Pro (unknown thinking)","date":"2026-10-13T13:33:35.000Z","scores":{"chess_puzzles":"0.04"},"extra":{"mean_score":"0.04","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.019694638556693237","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiKiaFJXjdHdUnbMXdKnq4Q.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/iKiaFJXjdHdUnbMXdKnq4Q.eval","id":"iKiaFJXjdHdUnbMXdKnq4Q"}}
-{"key":"chess_puzzles|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"chess_puzzles":"0.46"},"extra":{"mean_score":"0.46","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.05009082659620331","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4sRo7TxavQAsjaEALPZdDy.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/4sRo7TxavQAsjaEALPZdDy.eval","id":"4sRo7TxavQAsjaEALPZdDy"}}
+{"key":"chess_puzzles|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"chess_puzzles":"0.46"},"extra":{"mean_score":"0.46","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.05009082659620331","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4sRo7TxavQAsjaEALPZdDy.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/4sRo7TxavQAsjaEALPZdDy.eval","id":"4sRo7TxavQAsjaEALPZdDy"}}
 {"key":"chess_puzzles|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-13T12:39:44.000Z","scores":{"chess_puzzles":"0.48"},"extra":{"mean_score":"0.48","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.05021167315686782","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FACpDTbhRPwce2BWQTWD8iC.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/ACpDTbhRPwce2BWQTWD8iC.eval","id":"ACpDTbhRPwce2BWQTWD8iC"}}
 {"key":"chess_puzzles|doubao-seed-2.0-lite-260428_high","model":"doubao-seed-2.0-lite-260428_high","model_label":"Doubao Seed 2.0 Lite (Apr 2026, high)","date":"2026-10-28T23:55:56.000Z","scores":{"chess_puzzles":"0.2"},"extra":{"mean_score":"0.2","Release date":"2026-04-28","Organization":"ByteDance","Country":"China","stderr":"0.04020151261036849","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeqmrbJKgZ9iXXB9MvYThrJ.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/eqmrbJKgZ9iXXB9MvYThrJ.eval","id":"eqmrbJKgZ9iXXB9MvYThrJ"}}
 {"key":"chess_puzzles|doubao-seed-2.0-pro-260215_high","model":"doubao-seed-2.0-pro-260215_high","model_label":"Doubao-Seed-2.0 Pro (high)","date":"2026-10-28T23:55:39.000Z","scores":{"chess_puzzles":"0.2"},"extra":{"mean_score":"0.2","Release date":"2026-02-14","Organization":"ByteDance","Country":"China","stderr":"0.04020151261036849","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBdoepct3UJMwAXZEGdYqxP.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/Bdoepct3UJMwAXZEGdYqxP.eval","id":"Bdoepct3UJMwAXZEGdYqxP"}}
@@ -209,269 +209,270 @@
 {"key":"ebr_bench|muse-wonder-1.0_max","model":"muse-wonder-1.0_max","model_label":"Muse Wonder (max)","date":"2026-10-12T21:51:35.000Z","scores":{"ebr_bench":"0.3142857142857143"},"extra":{"mean_score":"0.3142857142857143","Release date":"2026-10-12","Organization":"Meta AI","Country":"United States of America","stderr":"0.041513323271815936","id":"fMDaGtyboCNfTpP9aStwaU"}}
 {"key":"ebr_bench|qwen3.7-max","model":"qwen3.7-max","model_label":"Qwen3.7 Max","date":"2026-06-25T01:53:10.000Z","scores":{"ebr_bench":"0.09523809523809523"},"extra":{"mean_score":"0.09523809523809523","Release date":"2026-05-19","Organization":"Alibaba","Country":"China","id":"YJY5Dm2gEioHP2ExmTadqG"}}
 {"key":"ebr_bench|qwen4-max_xhigh","model":"qwen4-max_xhigh","model_label":"Qwen4-Max (xhigh)","date":"2026-11-21T20:39:13.000Z","scores":{"ebr_bench":"0.39999999999999997"},"extra":{"mean_score":"0.39999999999999997","Release date":"2026-11-16","Organization":"Alibaba","Country":"China","stderr":"0.02857142857142857","id":"ABXhrAyb7iy97kejN8U5jr"}}
-{"key":"eci|Baichuan 2-7B","model":"Baichuan 2-7B","date":"2023-09-20","scores":{"eci":"84.05"},"ci":{"eci":["70.94","94.93"]}}
-{"key":"eci|Baichuan2-13B","model":"Baichuan2-13B","date":"2023-09-06","scores":{"eci":"92.17"},"ci":{"eci":["81.31","101.19"]}}
-{"key":"eci|Beam 1.0","model":"Beam 1.0","date":"2026-10-05","scores":{"eci":"150.85"},"ci":{"eci":["148.67","153.06"]}}
-{"key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","date":"2023-03-20","scores":{"eci":"49.94"},"ci":{"eci":["27.37","68.41"]}}
-{"key":"eci|Claude 2","model":"Claude 2","date":"2023-07-11","scores":{"eci":"117.23"},"ci":{"eci":["112.84","121.08"]}}
-{"key":"eci|Claude 3 Haiku","model":"Claude 3 Haiku","date":"2024-03-07","scores":{"eci":"117.79"},"ci":{"eci":["113.64","121.55"]}}
-{"key":"eci|Claude 3 Opus","model":"Claude 3 Opus","date":"2024-02-29","scores":{"eci":"125.58"},"ci":{"eci":["122.68","128.25"]}}
-{"key":"eci|Claude 3 Sonnet","model":"Claude 3 Sonnet","date":"2024-02-29","scores":{"eci":"119.7"},"ci":{"eci":["115.7","123.32"]}}
-{"key":"eci|Claude 3.5 Haiku","model":"Claude 3.5 Haiku","date":"2024-10-22","scores":{"eci":"124.79"},"ci":{"eci":["121.61","127.69"]}}
+{"key":"eci|Baichuan 2-7B","model":"Baichuan 2-7B","date":"2023-09-20","scores":{"eci":"84.29"},"ci":{"eci":["71.77","94.73"]}}
+{"key":"eci|Baichuan2-13B","model":"Baichuan2-13B","date":"2023-09-06","scores":{"eci":"92.38"},"ci":{"eci":["81.88","101.33"]}}
+{"key":"eci|Beam 1.0","model":"Beam 1.0","date":"2026-10-05","scores":{"eci":"150.8"},"ci":{"eci":["148.58","153.04"]}}
+{"key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","date":"2023-03-20","scores":{"eci":"50.44"},"ci":{"eci":["28.72","68.83"]}}
+{"key":"eci|Claude 2","model":"Claude 2","date":"2023-07-11","scores":{"eci":"117.32"},"ci":{"eci":["113.06","121.2"]}}
+{"key":"eci|Claude 3 Haiku","model":"Claude 3 Haiku","date":"2024-03-07","scores":{"eci":"117.86"},"ci":{"eci":["113.77","121.55"]}}
+{"key":"eci|Claude 3 Opus","model":"Claude 3 Opus","date":"2024-02-29","scores":{"eci":"125.6"},"ci":{"eci":["122.73","128.19"]}}
+{"key":"eci|Claude 3 Sonnet","model":"Claude 3 Sonnet","date":"2024-02-29","scores":{"eci":"119.73"},"ci":{"eci":["115.85","123.26"]}}
+{"key":"eci|Claude 3.5 Haiku","model":"Claude 3.5 Haiku","date":"2024-10-22","scores":{"eci":"124.79"},"ci":{"eci":["121.71","127.62"]}}
 {"key":"eci|Claude 3.5 Sonnet","model":"Claude 3.5 Sonnet","date":"2024-06-20","scores":{"eci":"130.0"}}
-{"key":"eci|Claude 3.5 Sonnet (October 2024)","model":"Claude 3.5 Sonnet (October 2024)","date":"2024-10-22","scores":{"eci":"133.33"},"ci":{"eci":["131.09","135.4"]}}
-{"key":"eci|Claude 3.7 Sonnet","model":"Claude 3.7 Sonnet","date":"2025-02-24","scores":{"eci":"141.02"},"ci":{"eci":["139.43","142.56"]}}
-{"key":"eci|Claude Fable 5","model":"Claude Fable 5","date":"2026-06-09","scores":{"eci":"164.12"},"ci":{"eci":["161.77","166.72"]}}
-{"key":"eci|Claude Fable 5.1","model":"Claude Fable 5.1","date":"2026-09-01","scores":{"eci":"166.94"},"ci":{"eci":["164.28","169.86"]}}
-{"key":"eci|Claude Fable 5.2","model":"Claude Fable 5.2","date":"2026-11-09","scores":{"eci":"173.16"},"ci":{"eci":["169.73","176.88"]}}
-{"key":"eci|Claude Haiku 4.5","model":"Claude Haiku 4.5","date":"2025-10-15","scores":{"eci":"142.76"},"ci":{"eci":["141.07","144.36"]}}
-{"key":"eci|Claude Haiku 5.5","model":"Claude Haiku 5.5","date":"2026-10-07","scores":{"eci":"160.19"},"ci":{"eci":["158.11","162.53"]}}
-{"key":"eci|Claude Instant","model":"Claude Instant","date":"2023-08-09","scores":{"eci":"114.08"},"ci":{"eci":["107.26","120.23"]}}
-{"key":"eci|Claude Opus 4","model":"Claude Opus 4","date":"2025-05-22","scores":{"eci":"142.86"},"ci":{"eci":["141.3","144.39"]}}
-{"key":"eci|Claude Opus 4.1","model":"Claude Opus 4.1","date":"2025-08-05","scores":{"eci":"144.75"},"ci":{"eci":["143.08","146.46"]}}
-{"key":"eci|Claude Opus 4.5","model":"Claude Opus 4.5","date":"2025-11-24","scores":{"eci":"151.84"},"ci":{"eci":["150.36","153.38"]}}
-{"key":"eci|Claude Opus 4.6","model":"Claude Opus 4.6","date":"2026-02-05","scores":{"eci":"156.34"},"ci":{"eci":["154.63","158.19"]}}
-{"key":"eci|Claude Opus 4.7","model":"Claude Opus 4.7","date":"2026-04-16","scores":{"eci":"157.48"},"ci":{"eci":["155.65","159.46"]}}
-{"key":"eci|Claude Opus 4.8","model":"Claude Opus 4.8","date":"2026-05-28","scores":{"eci":"159.87"},"ci":{"eci":["157.83","162.1"]}}
-{"key":"eci|Claude Opus 5","model":"Claude Opus 5","date":"2026-07-24","scores":{"eci":"164.63"},"ci":{"eci":["162.16","167.33"]}}
-{"key":"eci|Claude Opus 5.5","model":"Claude Opus 5.5","date":"2026-09-22","scores":{"eci":"168.51"},"ci":{"eci":["165.72","171.64"]}}
-{"key":"eci|Claude Sonnet 4","model":"Claude Sonnet 4","date":"2025-05-22","scores":{"eci":"141.87"},"ci":{"eci":["140.36","143.39"]}}
-{"key":"eci|Claude Sonnet 4.5","model":"Claude Sonnet 4.5","date":"2025-09-29","scores":{"eci":"147.59"},"ci":{"eci":["146.19","149.0"]}}
-{"key":"eci|Claude Sonnet 4.6","model":"Claude Sonnet 4.6","date":"2026-02-17","scores":{"eci":"152.88"},"ci":{"eci":["151.22","154.65"]}}
-{"key":"eci|Claude Sonnet 5","model":"Claude Sonnet 5","date":"2026-06-30","scores":{"eci":"156.87"},"ci":{"eci":["154.82","159.04"]}}
-{"key":"eci|Claude Sonnet 5.5","model":"Claude Sonnet 5.5","date":"2026-09-28","scores":{"eci":"166.43"},"ci":{"eci":["163.8","169.41"]}}
-{"key":"eci|CodeQwen1.5-7B","model":"CodeQwen1.5-7B","date":"2024-04-15","scores":{"eci":"75.44"},"ci":{"eci":["58.64","89.56"]}}
-{"key":"eci|DeepSeek Coder 33B","model":"DeepSeek Coder 33B","date":"2023-11-02","scores":{"eci":"76.82"},"ci":{"eci":["60.76","90.01"]}}
-{"key":"eci|DeepSeek Coder 6.7B","model":"DeepSeek Coder 6.7B","date":"2023-11-02","scores":{"eci":"68.08"},"ci":{"eci":["49.44","82.78"]}}
-{"key":"eci|DeepSeek V4 Flash 0731","model":"DeepSeek V4 Flash 0731","date":"2026-07-31","scores":{"eci":"154.45"},"ci":{"eci":["152.54","156.51"]}}
-{"key":"eci|DeepSeek V4 Pro 0813","model":"DeepSeek V4 Pro 0813","date":"2026-08-13","scores":{"eci":"155.98"},"ci":{"eci":["154.1","158.0"]}}
-{"key":"eci|DeepSeek V4.1 Flash","model":"DeepSeek V4.1 Flash","date":"2026-09-09","scores":{"eci":"156.98"},"ci":{"eci":["155.05","159.13"]}}
-{"key":"eci|DeepSeek V4.1 Flash 1017","model":"DeepSeek V4.1 Flash 1017","date":"2026-10-17","scores":{"eci":"159.39"},"ci":{"eci":["157.16","161.82"]}}
-{"key":"eci|DeepSeek-Coder-V2-Lite-Base","model":"DeepSeek-Coder-V2-Lite-Base","date":"2024-06-13","scores":{"eci":"99.63"},"ci":{"eci":["89.19","108.86"]}}
-{"key":"eci|DeepSeek-R1","model":"DeepSeek-R1","date":"2025-01-20","scores":{"eci":"138.56"},"ci":{"eci":["136.7","140.31"]}}
-{"key":"eci|DeepSeek-R1 (May 2025)","model":"DeepSeek-R1 (May 2025)","date":"2025-05-28","scores":{"eci":"140.7"},"ci":{"eci":["138.94","142.43"]}}
-{"key":"eci|DeepSeek-V2 (MoE-236B, May 2024)","model":"DeepSeek-V2 (MoE-236B, May 2024)","date":"2024-05-07","scores":{"eci":"120.78"},"ci":{"eci":["113.8","127.84"]}}
-{"key":"eci|DeepSeek-V3","model":"DeepSeek-V3","date":"2024-12-26","scores":{"eci":"131.65"},"ci":{"eci":["129.05","133.96"]}}
-{"key":"eci|DeepSeek-V3 (Mar 2025)","model":"DeepSeek-V3 (Mar 2025)","date":"2025-03-24","scores":{"eci":"135.25"},"ci":{"eci":["133.06","137.35"]}}
-{"key":"eci|DeepSeek-V3.1","model":"DeepSeek-V3.1","date":"2025-08-21","scores":{"eci":"140.88"},"ci":{"eci":["137.67","144.04"]}}
-{"key":"eci|DeepSeek-V3.2","model":"DeepSeek-V3.2","date":"2025-12-01","scores":{"eci":"146.24"},"ci":{"eci":["144.74","147.68"]}}
-{"key":"eci|DeepSeek-V3.2-Exp","model":"DeepSeek-V3.2-Exp","date":"2025-09-29","scores":{"eci":"144.42"},"ci":{"eci":["142.14","146.77"]}}
-{"key":"eci|DeepSeek-V4-Flash","model":"DeepSeek-V4-Flash","date":"2026-04-24","scores":{"eci":"146.83"},"ci":{"eci":["143.48","150.16"]}}
-{"key":"eci|DeepSeek-V4-Pro","model":"DeepSeek-V4-Pro","date":"2026-04-24","scores":{"eci":"150.22"},"ci":{"eci":["148.59","151.96"]}}
-{"key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","date":"2023-04-11","scores":{"eci":"56.37"},"ci":{"eci":["35.39","74.07"]}}
-{"key":"eci|Falcon 2 11B","model":"Falcon 2 11B","date":"2024-05-09","scores":{"eci":"99.51"},"ci":{"eci":["88.54","109.23"]}}
-{"key":"eci|Falcon-180B","model":"Falcon-180B","date":"2023-09-06","scores":{"eci":"107.17"},"ci":{"eci":["98.69","115.32"]}}
-{"key":"eci|Falcon-40B","model":"Falcon-40B","date":"2023-05-25","scores":{"eci":"91.11"},"ci":{"eci":["80.3","100.36"]}}
-{"key":"eci|Falcon-7B","model":"Falcon-7B","date":"2023-04-24","scores":{"eci":"73.82"},"ci":{"eci":["58.52","86.6"]}}
-{"key":"eci|GLM-4.7","model":"GLM-4.7","date":"2025-12-22","scores":{"eci":"143.37"},"ci":{"eci":["141.49","145.25"]}}
-{"key":"eci|GLM-5","model":"GLM-5","date":"2026-02-11","scores":{"eci":"146.49"},"ci":{"eci":["144.93","148.04"]}}
-{"key":"eci|GLM-5.1","model":"GLM-5.1","date":"2026-04-07","scores":{"eci":"150.71"},"ci":{"eci":["148.73","152.7"]}}
-{"key":"eci|GLM-5.2","model":"GLM-5.2","date":"2026-06-16","scores":{"eci":"153.05"},"ci":{"eci":["151.4","154.83"]}}
-{"key":"eci|GLM-5.3","model":"GLM-5.3","date":"2026-08-14","scores":{"eci":"157.03"},"ci":{"eci":["154.95","159.3"]}}
-{"key":"eci|GLM-5.3-Flash","model":"GLM-5.3-Flash","date":"2026-08-20","scores":{"eci":"153.76"},"ci":{"eci":["152.01","155.6"]}}
-{"key":"eci|GPT-3.5 Turbo (Jan 2024)","model":"GPT-3.5 Turbo (Jan 2024)","date":"2024-01-25","scores":{"eci":"112.94"},"ci":{"eci":["107.9","117.41"]}}
-{"key":"eci|GPT-3.5 Turbo (Jun 2023)","model":"GPT-3.5 Turbo (Jun 2023)","date":"2023-06-13","scores":{"eci":"106.07"},"ci":{"eci":["97.81","113.61"]}}
-{"key":"eci|GPT-3.5 Turbo (Nov 2023)","model":"GPT-3.5 Turbo (Nov 2023)","date":"2023-11-06","scores":{"eci":"112.73"},"ci":{"eci":["107.52","117.34"]}}
-{"key":"eci|GPT-4 (Jun 2023)","model":"GPT-4 (Jun 2023)","date":"2023-06-13","scores":{"eci":"119.91"},"ci":{"eci":["116.12","123.3"]}}
-{"key":"eci|GPT-4 (Mar 2023)","model":"GPT-4 (Mar 2023)","date":"2023-03-14","scores":{"eci":"121.59"},"ci":{"eci":["117.75","125.11"]}}
-{"key":"eci|GPT-4 Turbo (Apr 2024)","model":"GPT-4 Turbo (Apr 2024)","date":"2024-04-09","scores":{"eci":"125.83"},"ci":{"eci":["122.73","128.72"]}}
-{"key":"eci|GPT-4 Turbo (Nov 2023)","model":"GPT-4 Turbo (Nov 2023)","date":"2024-01-25","scores":{"eci":"124.74"},"ci":{"eci":["121.38","127.73"]}}
-{"key":"eci|GPT-4.1","model":"GPT-4.1","date":"2025-04-14","scores":{"eci":"136.08"},"ci":{"eci":["134.1","137.9"]}}
-{"key":"eci|GPT-4.1 mini","model":"GPT-4.1 mini","date":"2025-04-14","scores":{"eci":"134.21"},"ci":{"eci":["132.12","136.11"]}}
-{"key":"eci|GPT-4.1 nano","model":"GPT-4.1 nano","date":"2025-04-14","scores":{"eci":"126.76"},"ci":{"eci":["123.71","129.48"]}}
-{"key":"eci|GPT-4.5","model":"GPT-4.5","date":"2025-02-27","scores":{"eci":"136.45"},"ci":{"eci":["134.38","138.4"]}}
-{"key":"eci|GPT-4o (Aug 2024)","model":"GPT-4o (Aug 2024)","date":"2024-08-06","scores":{"eci":"127.09"},"ci":{"eci":["124.02","129.83"]}}
-{"key":"eci|GPT-4o (May 2024)","model":"GPT-4o (May 2024)","date":"2024-05-13","scores":{"eci":"128.14"},"ci":{"eci":["125.37","130.69"]}}
-{"key":"eci|GPT-4o (Nov 2024)","model":"GPT-4o (Nov 2024)","date":"2024-11-20","scores":{"eci":"128.76"},"ci":{"eci":["126.06","131.22"]}}
-{"key":"eci|GPT-4o mini","model":"GPT-4o mini","date":"2024-07-18","scores":{"eci":"123.79"},"ci":{"eci":["120.62","126.69"]}}
+{"key":"eci|Claude 3.5 Sonnet (October 2024)","model":"Claude 3.5 Sonnet (October 2024)","date":"2024-10-22","scores":{"eci":"133.28"},"ci":{"eci":["131.07","135.41"]}}
+{"key":"eci|Claude 3.7 Sonnet","model":"Claude 3.7 Sonnet","date":"2025-02-24","scores":{"eci":"140.99"},"ci":{"eci":["139.4","142.56"]}}
+{"key":"eci|Claude Fable 5","model":"Claude Fable 5","date":"2026-06-09","scores":{"eci":"163.93"},"ci":{"eci":["161.53","166.54"]}}
+{"key":"eci|Claude Fable 5.1","model":"Claude Fable 5.1","date":"2026-09-01","scores":{"eci":"166.71"},"ci":{"eci":["164.08","169.58"]}}
+{"key":"eci|Claude Fable 5.2","model":"Claude Fable 5.2","date":"2026-11-09","scores":{"eci":"172.87"},"ci":{"eci":["169.46","176.52"]}}
+{"key":"eci|Claude Haiku 4.5","model":"Claude Haiku 4.5","date":"2025-10-15","scores":{"eci":"142.68"},"ci":{"eci":["140.97","144.35"]}}
+{"key":"eci|Claude Haiku 5.5","model":"Claude Haiku 5.5","date":"2026-10-07","scores":{"eci":"160.08"},"ci":{"eci":["157.93","162.45"]}}
+{"key":"eci|Claude Instant","model":"Claude Instant","date":"2023-08-09","scores":{"eci":"114.22"},"ci":{"eci":["107.76","120.06"]}}
+{"key":"eci|Claude Opus 4","model":"Claude Opus 4","date":"2025-05-22","scores":{"eci":"142.76"},"ci":{"eci":["141.15","144.36"]}}
+{"key":"eci|Claude Opus 4.1","model":"Claude Opus 4.1","date":"2025-08-05","scores":{"eci":"144.7"},"ci":{"eci":["142.97","146.44"]}}
+{"key":"eci|Claude Opus 4.5","model":"Claude Opus 4.5","date":"2025-11-24","scores":{"eci":"151.7"},"ci":{"eci":["150.16","153.36"]}}
+{"key":"eci|Claude Opus 4.6","model":"Claude Opus 4.6","date":"2026-02-05","scores":{"eci":"156.21"},"ci":{"eci":["154.43","158.1"]}}
+{"key":"eci|Claude Opus 4.7","model":"Claude Opus 4.7","date":"2026-04-16","scores":{"eci":"157.34"},"ci":{"eci":["155.5","159.35"]}}
+{"key":"eci|Claude Opus 4.8","model":"Claude Opus 4.8","date":"2026-05-28","scores":{"eci":"159.71"},"ci":{"eci":["157.7","161.98"]}}
+{"key":"eci|Claude Opus 5","model":"Claude Opus 5","date":"2026-07-24","scores":{"eci":"164.41"},"ci":{"eci":["161.98","167.07"]}}
+{"key":"eci|Claude Opus 5.5","model":"Claude Opus 5.5","date":"2026-09-22","scores":{"eci":"168.27"},"ci":{"eci":["165.47","171.32"]}}
+{"key":"eci|Claude Sonnet 4","model":"Claude Sonnet 4","date":"2025-05-22","scores":{"eci":"141.82"},"ci":{"eci":["140.25","143.28"]}}
+{"key":"eci|Claude Sonnet 4.5","model":"Claude Sonnet 4.5","date":"2025-09-29","scores":{"eci":"147.53"},"ci":{"eci":["146.03","149.04"]}}
+{"key":"eci|Claude Sonnet 4.6","model":"Claude Sonnet 4.6","date":"2026-02-17","scores":{"eci":"152.74"},"ci":{"eci":["151.05","154.49"]}}
+{"key":"eci|Claude Sonnet 5","model":"Claude Sonnet 5","date":"2026-06-30","scores":{"eci":"156.75"},"ci":{"eci":["154.74","158.91"]}}
+{"key":"eci|Claude Sonnet 5.5","model":"Claude Sonnet 5.5","date":"2026-09-28","scores":{"eci":"166.15"},"ci":{"eci":["163.56","168.93"]}}
+{"key":"eci|CodeQwen1.5-7B","model":"CodeQwen1.5-7B","date":"2024-04-15","scores":{"eci":"75.91"},"ci":{"eci":["60.2","88.86"]}}
+{"key":"eci|DeepSeek Coder 33B","model":"DeepSeek Coder 33B","date":"2023-11-02","scores":{"eci":"77.26"},"ci":{"eci":["62.19","89.98"]}}
+{"key":"eci|DeepSeek Coder 6.7B","model":"DeepSeek Coder 6.7B","date":"2023-11-02","scores":{"eci":"68.56"},"ci":{"eci":["50.56","83.18"]}}
+{"key":"eci|DeepSeek V4 Flash 0731","model":"DeepSeek V4 Flash 0731","date":"2026-07-31","scores":{"eci":"154.34"},"ci":{"eci":["152.5","156.33"]}}
+{"key":"eci|DeepSeek V4 Pro 0813","model":"DeepSeek V4 Pro 0813","date":"2026-08-13","scores":{"eci":"155.85"},"ci":{"eci":["154.01","157.81"]}}
+{"key":"eci|DeepSeek V4.1 Flash","model":"DeepSeek V4.1 Flash","date":"2026-09-09","scores":{"eci":"156.86"},"ci":{"eci":["155.0","158.87"]}}
+{"key":"eci|DeepSeek V4.1 Flash 1017","model":"DeepSeek V4.1 Flash 1017","date":"2026-10-17","scores":{"eci":"159.23"},"ci":{"eci":["157.07","161.6"]}}
+{"key":"eci|DeepSeek-Coder-V2-Lite-Base","model":"DeepSeek-Coder-V2-Lite-Base","date":"2024-06-13","scores":{"eci":"99.88"},"ci":{"eci":["89.94","108.77"]}}
+{"key":"eci|DeepSeek-R1","model":"DeepSeek-R1","date":"2025-01-20","scores":{"eci":"138.57"},"ci":{"eci":["136.65","140.38"]}}
+{"key":"eci|DeepSeek-R1 (May 2025)","model":"DeepSeek-R1 (May 2025)","date":"2025-05-28","scores":{"eci":"140.68"},"ci":{"eci":["138.91","142.43"]}}
+{"key":"eci|DeepSeek-V2 (MoE-236B, May 2024)","model":"DeepSeek-V2 (MoE-236B, May 2024)","date":"2024-05-07","scores":{"eci":"120.8"},"ci":{"eci":["114.31","127.31"]}}
+{"key":"eci|DeepSeek-V3","model":"DeepSeek-V3","date":"2024-12-26","scores":{"eci":"131.64"},"ci":{"eci":["129.14","134.03"]}}
+{"key":"eci|DeepSeek-V3 (Mar 2025)","model":"DeepSeek-V3 (Mar 2025)","date":"2025-03-24","scores":{"eci":"135.27"},"ci":{"eci":["133.11","137.3"]}}
+{"key":"eci|DeepSeek-V3.1","model":"DeepSeek-V3.1","date":"2025-08-21","scores":{"eci":"140.83"},"ci":{"eci":["137.64","144.07"]}}
+{"key":"eci|DeepSeek-V3.2","model":"DeepSeek-V3.2","date":"2025-12-01","scores":{"eci":"146.21"},"ci":{"eci":["144.71","147.69"]}}
+{"key":"eci|DeepSeek-V3.2-Exp","model":"DeepSeek-V3.2-Exp","date":"2025-09-29","scores":{"eci":"144.4"},"ci":{"eci":["142.12","146.79"]}}
+{"key":"eci|DeepSeek-V4-Flash","model":"DeepSeek-V4-Flash","date":"2026-04-24","scores":{"eci":"146.87"},"ci":{"eci":["143.51","150.19"]}}
+{"key":"eci|DeepSeek-V4-Pro","model":"DeepSeek-V4-Pro","date":"2026-04-24","scores":{"eci":"150.15"},"ci":{"eci":["148.45","152.01"]}}
+{"key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","date":"2023-04-11","scores":{"eci":"56.94"},"ci":{"eci":["37.6","73.99"]}}
+{"key":"eci|Doubao Seed 1.8","model":"Doubao Seed 1.8","date":"2025-12-18","scores":{"eci":"145.54"},"ci":{"eci":["142.57","148.66"]}}
+{"key":"eci|Falcon 2 11B","model":"Falcon 2 11B","date":"2024-05-09","scores":{"eci":"99.73"},"ci":{"eci":["89.19","109.02"]}}
+{"key":"eci|Falcon-180B","model":"Falcon-180B","date":"2023-09-06","scores":{"eci":"107.25"},"ci":{"eci":["98.87","114.78"]}}
+{"key":"eci|Falcon-40B","model":"Falcon-40B","date":"2023-05-25","scores":{"eci":"91.31"},"ci":{"eci":["81.14","100.1"]}}
+{"key":"eci|Falcon-7B","model":"Falcon-7B","date":"2023-04-24","scores":{"eci":"74.1"},"ci":{"eci":["59.62","86.21"]}}
+{"key":"eci|GLM-4.7","model":"GLM-4.7","date":"2025-12-22","scores":{"eci":"143.37"},"ci":{"eci":["141.44","145.29"]}}
+{"key":"eci|GLM-5","model":"GLM-5","date":"2026-02-11","scores":{"eci":"146.45"},"ci":{"eci":["144.81","148.07"]}}
+{"key":"eci|GLM-5.1","model":"GLM-5.1","date":"2026-04-07","scores":{"eci":"150.63"},"ci":{"eci":["148.59","152.65"]}}
+{"key":"eci|GLM-5.2","model":"GLM-5.2","date":"2026-06-16","scores":{"eci":"153.02"},"ci":{"eci":["151.34","154.82"]}}
+{"key":"eci|GLM-5.3","model":"GLM-5.3","date":"2026-08-14","scores":{"eci":"156.87"},"ci":{"eci":["154.75","159.11"]}}
+{"key":"eci|GLM-5.3-Flash","model":"GLM-5.3-Flash","date":"2026-08-20","scores":{"eci":"153.58"},"ci":{"eci":["151.79","155.48"]}}
+{"key":"eci|GPT-3.5 Turbo (Jan 2024)","model":"GPT-3.5 Turbo (Jan 2024)","date":"2024-01-25","scores":{"eci":"112.97"},"ci":{"eci":["108.21","117.22"]}}
+{"key":"eci|GPT-3.5 Turbo (Jun 2023)","model":"GPT-3.5 Turbo (Jun 2023)","date":"2023-06-13","scores":{"eci":"106.19"},"ci":{"eci":["97.81","113.57"]}}
+{"key":"eci|GPT-3.5 Turbo (Nov 2023)","model":"GPT-3.5 Turbo (Nov 2023)","date":"2023-11-06","scores":{"eci":"112.73"},"ci":{"eci":["107.65","117.21"]}}
+{"key":"eci|GPT-4 (Jun 2023)","model":"GPT-4 (Jun 2023)","date":"2023-06-13","scores":{"eci":"119.92"},"ci":{"eci":["116.23","123.28"]}}
+{"key":"eci|GPT-4 (Mar 2023)","model":"GPT-4 (Mar 2023)","date":"2023-03-14","scores":{"eci":"121.63"},"ci":{"eci":["117.88","124.97"]}}
+{"key":"eci|GPT-4 Turbo (Apr 2024)","model":"GPT-4 Turbo (Apr 2024)","date":"2024-04-09","scores":{"eci":"125.91"},"ci":{"eci":["122.95","128.7"]}}
+{"key":"eci|GPT-4 Turbo (Nov 2023)","model":"GPT-4 Turbo (Nov 2023)","date":"2024-01-25","scores":{"eci":"124.8"},"ci":{"eci":["121.62","127.83"]}}
+{"key":"eci|GPT-4.1","model":"GPT-4.1","date":"2025-04-14","scores":{"eci":"136.11"},"ci":{"eci":["134.23","137.93"]}}
+{"key":"eci|GPT-4.1 mini","model":"GPT-4.1 mini","date":"2025-04-14","scores":{"eci":"134.26"},"ci":{"eci":["132.14","136.19"]}}
+{"key":"eci|GPT-4.1 nano","model":"GPT-4.1 nano","date":"2025-04-14","scores":{"eci":"126.85"},"ci":{"eci":["124.01","129.51"]}}
+{"key":"eci|GPT-4.5","model":"GPT-4.5","date":"2025-02-27","scores":{"eci":"136.4"},"ci":{"eci":["134.41","138.42"]}}
+{"key":"eci|GPT-4o (Aug 2024)","model":"GPT-4o (Aug 2024)","date":"2024-08-06","scores":{"eci":"127.18"},"ci":{"eci":["124.31","129.86"]}}
+{"key":"eci|GPT-4o (May 2024)","model":"GPT-4o (May 2024)","date":"2024-05-13","scores":{"eci":"128.11"},"ci":{"eci":["125.42","130.67"]}}
+{"key":"eci|GPT-4o (Nov 2024)","model":"GPT-4o (Nov 2024)","date":"2024-11-20","scores":{"eci":"128.75"},"ci":{"eci":["126.0","131.21"]}}
+{"key":"eci|GPT-4o mini","model":"GPT-4o mini","date":"2024-07-18","scores":{"eci":"123.89"},"ci":{"eci":["120.84","126.67"]}}
 {"key":"eci|GPT-5","model":"GPT-5","date":"2025-08-07","scores":{"eci":"150.0"}}
-{"key":"eci|GPT-5 Pro","model":"GPT-5 Pro","date":"2025-10-07","scores":{"eci":"151.29"},"ci":{"eci":["149.38","153.29"]}}
-{"key":"eci|GPT-5 mini","model":"GPT-5 mini","date":"2025-08-07","scores":{"eci":"146.06"},"ci":{"eci":["144.53","147.58"]}}
-{"key":"eci|GPT-5 nano","model":"GPT-5 nano","date":"2025-08-07","scores":{"eci":"139.1"},"ci":{"eci":["137.16","140.91"]}}
-{"key":"eci|GPT-5.1","model":"GPT-5.1","date":"2025-11-13","scores":{"eci":"150.96"},"ci":{"eci":["149.44","152.62"]}}
-{"key":"eci|GPT-5.2","model":"GPT-5.2","date":"2025-12-11","scores":{"eci":"154.52"},"ci":{"eci":["152.91","156.19"]}}
-{"key":"eci|GPT-5.2 Pro","model":"GPT-5.2 Pro","date":"2025-12-11","scores":{"eci":"157.36"},"ci":{"eci":["155.12","159.9"]}}
-{"key":"eci|GPT-5.4","model":"GPT-5.4","date":"2026-03-05","scores":{"eci":"157.88"},"ci":{"eci":["156.03","159.96"]}}
-{"key":"eci|GPT-5.4 Mini","model":"GPT-5.4 Mini","date":"2026-03-17","scores":{"eci":"149.38"},"ci":{"eci":["147.75","151.03"]}}
-{"key":"eci|GPT-5.4 Nano","model":"GPT-5.4 Nano","date":"2026-03-17","scores":{"eci":"146.38"},"ci":{"eci":["144.75","147.93"]}}
-{"key":"eci|GPT-5.4 Pro","model":"GPT-5.4 Pro","date":"2026-03-05","scores":{"eci":"160.3"},"ci":{"eci":["157.95","162.91"]}}
-{"key":"eci|GPT-5.5","model":"GPT-5.5","date":"2026-04-23","scores":{"eci":"160.19"},"ci":{"eci":["158.17","162.41"]}}
-{"key":"eci|GPT-5.5 Pro","model":"GPT-5.5 Pro","date":"2026-04-23","scores":{"eci":"162.78"},"ci":{"eci":["160.16","165.71"]}}
-{"key":"eci|GPT-5.6 Luna","model":"GPT-5.6 Luna","date":"2026-07-09","scores":{"eci":"156.73"},"ci":{"eci":["154.86","158.69"]}}
-{"key":"eci|GPT-5.6 Sol","model":"GPT-5.6 Sol","date":"2026-07-09","scores":{"eci":"162.97"},"ci":{"eci":["160.66","165.54"]}}
-{"key":"eci|GPT-5.6 Terra","model":"GPT-5.6 Terra","date":"2026-07-09","scores":{"eci":"160.74"},"ci":{"eci":["158.57","163.15"]}}
-{"key":"eci|GPT-6 Astra","model":"GPT-6 Astra","date":"2026-09-03","scores":{"eci":"169.09"},"ci":{"eci":["166.22","172.36"]}}
-{"key":"eci|GPT-6 Luna","model":"GPT-6 Luna","date":"2026-09-22","scores":{"eci":"156.4"},"ci":{"eci":["154.56","158.35"]}}
-{"key":"eci|GPT-6 Sol","model":"GPT-6 Sol","date":"2026-09-22","scores":{"eci":"163.69"},"ci":{"eci":["161.3","166.27"]}}
-{"key":"eci|GPT-6.1 Sol","model":"GPT-6.1 Sol","date":"2026-09-29","scores":{"eci":"168.49"},"ci":{"eci":["165.62","171.66"]}}
-{"key":"eci|GPT-6.1 Terra","model":"GPT-6.1 Terra","date":"2026-10-26","scores":{"eci":"167.35"},"ci":{"eci":["164.52","170.48"]}}
-{"key":"eci|GPT-6.2 Astra","model":"GPT-6.2 Astra","date":"2026-11-17","scores":{"eci":"171.64"},"ci":{"eci":["168.26","175.45"]}}
-{"key":"eci|GPT-6.2 Sol","model":"GPT-6.2 Sol","date":"2026-11-17","scores":{"eci":"162.63"},"ci":{"eci":["159.55","165.99"]}}
-{"key":"eci|Gemini 1.5 Flash (May 2024)","model":"Gemini 1.5 Flash (May 2024)","date":"2024-05-23","scores":{"eci":"120.6"},"ci":{"eci":["116.59","124.24"]}}
-{"key":"eci|Gemini 1.5 Flash (Sep 2024)","model":"Gemini 1.5 Flash (Sep 2024)","date":"2024-09-24","scores":{"eci":"127.01"},"ci":{"eci":["123.93","129.76"]}}
-{"key":"eci|Gemini 1.5 Pro (May 2024)","model":"Gemini 1.5 Pro (May 2024)","date":"2024-05-14","scores":{"eci":"125.39"},"ci":{"eci":["122.2","128.29"]}}
-{"key":"eci|Gemini 1.5 Pro (Sept 2024)","model":"Gemini 1.5 Pro (Sept 2024)","date":"2024-09-24","scores":{"eci":"130.47"},"ci":{"eci":["127.75","132.96"]}}
-{"key":"eci|Gemini 2.0 Flash (Feb 2025)","model":"Gemini 2.0 Flash (Feb 2025)","date":"2025-02-05","scores":{"eci":"133.98"},"ci":{"eci":["131.62","136.16"]}}
-{"key":"eci|Gemini 2.0 Flash Thinking (Jan 2025)","model":"Gemini 2.0 Flash Thinking (Jan 2025)","date":"2025-01-21","scores":{"eci":"133.66"},"ci":{"eci":["130.67","136.34"]}}
-{"key":"eci|Gemini 2.0 Pro","model":"Gemini 2.0 Pro","date":"2025-02-05","scores":{"eci":"135.41"},"ci":{"eci":["132.66","138.04"]}}
-{"key":"eci|Gemini 2.5 Flash (Apr 2025)","model":"Gemini 2.5 Flash (Apr 2025)","date":"2025-04-17","scores":{"eci":"140.74"},"ci":{"eci":["138.46","142.95"]}}
-{"key":"eci|Gemini 2.5 Flash (Jun 2025)","model":"Gemini 2.5 Flash (Jun 2025)","date":"2025-06-17","scores":{"eci":"140.79"},"ci":{"eci":["138.29","143.01"]}}
-{"key":"eci|Gemini 2.5 Flash (May 2025)","model":"Gemini 2.5 Flash (May 2025)","date":"2025-05-20","scores":{"eci":"141.58"},"ci":{"eci":["139.41","143.66"]}}
-{"key":"eci|Gemini 2.5 Flash (Sep 2025)","model":"Gemini 2.5 Flash (Sep 2025)","date":"2025-09-25","scores":{"eci":"141.93"},"ci":{"eci":["139.15","144.61"]}}
-{"key":"eci|Gemini 2.5 Flash-Lite (Jun 2025)","model":"Gemini 2.5 Flash-Lite (Jun 2025)","date":"2025-06-17","scores":{"eci":"133.02"},"ci":{"eci":["129.21","136.5"]}}
-{"key":"eci|Gemini 2.5 Pro (Jun 2025)","model":"Gemini 2.5 Pro (Jun 2025)","date":"2025-06-05","scores":{"eci":"144.88"},"ci":{"eci":["143.49","146.22"]}}
-{"key":"eci|Gemini 2.5 Pro (Mar 2025)","model":"Gemini 2.5 Pro (Mar 2025)","date":"2025-03-31","scores":{"eci":"143.97"},"ci":{"eci":["142.03","145.95"]}}
-{"key":"eci|Gemini 2.5 Pro (May 2025)","model":"Gemini 2.5 Pro (May 2025)","date":"2025-05-06","scores":{"eci":"140.64"},"ci":{"eci":["138.33","142.96"]}}
-{"key":"eci|Gemini 3 Flash","model":"Gemini 3 Flash","date":"2025-12-17","scores":{"eci":"152.37"},"ci":{"eci":["150.8","153.95"]}}
-{"key":"eci|Gemini 3 Pro","model":"Gemini 3 Pro","date":"2025-11-18","scores":{"eci":"153.03"},"ci":{"eci":["151.46","154.65"]}}
-{"key":"eci|Gemini 3.1 Flash-Lite","model":"Gemini 3.1 Flash-Lite","date":"2026-03-03","scores":{"eci":"145.05"},"ci":{"eci":["142.88","147.19"]}}
-{"key":"eci|Gemini 3.1 Pro","model":"Gemini 3.1 Pro","date":"2026-02-19","scores":{"eci":"156.26"},"ci":{"eci":["154.53","158.13"]}}
-{"key":"eci|Gemini 3.5 Flash","model":"Gemini 3.5 Flash","date":"2026-05-19","scores":{"eci":"155.45"},"ci":{"eci":["153.67","157.34"]}}
-{"key":"eci|Gemini 3.5 Flash-Lite","model":"Gemini 3.5 Flash-Lite","date":"2026-07-21","scores":{"eci":"145.63"},"ci":{"eci":["143.97","147.26"]}}
-{"key":"eci|Gemini 3.6 Flash","model":"Gemini 3.6 Flash","date":"2026-07-21","scores":{"eci":"155.25"},"ci":{"eci":["153.42","157.23"]}}
-{"key":"eci|Gemini 3.7 Flash","model":"Gemini 3.7 Flash","date":"2026-08-13","scores":{"eci":"158.39"},"ci":{"eci":["156.42","160.51"]}}
-{"key":"eci|Gemini 3.8 Flash","model":"Gemini 3.8 Flash","date":"2026-09-02","scores":{"eci":"158.8"},"ci":{"eci":["156.85","160.97"]}}
-{"key":"eci|Gemini 4 Argon","model":"Gemini 4 Argon","date":"2026-10-13","scores":{"eci":"166.52"},"ci":{"eci":["163.83","169.5"]}}
-{"key":"eci|Gemini 4 Carbon","model":"Gemini 4 Carbon","date":"2026-11-10","scores":{"eci":"169.1"},"ci":{"eci":["166.14","172.48"]}}
-{"key":"eci|Gemini 4 Hydrogen","model":"Gemini 4 Hydrogen","date":"2026-11-12","scores":{"eci":"166.53"},"ci":{"eci":["163.74","169.59"]}}
-{"key":"eci|Gemini 4 Neon","model":"Gemini 4 Neon","date":"2026-11-18","scores":{"eci":"171.79"},"ci":{"eci":["168.42","175.65"]}}
-{"key":"eci|Gemma 2 27B","model":"Gemma 2 27B","date":"2024-06-24","scores":{"eci":"118.66"},"ci":{"eci":["114.47","122.36"]}}
-{"key":"eci|Gemma 2 9B","model":"Gemma 2 9B","date":"2024-06-24","scores":{"eci":"112.46"},"ci":{"eci":["106.83","117.29"]}}
-{"key":"eci|Gemma 2B","model":"Gemma 2B","date":"2024-02-21","scores":{"eci":"76.36"},"ci":{"eci":["62.13","88.08"]}}
-{"key":"eci|Gemma 3 27B","model":"Gemma 3 27B","date":"2025-03-12","scores":{"eci":"127.56"},"ci":{"eci":["124.46","130.33"]}}
-{"key":"eci|Gemma 4 26B A4B","model":"Gemma 4 26B A4B","date":"2026-04-02","scores":{"eci":"141.59"},"ci":{"eci":["139.12","144.02"]}}
-{"key":"eci|Gemma 4 31B IT","model":"Gemma 4 31B IT","date":"2026-04-02","scores":{"eci":"144.2"},"ci":{"eci":["141.81","146.67"]}}
-{"key":"eci|Gemma 7B","model":"Gemma 7B","date":"2024-02-21","scores":{"eci":"103.32"},"ci":{"eci":["95.37","110.09"]}}
-{"key":"eci|Grok 3","model":"Grok 3","date":"2025-04-09","scores":{"eci":"137.49"},"ci":{"eci":["135.57","139.35"]}}
-{"key":"eci|Grok 4","model":"Grok 4","date":"2025-07-09","scores":{"eci":"146.97"},"ci":{"eci":["145.47","148.49"]}}
-{"key":"eci|Grok 4 Fast","model":"Grok 4 Fast","date":"2025-09-19","scores":{"eci":"144.32"},"ci":{"eci":["142.21","146.41"]}}
-{"key":"eci|Grok 4.20","model":"Grok 4.20","date":"2026-02-17","scores":{"eci":"152.34"},"ci":{"eci":["150.64","154.09"]}}
-{"key":"eci|Grok 4.3 Beta","model":"Grok 4.3 Beta","date":"2026-04-17","scores":{"eci":"149.95"},"ci":{"eci":["148.08","151.9"]}}
-{"key":"eci|Grok 4.5","model":"Grok 4.5","date":"2026-07-08","scores":{"eci":"154.97"},"ci":{"eci":["153.21","156.86"]}}
-{"key":"eci|Grok 4.6","model":"Grok 4.6","date":"2026-08-12","scores":{"eci":"157.75"},"ci":{"eci":["155.81","159.82"]}}
-{"key":"eci|Grok 4.7","model":"Grok 4.7","date":"2026-09-21","scores":{"eci":"156.38"},"ci":{"eci":["154.49","158.39"]}}
-{"key":"eci|Grok-2 (Dec 2024)","model":"Grok-2 (Dec 2024)","date":"2024-12-12","scores":{"eci":"129.77"},"ci":{"eci":["126.96","132.35"]}}
-{"key":"eci|Grok-3 mini","model":"Grok-3 mini","date":"2025-06-24","scores":{"eci":"139.86"},"ci":{"eci":["138.1","141.57"]}}
-{"key":"eci|INTELLECT-1","model":"INTELLECT-1","date":"2024-11-29","scores":{"eci":"83.79"},"ci":{"eci":["70.83","94.59"]}}
-{"key":"eci|Inkling","model":"Inkling","date":"2026-07-15","scores":{"eci":"148.44"},"ci":{"eci":["146.93","150.04"]}}
-{"key":"eci|Inkling 2 Mini","model":"Inkling 2 Mini","date":"2026-11-20","scores":{"eci":"153.0"},"ci":{"eci":["150.78","155.32"]}}
-{"key":"eci|Inkling-Small","model":"Inkling-Small","date":"2026-07-15","scores":{"eci":"150.84"},"ci":{"eci":["149.13","152.61"]}}
-{"key":"eci|Kimi K2 (Jul 2025)","model":"Kimi K2 (Jul 2025)","date":"2025-07-12","scores":{"eci":"141.23"},"ci":{"eci":["138.42","143.82"]}}
-{"key":"eci|Kimi K2 Thinking","model":"Kimi K2 Thinking","date":"2025-11-06","scores":{"eci":"145.47"},"ci":{"eci":["143.69","147.25"]}}
-{"key":"eci|Kimi K2.5","model":"Kimi K2.5","date":"2026-01-27","scores":{"eci":"148.79"},"ci":{"eci":["147.32","150.3"]}}
-{"key":"eci|Kimi K2.6","model":"Kimi K2.6","date":"2026-04-20","scores":{"eci":"151.74"},"ci":{"eci":["150.01","153.54"]}}
-{"key":"eci|Kimi K2.7 Code","model":"Kimi K2.7 Code","date":"2026-06-12","scores":{"eci":"151.13"},"ci":{"eci":["149.19","153.15"]}}
-{"key":"eci|Kimi K3","model":"Kimi K3","date":"2026-07-16","scores":{"eci":"158.55"},"ci":{"eci":["156.6","160.68"]}}
-{"key":"eci|Kimi K3.1 Pro","model":"Kimi K3.1 Pro","date":"2026-10-23","scores":{"eci":"161.11"},"ci":{"eci":["158.88","163.52"]}}
-{"key":"eci|LLaMA-13B","model":"LLaMA-13B","date":"2023-02-24","scores":{"eci":"85.76"},"ci":{"eci":["73.92","96.01"]}}
-{"key":"eci|LLaMA-33B","model":"LLaMA-33B","date":"2023-02-24","scores":{"eci":"96.86"},"ci":{"eci":["87.54","104.99"]}}
-{"key":"eci|LLaMA-65B","model":"LLaMA-65B","date":"2023-02-24","scores":{"eci":"101.68"},"ci":{"eci":["93.11","109.03"]}}
-{"key":"eci|LLaMA-7B","model":"LLaMA-7B","date":"2023-02-24","scores":{"eci":"77.9"},"ci":{"eci":["63.63","89.84"]}}
-{"key":"eci|Llama 2-13B","model":"Llama 2-13B","date":"2023-07-18","scores":{"eci":"96.76"},"ci":{"eci":["87.77","104.54"]}}
-{"key":"eci|Llama 2-34B","model":"Llama 2-34B","date":"2023-07-18","scores":{"eci":"94.21"},"ci":{"eci":["84.01","102.84"]}}
-{"key":"eci|Llama 2-70B","model":"Llama 2-70B","date":"2023-07-18","scores":{"eci":"105.81"},"ci":{"eci":["99.73","111.28"]}}
-{"key":"eci|Llama 2-7B","model":"Llama 2-7B","date":"2023-07-18","scores":{"eci":"83.68"},"ci":{"eci":["71.14","94.23"]}}
-{"key":"eci|Llama 3-70B","model":"Llama 3-70B","date":"2024-04-18","scores":{"eci":"121.35"},"ci":{"eci":["117.55","124.83"]}}
-{"key":"eci|Llama 3-8B","model":"Llama 3-8B","date":"2024-04-18","scores":{"eci":"109.2"},"ci":{"eci":["103.72","114.18"]}}
-{"key":"eci|Llama 3.1-405B","model":"Llama 3.1-405B","date":"2024-07-23","scores":{"eci":"127.89"},"ci":{"eci":["124.95","130.53"]}}
-{"key":"eci|Llama 3.1-70B","model":"Llama 3.1-70B","date":"2024-07-23","scores":{"eci":"124.72"},"ci":{"eci":["121.5","127.65"]}}
-{"key":"eci|Llama 3.1-8B","model":"Llama 3.1-8B","date":"2024-07-23","scores":{"eci":"110.95"},"ci":{"eci":["105.33","115.89"]}}
-{"key":"eci|Llama 3.2 90B","model":"Llama 3.2 90B","date":"2024-09-24","scores":{"eci":"122.9"},"ci":{"eci":["119.11","126.24"]}}
-{"key":"eci|Llama 3.3 70B","model":"Llama 3.3 70B","date":"2024-12-06","scores":{"eci":"126.18"},"ci":{"eci":["123.13","128.89"]}}
-{"key":"eci|Llama 4 Maverick","model":"Llama 4 Maverick","date":"2025-04-06","scores":{"eci":"132.19"},"ci":{"eci":["129.88","134.29"]}}
-{"key":"eci|Llama 4 Scout","model":"Llama 4 Scout","date":"2025-04-05","scores":{"eci":"127.69"},"ci":{"eci":["124.89","130.18"]}}
-{"key":"eci|MPT-30B","model":"MPT-30B","date":"2023-06-22","scores":{"eci":"85.7"},"ci":{"eci":["73.44","95.88"]}}
-{"key":"eci|MPT-7B","model":"MPT-7B","date":"2023-05-05","scores":{"eci":"74.12"},"ci":{"eci":["59.49","86.63"]}}
-{"key":"eci|MiniMax-M3","model":"MiniMax-M3","date":"2026-06-01","scores":{"eci":"147.82"},"ci":{"eci":["145.68","149.94"]}}
-{"key":"eci|Mistral 7B v0.1","model":"Mistral 7B v0.1","date":"2023-09-27","scores":{"eci":"102.95"},"ci":{"eci":["95.35","109.62"]}}
-{"key":"eci|Mistral Large","model":"Mistral Large","date":"2024-02-26","scores":{"eci":"119.92"},"ci":{"eci":["115.64","123.57"]}}
-{"key":"eci|Mistral Large 2 (Jul 2024)","model":"Mistral Large 2 (Jul 2024)","date":"2024-07-24","scores":{"eci":"126.43"},"ci":{"eci":["123.24","129.34"]}}
-{"key":"eci|Mistral Large 4","model":"Mistral Large 4","date":"2026-10-29","scores":{"eci":"154.6"},"ci":{"eci":["151.88","157.42"]}}
-{"key":"eci|Mistral Large 4 Preview","model":"Mistral Large 4 Preview","date":"2026-10-06","scores":{"eci":"152.78"},"ci":{"eci":["150.93","154.73"]}}
-{"key":"eci|Mistral Medium 3","model":"Mistral Medium 3","date":"2025-05-07","scores":{"eci":"132.82"},"ci":{"eci":["130.24","135.19"]}}
-{"key":"eci|Mistral Medium 3.5","model":"Mistral Medium 3.5","date":"2026-04-28","scores":{"eci":"141.65"},"ci":{"eci":["138.47","144.68"]}}
-{"key":"eci|Mistral NeMo","model":"Mistral NeMo","date":"2024-07-18","scores":{"eci":"113.85"},"ci":{"eci":["108.56","118.54"]}}
-{"key":"eci|Mixtral 8x22B","model":"Mixtral 8x22B","date":"2024-04-17","scores":{"eci":"118.74"},"ci":{"eci":["114.49","122.43"]}}
-{"key":"eci|Mixtral 8x7B","model":"Mixtral 8x7B","date":"2023-12-11","scores":{"eci":"113.27"},"ci":{"eci":["108.23","117.63"]}}
-{"key":"eci|Muse Ember","model":"Muse Ember","date":"2026-11-09","scores":{"eci":"158.7"},"ci":{"eci":["156.01","161.48"]}}
-{"key":"eci|Muse Spark","model":"Muse Spark","date":"2026-04-08","scores":{"eci":"153.16"},"ci":{"eci":["150.96","155.42"]}}
-{"key":"eci|Muse Spark 1.1","model":"Muse Spark 1.1","date":"2026-07-09","scores":{"eci":"154.86"},"ci":{"eci":["152.26","157.6"]}}
-{"key":"eci|Muse Spark 1.2","model":"Muse Spark 1.2","date":"2026-08-05","scores":{"eci":"154.97"},"ci":{"eci":["152.71","157.33"]}}
-{"key":"eci|Muse Spark 1.3","model":"Muse Spark 1.3","date":"2026-09-02","scores":{"eci":"158.2"},"ci":{"eci":["156.11","160.47"]}}
-{"key":"eci|Muse Spark Open","model":"Muse Spark Open","date":"2026-10-15","scores":{"eci":"155.47"},"ci":{"eci":["153.42","157.63"]}}
-{"key":"eci|Muse Wonder","model":"Muse Wonder","date":"2026-10-12","scores":{"eci":"161.84"},"ci":{"eci":["159.56","164.37"]}}
-{"key":"eci|Nemotron 3 Ultra","model":"Nemotron 3 Ultra","date":"2026-06-04","scores":{"eci":"147.0"},"ci":{"eci":["144.9","149.11"]}}
-{"key":"eci|Nemotron-4 15B","model":"Nemotron-4 15B","date":"2024-02-26","scores":{"eci":"99.49"},"ci":{"eci":["90.22","107.56"]}}
-{"key":"eci|PaLM 2-L","model":"PaLM 2-L","date":"2023-05-17","scores":{"eci":"113.98"},"ci":{"eci":["99.17","129.56"]}}
-{"key":"eci|PaLM 2-M","model":"PaLM 2-M","date":"2023-05-17","scores":{"eci":"98.33"},"ci":{"eci":["85.53","109.87"]}}
-{"key":"eci|PaLM 2-S","model":"PaLM 2-S","date":"2023-05-17","scores":{"eci":"94.15"},"ci":{"eci":["81.03","105.84"]}}
-{"key":"eci|Phi-1.5","model":"Phi-1.5","date":"2023-09-11","scores":{"eci":"68.97"},"ci":{"eci":["51.43","83.77"]}}
-{"key":"eci|Phi-2","model":"Phi-2","date":"2023-12-12","scores":{"eci":"96.58"},"ci":{"eci":["86.83","104.87"]}}
-{"key":"eci|Phi-4","model":"Phi-4","date":"2024-12-12","scores":{"eci":"129.24"},"ci":{"eci":["126.22","131.92"]}}
-{"key":"eci|QwQ-32B","model":"QwQ-32B","date":"2025-03-05","scores":{"eci":"136.48"},"ci":{"eci":["133.73","139.06"]}}
-{"key":"eci|Qwen 3.5 Flash (hosted 35B-A3B)","model":"Qwen 3.5 Flash (hosted 35B-A3B)","date":"2026-02-25","scores":{"eci":"143.88"},"ci":{"eci":["141.97","145.81"]}}
-{"key":"eci|Qwen 3.5 Plus (hosted 397B-A17B)","model":"Qwen 3.5 Plus (hosted 397B-A17B)","date":"2026-02-16","scores":{"eci":"147.29"},"ci":{"eci":["145.39","149.16"]}}
-{"key":"eci|Qwen 3.6 35B-A3B","model":"Qwen 3.6 35B-A3B","date":"2026-04-14","scores":{"eci":"144.08"},"ci":{"eci":["142.24","145.92"]}}
-{"key":"eci|Qwen 3.6 Flash","model":"Qwen 3.6 Flash","date":"2026-04-27","scores":{"eci":"143.81"},"ci":{"eci":["141.94","145.72"]}}
-{"key":"eci|Qwen 3.6 Max (Preview)","model":"Qwen 3.6 Max (Preview)","date":"2026-04-20","scores":{"eci":"149.88"},"ci":{"eci":["147.86","151.99"]}}
-{"key":"eci|Qwen 3.6 Plus","model":"Qwen 3.6 Plus","date":"2026-03-31","scores":{"eci":"148.88"},"ci":{"eci":["146.86","150.89"]}}
-{"key":"eci|Qwen 3.8 27B","model":"Qwen 3.8 27B","date":"2026-08-14","scores":{"eci":"152.69"},"ci":{"eci":["150.72","154.76"]}}
-{"key":"eci|Qwen 3.8 Max","model":"Qwen 3.8 Max","date":"2026-08-02","scores":{"eci":"157.55"},"ci":{"eci":["155.51","159.78"]}}
-{"key":"eci|Qwen-14B","model":"Qwen-14B","date":"2023-09-24","scores":{"eci":"101.93"},"ci":{"eci":["93.12","109.53"]}}
-{"key":"eci|Qwen-1_8B","model":"Qwen-1_8B","date":"2023-11-30","scores":{"eci":"60.51"},"ci":{"eci":["41.74","76.35"]}}
-{"key":"eci|Qwen-7B","model":"Qwen-7B","date":"2023-09-28","scores":{"eci":"89.41"},"ci":{"eci":["78.02","98.89"]}}
-{"key":"eci|Qwen2-72B","model":"Qwen2-72B","date":"2024-06-07","scores":{"eci":"122.36"},"ci":{"eci":["118.6","125.69"]}}
-{"key":"eci|Qwen2.5-72B","model":"Qwen2.5-72B","date":"2024-09-19","scores":{"eci":"127.19"},"ci":{"eci":["124.37","129.76"]}}
-{"key":"eci|Qwen2.5-Coder (1.5B)","model":"Qwen2.5-Coder (1.5B)","date":"2024-09-18","scores":{"eci":"89.58"},"ci":{"eci":["76.66","100.6"]}}
-{"key":"eci|Qwen2.5-Coder (7B)","model":"Qwen2.5-Coder (7B)","date":"2024-09-18","scores":{"eci":"107.8"},"ci":{"eci":["98.84","115.98"]}}
-{"key":"eci|Qwen2.5-Coder-0.5B","model":"Qwen2.5-Coder-0.5B","date":"2024-09-18","scores":{"eci":"68.69"},"ci":{"eci":["49.41","84.35"]}}
-{"key":"eci|Qwen2.5-Coder-14B","model":"Qwen2.5-Coder-14B","date":"2024-09-18","scores":{"eci":"113.9"},"ci":{"eci":["105.06","122.16"]}}
-{"key":"eci|Qwen2.5-Coder-32B","model":"Qwen2.5-Coder-32B","date":"2024-09-18","scores":{"eci":"118.64"},"ci":{"eci":["109.55","127.6"]}}
-{"key":"eci|Qwen2.5-Coder-3B","model":"Qwen2.5-Coder-3B","date":"2024-09-18","scores":{"eci":"97.21"},"ci":{"eci":["83.52","109.06"]}}
-{"key":"eci|Qwen2.5-Max","model":"Qwen2.5-Max","date":"2025-01-25","scores":{"eci":"131.17"},"ci":{"eci":["128.46","133.63"]}}
-{"key":"eci|Qwen3-14B","model":"Qwen3-14B","date":"2025-04-29","scores":{"eci":"136.09"},"ci":{"eci":["133.32","138.63"]}}
-{"key":"eci|Qwen3-235B-A22B","model":"Qwen3-235B-A22B","date":"2025-04-28","scores":{"eci":"138.39"},"ci":{"eci":["136.07","140.63"]}}
-{"key":"eci|Qwen3-235B-A22B-Instruct (Jul 2025)","model":"Qwen3-235B-A22B-Instruct (Jul 2025)","date":"2025-07-25","scores":{"eci":"137.94"},"ci":{"eci":["135.61","140.02"]}}
-{"key":"eci|Qwen3-235B-A22B-Thinking (Jul 2025)","model":"Qwen3-235B-A22B-Thinking (Jul 2025)","date":"2025-07-25","scores":{"eci":"143.27"},"ci":{"eci":["141.36","145.15"]}}
-{"key":"eci|Qwen3-30B-A3B","model":"Qwen3-30B-A3B","date":"2025-04-29","scores":{"eci":"134.18"},"ci":{"eci":["131.46","136.71"]}}
-{"key":"eci|Qwen3-30B-A3B-Instruct (Jul 2025)","model":"Qwen3-30B-A3B-Instruct (Jul 2025)","date":"2025-07-29","scores":{"eci":"134.91"},"ci":{"eci":["132.02","137.68"]}}
-{"key":"eci|Qwen3-30B-A3B-Thinking (Jul 2025)","model":"Qwen3-30B-A3B-Thinking (Jul 2025)","date":"2025-07-30","scores":{"eci":"138.33"},"ci":{"eci":["135.64","140.86"]}}
-{"key":"eci|Qwen3-32B","model":"Qwen3-32B","date":"2025-04-29","scores":{"eci":"136.87"},"ci":{"eci":["134.46","139.2"]}}
-{"key":"eci|Qwen3-8B","model":"Qwen3-8B","date":"2025-04-28","scores":{"eci":"132.1"},"ci":{"eci":["129.13","134.75"]}}
-{"key":"eci|Qwen3-Max","model":"Qwen3-Max","date":"2025-09-24","scores":{"eci":"142.45"},"ci":{"eci":["140.37","144.47"]}}
-{"key":"eci|Qwen3.5 397B-A17B","model":"Qwen3.5 397B-A17B","date":"2026-02-13","scores":{"eci":"147.92"},"ci":{"eci":["145.8","150.03"]}}
-{"key":"eci|Qwen3.5-35B-A3B","model":"Qwen3.5-35B-A3B","date":"2026-02-24","scores":{"eci":"144.06"},"ci":{"eci":["141.56","146.7"]}}
-{"key":"eci|Qwen3.5-9B","model":"Qwen3.5-9B","date":"2026-02-24","scores":{"eci":"139.51"},"ci":{"eci":["137.29","141.71"]}}
-{"key":"eci|Qwen3.6 27B","model":"Qwen3.6 27B","date":"2026-04-22","scores":{"eci":"146.75"},"ci":{"eci":["144.64","148.87"]}}
-{"key":"eci|Qwen3.7-Max","model":"Qwen3.7-Max","date":"2026-05-19","scores":{"eci":"154.64"},"ci":{"eci":["152.69","156.72"]}}
-{"key":"eci|Qwen3.7-Plus","model":"Qwen3.7-Plus","date":"2026-06-02","scores":{"eci":"147.96"},"ci":{"eci":["145.95","149.99"]}}
-{"key":"eci|Qwen3.8 Max (0902)","model":"Qwen3.8 Max (0902)","date":"2026-09-01","scores":{"eci":"155.95"},"ci":{"eci":["153.86","158.15"]}}
-{"key":"eci|Qwen4-Max","model":"Qwen4-Max","date":"2026-11-16","scores":{"eci":"159.97"},"ci":{"eci":["157.73","162.44"]}}
-{"key":"eci|RedPajama-INCITE-7B-Base","model":"RedPajama-INCITE-7B-Base","date":"2023-05-04","scores":{"eci":"58.47"},"ci":{"eci":["37.99","75.5"]}}
-{"key":"eci|Stable Beluga 2","model":"Stable Beluga 2","date":"2023-07-20","scores":{"eci":"109.59"},"ci":{"eci":["102.07","116.37"]}}
-{"key":"eci|StarCoder 2 15B","model":"StarCoder 2 15B","date":"2024-02-20","scores":{"eci":"96.48"},"ci":{"eci":["85.13","106.35"]}}
-{"key":"eci|StarCoder 2 3B","model":"StarCoder 2 3B","date":"2024-02-22","scores":{"eci":"67.24"},"ci":{"eci":["47.43","83.06"]}}
-{"key":"eci|StarCoder 2 7B","model":"StarCoder 2 7B","date":"2024-02-20","scores":{"eci":"73.1"},"ci":{"eci":["55.87","87.38"]}}
-{"key":"eci|XGen-7B","model":"XGen-7B","date":"2023-06-27","scores":{"eci":"70.95"},"ci":{"eci":["54.13","84.87"]}}
-{"key":"eci|Yi 6B","model":"Yi 6B","date":"2023-11-22","scores":{"eci":"94.65"},"ci":{"eci":["84.32","103.49"]}}
-{"key":"eci|Yi-9B","model":"Yi-9B","date":"2024-03-01","scores":{"eci":"102.41"},"ci":{"eci":["90.95","112.55"]}}
-{"key":"eci|chatglm2-6b","model":"chatglm2-6b","date":"2023-06-24","scores":{"eci":"74.26"},"ci":{"eci":["58.0","87.7"]}}
-{"key":"eci|gpt-oss-120b","model":"gpt-oss-120b","date":"2025-08-05","scores":{"eci":"140.22"},"ci":{"eci":["138.26","142.01"]}}
-{"key":"eci|gpt-oss-20b","model":"gpt-oss-20b","date":"2025-08-05","scores":{"eci":"134.93"},"ci":{"eci":["132.39","137.31"]}}
-{"key":"eci|internlm-20b","model":"internlm-20b","date":"2023-09-18","scores":{"eci":"99.14"},"ci":{"eci":["89.68","107.5"]}}
-{"key":"eci|internlm-7b","model":"internlm-7b","date":"2023-07-05","scores":{"eci":"85.0"},"ci":{"eci":["72.46","95.22"]}}
-{"key":"eci|o1","model":"o1","date":"2024-12-17","scores":{"eci":"141.18"},"ci":{"eci":["139.53","142.77"]}}
-{"key":"eci|o1-mini","model":"o1-mini","date":"2024-09-12","scores":{"eci":"135.27"},"ci":{"eci":["133.11","137.26"]}}
-{"key":"eci|o1-preview","model":"o1-preview","date":"2024-09-12","scores":{"eci":"133.6"},"ci":{"eci":["131.17","135.83"]}}
-{"key":"eci|o3","model":"o3","date":"2025-04-16","scores":{"eci":"147.06"},"ci":{"eci":["145.64","148.53"]}}
-{"key":"eci|o3-mini","model":"o3-mini","date":"2025-01-31","scores":{"eci":"140.67"},"ci":{"eci":["138.97","142.28"]}}
-{"key":"eci|o3-pro","model":"o3-pro","date":"2025-06-10","scores":{"eci":"147.46"},"ci":{"eci":["145.65","149.21"]}}
-{"key":"eci|o4-mini","model":"o4-mini","date":"2025-04-16","scores":{"eci":"145.28"},"ci":{"eci":["143.78","146.77"]}}
-{"key":"eci|open_llama_7b","model":"open_llama_7b","date":"2023-06-07","scores":{"eci":"65.0"},"ci":{"eci":["46.32","80.06"]}}
-{"key":"eci|phi-3-medium 14B","model":"phi-3-medium 14B","date":"2024-04-23","scores":{"eci":"114.18"},"ci":{"eci":["109.22","118.62"]}}
-{"key":"eci|phi-3-mini 3.8B","model":"phi-3-mini 3.8B","date":"2024-04-23","scores":{"eci":"110.55"},"ci":{"eci":["104.09","116.29"]}}
-{"key":"eci|phi-3-small 7.4B","model":"phi-3-small 7.4B","date":"2024-04-23","scores":{"eci":"116.33"},"ci":{"eci":["110.64","121.79"]}}
-{"key":"eci|vicuna-13b-v1.1","model":"vicuna-13b-v1.1","date":"2023-04-12","scores":{"eci":"76.59"},"ci":{"eci":["61.79","89.15"]}}
+{"key":"eci|GPT-5 Pro","model":"GPT-5 Pro","date":"2025-10-07","scores":{"eci":"151.33"},"ci":{"eci":["149.46","153.31"]}}
+{"key":"eci|GPT-5 mini","model":"GPT-5 mini","date":"2025-08-07","scores":{"eci":"146.04"},"ci":{"eci":["144.48","147.6"]}}
+{"key":"eci|GPT-5 nano","model":"GPT-5 nano","date":"2025-08-07","scores":{"eci":"139.17"},"ci":{"eci":["137.2","140.99"]}}
+{"key":"eci|GPT-5.1","model":"GPT-5.1","date":"2025-11-13","scores":{"eci":"150.91"},"ci":{"eci":["149.39","152.49"]}}
+{"key":"eci|GPT-5.2","model":"GPT-5.2","date":"2025-12-11","scores":{"eci":"154.46"},"ci":{"eci":["152.85","156.22"]}}
+{"key":"eci|GPT-5.2 Pro","model":"GPT-5.2 Pro","date":"2025-12-11","scores":{"eci":"157.33"},"ci":{"eci":["155.02","159.87"]}}
+{"key":"eci|GPT-5.4","model":"GPT-5.4","date":"2026-03-05","scores":{"eci":"157.77"},"ci":{"eci":["155.93","159.79"]}}
+{"key":"eci|GPT-5.4 Mini","model":"GPT-5.4 Mini","date":"2026-03-17","scores":{"eci":"149.36"},"ci":{"eci":["147.73","151.06"]}}
+{"key":"eci|GPT-5.4 Nano","model":"GPT-5.4 Nano","date":"2026-03-17","scores":{"eci":"146.39"},"ci":{"eci":["144.71","148.1"]}}
+{"key":"eci|GPT-5.4 Pro","model":"GPT-5.4 Pro","date":"2026-03-05","scores":{"eci":"160.19"},"ci":{"eci":["157.76","162.9"]}}
+{"key":"eci|GPT-5.5","model":"GPT-5.5","date":"2026-04-23","scores":{"eci":"160.05"},"ci":{"eci":["158.01","162.29"]}}
+{"key":"eci|GPT-5.5 Pro","model":"GPT-5.5 Pro","date":"2026-04-23","scores":{"eci":"162.69"},"ci":{"eci":["160.06","165.56"]}}
+{"key":"eci|GPT-5.6 Luna","model":"GPT-5.6 Luna","date":"2026-07-09","scores":{"eci":"156.68"},"ci":{"eci":["154.87","158.64"]}}
+{"key":"eci|GPT-5.6 Sol","model":"GPT-5.6 Sol","date":"2026-07-09","scores":{"eci":"162.79"},"ci":{"eci":["160.51","165.26"]}}
+{"key":"eci|GPT-5.6 Terra","model":"GPT-5.6 Terra","date":"2026-07-09","scores":{"eci":"160.62"},"ci":{"eci":["158.37","163.06"]}}
+{"key":"eci|GPT-6 Astra","model":"GPT-6 Astra","date":"2026-09-03","scores":{"eci":"168.87"},"ci":{"eci":["166.01","171.94"]}}
+{"key":"eci|GPT-6 Luna","model":"GPT-6 Luna","date":"2026-09-22","scores":{"eci":"156.36"},"ci":{"eci":["154.49","158.4"]}}
+{"key":"eci|GPT-6 Sol","model":"GPT-6 Sol","date":"2026-09-22","scores":{"eci":"163.54"},"ci":{"eci":["161.22","166.11"]}}
+{"key":"eci|GPT-6.1 Sol","model":"GPT-6.1 Sol","date":"2026-09-29","scores":{"eci":"168.29"},"ci":{"eci":["165.52","171.41"]}}
+{"key":"eci|GPT-6.1 Terra","model":"GPT-6.1 Terra","date":"2026-10-26","scores":{"eci":"167.13"},"ci":{"eci":["164.32","170.17"]}}
+{"key":"eci|GPT-6.2 Astra","model":"GPT-6.2 Astra","date":"2026-11-17","scores":{"eci":"171.38"},"ci":{"eci":["168.13","174.92"]}}
+{"key":"eci|GPT-6.2 Sol","model":"GPT-6.2 Sol","date":"2026-11-17","scores":{"eci":"168.08"},"ci":{"eci":["165.13","171.37"]}}
+{"key":"eci|Gemini 1.5 Flash (May 2024)","model":"Gemini 1.5 Flash (May 2024)","date":"2024-05-23","scores":{"eci":"120.69"},"ci":{"eci":["116.8","124.14"]}}
+{"key":"eci|Gemini 1.5 Flash (Sep 2024)","model":"Gemini 1.5 Flash (Sep 2024)","date":"2024-09-24","scores":{"eci":"127.04"},"ci":{"eci":["124.04","129.8"]}}
+{"key":"eci|Gemini 1.5 Pro (May 2024)","model":"Gemini 1.5 Pro (May 2024)","date":"2024-05-14","scores":{"eci":"125.46"},"ci":{"eci":["122.26","128.38"]}}
+{"key":"eci|Gemini 1.5 Pro (Sept 2024)","model":"Gemini 1.5 Pro (Sept 2024)","date":"2024-09-24","scores":{"eci":"130.48"},"ci":{"eci":["127.83","132.94"]}}
+{"key":"eci|Gemini 2.0 Flash (Feb 2025)","model":"Gemini 2.0 Flash (Feb 2025)","date":"2025-02-05","scores":{"eci":"134.02"},"ci":{"eci":["131.73","136.14"]}}
+{"key":"eci|Gemini 2.0 Flash Thinking (Jan 2025)","model":"Gemini 2.0 Flash Thinking (Jan 2025)","date":"2025-01-21","scores":{"eci":"133.68"},"ci":{"eci":["130.77","136.3"]}}
+{"key":"eci|Gemini 2.0 Pro","model":"Gemini 2.0 Pro","date":"2025-02-05","scores":{"eci":"135.41"},"ci":{"eci":["132.78","137.96"]}}
+{"key":"eci|Gemini 2.5 Flash (Apr 2025)","model":"Gemini 2.5 Flash (Apr 2025)","date":"2025-04-17","scores":{"eci":"140.7"},"ci":{"eci":["138.39","142.88"]}}
+{"key":"eci|Gemini 2.5 Flash (Jun 2025)","model":"Gemini 2.5 Flash (Jun 2025)","date":"2025-06-17","scores":{"eci":"140.78"},"ci":{"eci":["138.39","143.03"]}}
+{"key":"eci|Gemini 2.5 Flash (May 2025)","model":"Gemini 2.5 Flash (May 2025)","date":"2025-05-20","scores":{"eci":"141.51"},"ci":{"eci":["139.3","143.51"]}}
+{"key":"eci|Gemini 2.5 Flash (Sep 2025)","model":"Gemini 2.5 Flash (Sep 2025)","date":"2025-09-25","scores":{"eci":"141.89"},"ci":{"eci":["139.14","144.52"]}}
+{"key":"eci|Gemini 2.5 Flash-Lite (Jun 2025)","model":"Gemini 2.5 Flash-Lite (Jun 2025)","date":"2025-06-17","scores":{"eci":"133.02"},"ci":{"eci":["129.14","136.62"]}}
+{"key":"eci|Gemini 2.5 Pro (Jun 2025)","model":"Gemini 2.5 Pro (Jun 2025)","date":"2025-06-05","scores":{"eci":"144.86"},"ci":{"eci":["143.45","146.23"]}}
+{"key":"eci|Gemini 2.5 Pro (Mar 2025)","model":"Gemini 2.5 Pro (Mar 2025)","date":"2025-03-31","scores":{"eci":"143.95"},"ci":{"eci":["141.97","145.9"]}}
+{"key":"eci|Gemini 2.5 Pro (May 2025)","model":"Gemini 2.5 Pro (May 2025)","date":"2025-05-06","scores":{"eci":"140.6"},"ci":{"eci":["138.32","142.9"]}}
+{"key":"eci|Gemini 3 Flash","model":"Gemini 3 Flash","date":"2025-12-17","scores":{"eci":"152.31"},"ci":{"eci":["150.71","153.95"]}}
+{"key":"eci|Gemini 3 Pro","model":"Gemini 3 Pro","date":"2025-11-18","scores":{"eci":"152.99"},"ci":{"eci":["151.36","154.7"]}}
+{"key":"eci|Gemini 3.1 Flash-Lite","model":"Gemini 3.1 Flash-Lite","date":"2026-03-03","scores":{"eci":"145.01"},"ci":{"eci":["142.9","147.17"]}}
+{"key":"eci|Gemini 3.1 Pro","model":"Gemini 3.1 Pro","date":"2026-02-19","scores":{"eci":"156.11"},"ci":{"eci":["154.4","157.94"]}}
+{"key":"eci|Gemini 3.5 Flash","model":"Gemini 3.5 Flash","date":"2026-05-19","scores":{"eci":"155.32"},"ci":{"eci":["153.49","157.25"]}}
+{"key":"eci|Gemini 3.5 Flash-Lite","model":"Gemini 3.5 Flash-Lite","date":"2026-07-21","scores":{"eci":"145.58"},"ci":{"eci":["143.99","147.18"]}}
+{"key":"eci|Gemini 3.6 Flash","model":"Gemini 3.6 Flash","date":"2026-07-21","scores":{"eci":"155.14"},"ci":{"eci":["153.3","157.1"]}}
+{"key":"eci|Gemini 3.7 Flash","model":"Gemini 3.7 Flash","date":"2026-08-13","scores":{"eci":"158.21"},"ci":{"eci":["156.25","160.32"]}}
+{"key":"eci|Gemini 3.8 Flash","model":"Gemini 3.8 Flash","date":"2026-09-02","scores":{"eci":"158.6"},"ci":{"eci":["156.56","160.85"]}}
+{"key":"eci|Gemini 4 Argon","model":"Gemini 4 Argon","date":"2026-10-13","scores":{"eci":"166.28"},"ci":{"eci":["163.65","169.09"]}}
+{"key":"eci|Gemini 4 Carbon","model":"Gemini 4 Carbon","date":"2026-11-10","scores":{"eci":"168.89"},"ci":{"eci":["166.0","172.1"]}}
+{"key":"eci|Gemini 4 Hydrogen","model":"Gemini 4 Hydrogen","date":"2026-11-12","scores":{"eci":"166.29"},"ci":{"eci":["163.51","169.3"]}}
+{"key":"eci|Gemini 4 Neon","model":"Gemini 4 Neon","date":"2026-11-18","scores":{"eci":"171.58"},"ci":{"eci":["168.27","175.32"]}}
+{"key":"eci|Gemma 2 27B","model":"Gemma 2 27B","date":"2024-06-24","scores":{"eci":"118.73"},"ci":{"eci":["114.6","122.35"]}}
+{"key":"eci|Gemma 2 9B","model":"Gemma 2 9B","date":"2024-06-24","scores":{"eci":"112.51"},"ci":{"eci":["107.22","117.38"]}}
+{"key":"eci|Gemma 2B","model":"Gemma 2B","date":"2024-02-21","scores":{"eci":"76.6"},"ci":{"eci":["62.95","88.15"]}}
+{"key":"eci|Gemma 3 27B","model":"Gemma 3 27B","date":"2025-03-12","scores":{"eci":"127.61"},"ci":{"eci":["124.65","130.4"]}}
+{"key":"eci|Gemma 4 26B A4B","model":"Gemma 4 26B A4B","date":"2026-04-02","scores":{"eci":"141.57"},"ci":{"eci":["139.15","143.95"]}}
+{"key":"eci|Gemma 4 31B IT","model":"Gemma 4 31B IT","date":"2026-04-02","scores":{"eci":"144.09"},"ci":{"eci":["141.72","146.55"]}}
+{"key":"eci|Gemma 7B","model":"Gemma 7B","date":"2024-02-21","scores":{"eci":"103.5"},"ci":{"eci":["96.35","110.04"]}}
+{"key":"eci|Grok 3","model":"Grok 3","date":"2025-04-09","scores":{"eci":"137.52"},"ci":{"eci":["135.64","139.29"]}}
+{"key":"eci|Grok 4","model":"Grok 4","date":"2025-07-09","scores":{"eci":"146.89"},"ci":{"eci":["145.46","148.34"]}}
+{"key":"eci|Grok 4 Fast","model":"Grok 4 Fast","date":"2025-09-19","scores":{"eci":"144.28"},"ci":{"eci":["142.18","146.33"]}}
+{"key":"eci|Grok 4.20","model":"Grok 4.20","date":"2026-02-17","scores":{"eci":"152.2"},"ci":{"eci":["150.48","154.04"]}}
+{"key":"eci|Grok 4.3 Beta","model":"Grok 4.3 Beta","date":"2026-04-17","scores":{"eci":"149.93"},"ci":{"eci":["148.04","151.88"]}}
+{"key":"eci|Grok 4.5","model":"Grok 4.5","date":"2026-07-08","scores":{"eci":"154.88"},"ci":{"eci":["153.11","156.83"]}}
+{"key":"eci|Grok 4.6","model":"Grok 4.6","date":"2026-08-12","scores":{"eci":"157.63"},"ci":{"eci":["155.69","159.75"]}}
+{"key":"eci|Grok 4.7","model":"Grok 4.7","date":"2026-09-21","scores":{"eci":"156.21"},"ci":{"eci":["154.39","158.24"]}}
+{"key":"eci|Grok-2 (Dec 2024)","model":"Grok-2 (Dec 2024)","date":"2024-12-12","scores":{"eci":"129.74"},"ci":{"eci":["127.05","132.31"]}}
+{"key":"eci|Grok-3 mini","model":"Grok-3 mini","date":"2025-06-24","scores":{"eci":"139.89"},"ci":{"eci":["138.04","141.63"]}}
+{"key":"eci|INTELLECT-1","model":"INTELLECT-1","date":"2024-11-29","scores":{"eci":"84.1"},"ci":{"eci":["71.53","94.56"]}}
+{"key":"eci|Inkling","model":"Inkling","date":"2026-07-15","scores":{"eci":"148.35"},"ci":{"eci":["146.75","149.95"]}}
+{"key":"eci|Inkling 2 Mini","model":"Inkling 2 Mini","date":"2026-11-20","scores":{"eci":"151.67"},"ci":{"eci":["149.82","153.63"]}}
+{"key":"eci|Inkling-Small","model":"Inkling-Small","date":"2026-07-15","scores":{"eci":"150.72"},"ci":{"eci":["148.98","152.55"]}}
+{"key":"eci|Kimi K2 (Jul 2025)","model":"Kimi K2 (Jul 2025)","date":"2025-07-12","scores":{"eci":"141.2"},"ci":{"eci":["138.2","143.91"]}}
+{"key":"eci|Kimi K2 Thinking","model":"Kimi K2 Thinking","date":"2025-11-06","scores":{"eci":"145.44"},"ci":{"eci":["143.6","147.27"]}}
+{"key":"eci|Kimi K2.5","model":"Kimi K2.5","date":"2026-01-27","scores":{"eci":"148.77"},"ci":{"eci":["147.23","150.39"]}}
+{"key":"eci|Kimi K2.6","model":"Kimi K2.6","date":"2026-04-20","scores":{"eci":"151.72"},"ci":{"eci":["149.97","153.55"]}}
+{"key":"eci|Kimi K2.7 Code","model":"Kimi K2.7 Code","date":"2026-06-12","scores":{"eci":"151.11"},"ci":{"eci":["149.09","153.13"]}}
+{"key":"eci|Kimi K3","model":"Kimi K3","date":"2026-07-16","scores":{"eci":"158.37"},"ci":{"eci":["156.41","160.48"]}}
+{"key":"eci|Kimi K3.1 Pro","model":"Kimi K3.1 Pro","date":"2026-10-23","scores":{"eci":"160.92"},"ci":{"eci":["158.72","163.31"]}}
+{"key":"eci|LLaMA-13B","model":"LLaMA-13B","date":"2023-02-24","scores":{"eci":"86.03"},"ci":{"eci":["74.67","95.6"]}}
+{"key":"eci|LLaMA-33B","model":"LLaMA-33B","date":"2023-02-24","scores":{"eci":"97.02"},"ci":{"eci":["87.71","105.08"]}}
+{"key":"eci|LLaMA-65B","model":"LLaMA-65B","date":"2023-02-24","scores":{"eci":"101.9"},"ci":{"eci":["94.02","108.99"]}}
+{"key":"eci|LLaMA-7B","model":"LLaMA-7B","date":"2023-02-24","scores":{"eci":"78.15"},"ci":{"eci":["65.33","89.41"]}}
+{"key":"eci|Llama 2-13B","model":"Llama 2-13B","date":"2023-07-18","scores":{"eci":"96.92"},"ci":{"eci":["88.7","104.39"]}}
+{"key":"eci|Llama 2-34B","model":"Llama 2-34B","date":"2023-07-18","scores":{"eci":"94.48"},"ci":{"eci":["84.45","102.9"]}}
+{"key":"eci|Llama 2-70B","model":"Llama 2-70B","date":"2023-07-18","scores":{"eci":"105.95"},"ci":{"eci":["100.05","111.31"]}}
+{"key":"eci|Llama 2-7B","model":"Llama 2-7B","date":"2023-07-18","scores":{"eci":"83.93"},"ci":{"eci":["72.11","94.1"]}}
+{"key":"eci|Llama 3-70B","model":"Llama 3-70B","date":"2024-04-18","scores":{"eci":"121.4"},"ci":{"eci":["117.61","124.69"]}}
+{"key":"eci|Llama 3-8B","model":"Llama 3-8B","date":"2024-04-18","scores":{"eci":"109.27"},"ci":{"eci":["103.99","113.89"]}}
+{"key":"eci|Llama 3.1-405B","model":"Llama 3.1-405B","date":"2024-07-23","scores":{"eci":"127.92"},"ci":{"eci":["125.11","130.54"]}}
+{"key":"eci|Llama 3.1-70B","model":"Llama 3.1-70B","date":"2024-07-23","scores":{"eci":"124.72"},"ci":{"eci":["121.5","127.66"]}}
+{"key":"eci|Llama 3.1-8B","model":"Llama 3.1-8B","date":"2024-07-23","scores":{"eci":"110.97"},"ci":{"eci":["105.44","115.87"]}}
+{"key":"eci|Llama 3.2 90B","model":"Llama 3.2 90B","date":"2024-09-24","scores":{"eci":"122.95"},"ci":{"eci":["119.29","126.23"]}}
+{"key":"eci|Llama 3.3 70B","model":"Llama 3.3 70B","date":"2024-12-06","scores":{"eci":"126.2"},"ci":{"eci":["123.27","128.85"]}}
+{"key":"eci|Llama 4 Maverick","model":"Llama 4 Maverick","date":"2025-04-06","scores":{"eci":"132.2"},"ci":{"eci":["129.79","134.37"]}}
+{"key":"eci|Llama 4 Scout","model":"Llama 4 Scout","date":"2025-04-05","scores":{"eci":"127.71"},"ci":{"eci":["125.02","130.21"]}}
+{"key":"eci|MPT-30B","model":"MPT-30B","date":"2023-06-22","scores":{"eci":"86.0"},"ci":{"eci":["74.67","95.75"]}}
+{"key":"eci|MPT-7B","model":"MPT-7B","date":"2023-05-05","scores":{"eci":"74.44"},"ci":{"eci":["60.27","86.67"]}}
+{"key":"eci|MiniMax-M3","model":"MiniMax-M3","date":"2026-06-01","scores":{"eci":"147.81"},"ci":{"eci":["145.76","149.97"]}}
+{"key":"eci|Mistral 7B v0.1","model":"Mistral 7B v0.1","date":"2023-09-27","scores":{"eci":"103.11"},"ci":{"eci":["95.78","109.72"]}}
+{"key":"eci|Mistral Large","model":"Mistral Large","date":"2024-02-26","scores":{"eci":"120.01"},"ci":{"eci":["116.04","123.58"]}}
+{"key":"eci|Mistral Large 2 (Jul 2024)","model":"Mistral Large 2 (Jul 2024)","date":"2024-07-24","scores":{"eci":"126.48"},"ci":{"eci":["123.29","129.39"]}}
+{"key":"eci|Mistral Large 4","model":"Mistral Large 4","date":"2026-10-29","scores":{"eci":"154.48"},"ci":{"eci":["151.82","157.18"]}}
+{"key":"eci|Mistral Large 4 Preview","model":"Mistral Large 4 Preview","date":"2026-10-06","scores":{"eci":"152.72"},"ci":{"eci":["150.92","154.66"]}}
+{"key":"eci|Mistral Medium 3","model":"Mistral Medium 3","date":"2025-05-07","scores":{"eci":"132.83"},"ci":{"eci":["130.25","135.28"]}}
+{"key":"eci|Mistral Medium 3.5","model":"Mistral Medium 3.5","date":"2026-04-28","scores":{"eci":"141.58"},"ci":{"eci":["138.35","144.71"]}}
+{"key":"eci|Mistral NeMo","model":"Mistral NeMo","date":"2024-07-18","scores":{"eci":"114.01"},"ci":{"eci":["109.14","118.59"]}}
+{"key":"eci|Mixtral 8x22B","model":"Mixtral 8x22B","date":"2024-04-17","scores":{"eci":"118.79"},"ci":{"eci":["114.4","122.52"]}}
+{"key":"eci|Mixtral 8x7B","model":"Mixtral 8x7B","date":"2023-12-11","scores":{"eci":"113.35"},"ci":{"eci":["108.5","117.74"]}}
+{"key":"eci|Muse Ember","model":"Muse Ember","date":"2026-11-09","scores":{"eci":"158.14"},"ci":{"eci":["155.88","160.53"]}}
+{"key":"eci|Muse Spark","model":"Muse Spark","date":"2026-04-08","scores":{"eci":"153.05"},"ci":{"eci":["150.91","155.2"]}}
+{"key":"eci|Muse Spark 1.1","model":"Muse Spark 1.1","date":"2026-07-09","scores":{"eci":"154.8"},"ci":{"eci":["152.25","157.55"]}}
+{"key":"eci|Muse Spark 1.2","model":"Muse Spark 1.2","date":"2026-08-05","scores":{"eci":"154.84"},"ci":{"eci":["152.48","157.32"]}}
+{"key":"eci|Muse Spark 1.3","model":"Muse Spark 1.3","date":"2026-09-02","scores":{"eci":"158.05"},"ci":{"eci":["156.02","160.26"]}}
+{"key":"eci|Muse Spark Open","model":"Muse Spark Open","date":"2026-10-15","scores":{"eci":"155.42"},"ci":{"eci":["153.34","157.64"]}}
+{"key":"eci|Muse Wonder","model":"Muse Wonder","date":"2026-10-12","scores":{"eci":"161.66"},"ci":{"eci":["159.46","164.12"]}}
+{"key":"eci|Nemotron 3 Ultra","model":"Nemotron 3 Ultra","date":"2026-06-04","scores":{"eci":"146.97"},"ci":{"eci":["144.93","149.02"]}}
+{"key":"eci|Nemotron-4 15B","model":"Nemotron-4 15B","date":"2024-02-26","scores":{"eci":"99.63"},"ci":{"eci":["90.63","107.45"]}}
+{"key":"eci|PaLM 2-L","model":"PaLM 2-L","date":"2023-05-17","scores":{"eci":"113.99"},"ci":{"eci":["98.84","129.83"]}}
+{"key":"eci|PaLM 2-M","model":"PaLM 2-M","date":"2023-05-17","scores":{"eci":"98.5"},"ci":{"eci":["86.06","110.17"]}}
+{"key":"eci|PaLM 2-S","model":"PaLM 2-S","date":"2023-05-17","scores":{"eci":"94.55"},"ci":{"eci":["81.9","106.4"]}}
+{"key":"eci|Phi-1.5","model":"Phi-1.5","date":"2023-09-11","scores":{"eci":"69.41"},"ci":{"eci":["52.31","84.04"]}}
+{"key":"eci|Phi-2","model":"Phi-2","date":"2023-12-12","scores":{"eci":"96.66"},"ci":{"eci":["87.34","104.35"]}}
+{"key":"eci|Phi-4","model":"Phi-4","date":"2024-12-12","scores":{"eci":"129.29"},"ci":{"eci":["126.27","132.05"]}}
+{"key":"eci|QwQ-32B","model":"QwQ-32B","date":"2025-03-05","scores":{"eci":"136.52"},"ci":{"eci":["133.84","139.08"]}}
+{"key":"eci|Qwen 3.5 Flash (hosted 35B-A3B)","model":"Qwen 3.5 Flash (hosted 35B-A3B)","date":"2026-02-25","scores":{"eci":"143.87"},"ci":{"eci":["141.97","145.79"]}}
+{"key":"eci|Qwen 3.5 Plus (hosted 397B-A17B)","model":"Qwen 3.5 Plus (hosted 397B-A17B)","date":"2026-02-16","scores":{"eci":"147.24"},"ci":{"eci":["145.3","149.16"]}}
+{"key":"eci|Qwen 3.6 35B-A3B","model":"Qwen 3.6 35B-A3B","date":"2026-04-14","scores":{"eci":"144.11"},"ci":{"eci":["142.21","145.96"]}}
+{"key":"eci|Qwen 3.6 Flash","model":"Qwen 3.6 Flash","date":"2026-04-27","scores":{"eci":"143.79"},"ci":{"eci":["141.81","145.74"]}}
+{"key":"eci|Qwen 3.6 Max (Preview)","model":"Qwen 3.6 Max (Preview)","date":"2026-04-20","scores":{"eci":"149.79"},"ci":{"eci":["147.81","151.91"]}}
+{"key":"eci|Qwen 3.6 Plus","model":"Qwen 3.6 Plus","date":"2026-03-31","scores":{"eci":"148.9"},"ci":{"eci":["146.86","150.91"]}}
+{"key":"eci|Qwen 3.8 27B","model":"Qwen 3.8 27B","date":"2026-08-14","scores":{"eci":"152.56"},"ci":{"eci":["150.58","154.68"]}}
+{"key":"eci|Qwen 3.8 Max","model":"Qwen 3.8 Max","date":"2026-08-02","scores":{"eci":"157.45"},"ci":{"eci":["155.42","159.64"]}}
+{"key":"eci|Qwen-14B","model":"Qwen-14B","date":"2023-09-24","scores":{"eci":"102.18"},"ci":{"eci":["93.71","109.75"]}}
+{"key":"eci|Qwen-1_8B","model":"Qwen-1_8B","date":"2023-11-30","scores":{"eci":"60.86"},"ci":{"eci":["42.56","76.01"]}}
+{"key":"eci|Qwen-7B","model":"Qwen-7B","date":"2023-09-28","scores":{"eci":"89.69"},"ci":{"eci":["79.06","98.85"]}}
+{"key":"eci|Qwen2-72B","model":"Qwen2-72B","date":"2024-06-07","scores":{"eci":"122.41"},"ci":{"eci":["118.79","125.59"]}}
+{"key":"eci|Qwen2.5-72B","model":"Qwen2.5-72B","date":"2024-09-19","scores":{"eci":"127.22"},"ci":{"eci":["124.38","129.87"]}}
+{"key":"eci|Qwen2.5-Coder (1.5B)","model":"Qwen2.5-Coder (1.5B)","date":"2024-09-18","scores":{"eci":"89.73"},"ci":{"eci":["77.04","100.42"]}}
+{"key":"eci|Qwen2.5-Coder (7B)","model":"Qwen2.5-Coder (7B)","date":"2024-09-18","scores":{"eci":"107.74"},"ci":{"eci":["98.65","115.94"]}}
+{"key":"eci|Qwen2.5-Coder-0.5B","model":"Qwen2.5-Coder-0.5B","date":"2024-09-18","scores":{"eci":"69.11"},"ci":{"eci":["50.27","84.06"]}}
+{"key":"eci|Qwen2.5-Coder-14B","model":"Qwen2.5-Coder-14B","date":"2024-09-18","scores":{"eci":"113.89"},"ci":{"eci":["105.01","122.34"]}}
+{"key":"eci|Qwen2.5-Coder-32B","model":"Qwen2.5-Coder-32B","date":"2024-09-18","scores":{"eci":"118.73"},"ci":{"eci":["110.48","127.03"]}}
+{"key":"eci|Qwen2.5-Coder-3B","model":"Qwen2.5-Coder-3B","date":"2024-09-18","scores":{"eci":"97.37"},"ci":{"eci":["83.78","109.11"]}}
+{"key":"eci|Qwen2.5-Max","model":"Qwen2.5-Max","date":"2025-01-25","scores":{"eci":"131.16"},"ci":{"eci":["128.53","133.63"]}}
+{"key":"eci|Qwen3-14B","model":"Qwen3-14B","date":"2025-04-29","scores":{"eci":"136.13"},"ci":{"eci":["133.45","138.7"]}}
+{"key":"eci|Qwen3-235B-A22B","model":"Qwen3-235B-A22B","date":"2025-04-28","scores":{"eci":"138.38"},"ci":{"eci":["136.08","140.63"]}}
+{"key":"eci|Qwen3-235B-A22B-Instruct (Jul 2025)","model":"Qwen3-235B-A22B-Instruct (Jul 2025)","date":"2025-07-25","scores":{"eci":"137.96"},"ci":{"eci":["135.81","140.11"]}}
+{"key":"eci|Qwen3-235B-A22B-Thinking (Jul 2025)","model":"Qwen3-235B-A22B-Thinking (Jul 2025)","date":"2025-07-25","scores":{"eci":"143.27"},"ci":{"eci":["141.37","145.13"]}}
+{"key":"eci|Qwen3-30B-A3B","model":"Qwen3-30B-A3B","date":"2025-04-29","scores":{"eci":"134.26"},"ci":{"eci":["131.46","136.85"]}}
+{"key":"eci|Qwen3-30B-A3B-Instruct (Jul 2025)","model":"Qwen3-30B-A3B-Instruct (Jul 2025)","date":"2025-07-29","scores":{"eci":"134.89"},"ci":{"eci":["132.07","137.57"]}}
+{"key":"eci|Qwen3-30B-A3B-Thinking (Jul 2025)","model":"Qwen3-30B-A3B-Thinking (Jul 2025)","date":"2025-07-30","scores":{"eci":"138.37"},"ci":{"eci":["135.84","140.79"]}}
+{"key":"eci|Qwen3-32B","model":"Qwen3-32B","date":"2025-04-29","scores":{"eci":"136.87"},"ci":{"eci":["134.39","139.25"]}}
+{"key":"eci|Qwen3-8B","model":"Qwen3-8B","date":"2025-04-28","scores":{"eci":"132.2"},"ci":{"eci":["129.17","135.04"]}}
+{"key":"eci|Qwen3-Max","model":"Qwen3-Max","date":"2025-09-24","scores":{"eci":"142.47"},"ci":{"eci":["140.55","144.46"]}}
+{"key":"eci|Qwen3.5 397B-A17B","model":"Qwen3.5 397B-A17B","date":"2026-02-13","scores":{"eci":"147.88"},"ci":{"eci":["145.73","150.03"]}}
+{"key":"eci|Qwen3.5-35B-A3B","model":"Qwen3.5-35B-A3B","date":"2026-02-24","scores":{"eci":"143.99"},"ci":{"eci":["141.57","146.52"]}}
+{"key":"eci|Qwen3.5-9B","model":"Qwen3.5-9B","date":"2026-02-24","scores":{"eci":"139.52"},"ci":{"eci":["137.3","141.69"]}}
+{"key":"eci|Qwen3.6 27B","model":"Qwen3.6 27B","date":"2026-04-22","scores":{"eci":"146.77"},"ci":{"eci":["144.64","148.95"]}}
+{"key":"eci|Qwen3.7-Max","model":"Qwen3.7-Max","date":"2026-05-19","scores":{"eci":"154.39"},"ci":{"eci":["152.41","156.41"]}}
+{"key":"eci|Qwen3.7-Plus","model":"Qwen3.7-Plus","date":"2026-06-02","scores":{"eci":"147.9"},"ci":{"eci":["145.88","149.93"]}}
+{"key":"eci|Qwen3.8 Max (0902)","model":"Qwen3.8 Max (0902)","date":"2026-09-01","scores":{"eci":"155.84"},"ci":{"eci":["153.76","158.1"]}}
+{"key":"eci|Qwen4-Max","model":"Qwen4-Max","date":"2026-11-16","scores":{"eci":"159.8"},"ci":{"eci":["157.54","162.25"]}}
+{"key":"eci|RedPajama-INCITE-7B-Base","model":"RedPajama-INCITE-7B-Base","date":"2023-05-04","scores":{"eci":"58.95"},"ci":{"eci":["40.15","75.18"]}}
+{"key":"eci|Stable Beluga 2","model":"Stable Beluga 2","date":"2023-07-20","scores":{"eci":"109.7"},"ci":{"eci":["102.7","116.19"]}}
+{"key":"eci|StarCoder 2 15B","model":"StarCoder 2 15B","date":"2024-02-20","scores":{"eci":"96.56"},"ci":{"eci":["85.52","106.29"]}}
+{"key":"eci|StarCoder 2 3B","model":"StarCoder 2 3B","date":"2024-02-22","scores":{"eci":"67.56"},"ci":{"eci":["49.2","82.28"]}}
+{"key":"eci|StarCoder 2 7B","model":"StarCoder 2 7B","date":"2024-02-20","scores":{"eci":"73.45"},"ci":{"eci":["57.02","87.22"]}}
+{"key":"eci|XGen-7B","model":"XGen-7B","date":"2023-06-27","scores":{"eci":"71.36"},"ci":{"eci":["55.25","84.65"]}}
+{"key":"eci|Yi 6B","model":"Yi 6B","date":"2023-11-22","scores":{"eci":"94.81"},"ci":{"eci":["84.69","103.46"]}}
+{"key":"eci|Yi-9B","model":"Yi-9B","date":"2024-03-01","scores":{"eci":"102.48"},"ci":{"eci":["91.31","112.19"]}}
+{"key":"eci|chatglm2-6b","model":"chatglm2-6b","date":"2023-06-24","scores":{"eci":"74.63"},"ci":{"eci":["58.97","87.55"]}}
+{"key":"eci|gpt-oss-120b","model":"gpt-oss-120b","date":"2025-08-05","scores":{"eci":"140.26"},"ci":{"eci":["138.37","142.1"]}}
+{"key":"eci|gpt-oss-20b","model":"gpt-oss-20b","date":"2025-08-05","scores":{"eci":"134.97"},"ci":{"eci":["132.48","137.29"]}}
+{"key":"eci|internlm-20b","model":"internlm-20b","date":"2023-09-18","scores":{"eci":"99.42"},"ci":{"eci":["90.06","107.5"]}}
+{"key":"eci|internlm-7b","model":"internlm-7b","date":"2023-07-05","scores":{"eci":"85.34"},"ci":{"eci":["73.33","95.37"]}}
+{"key":"eci|o1","model":"o1","date":"2024-12-17","scores":{"eci":"141.17"},"ci":{"eci":["139.55","142.74"]}}
+{"key":"eci|o1-mini","model":"o1-mini","date":"2024-09-12","scores":{"eci":"135.27"},"ci":{"eci":["133.09","137.34"]}}
+{"key":"eci|o1-preview","model":"o1-preview","date":"2024-09-12","scores":{"eci":"133.55"},"ci":{"eci":["131.13","135.83"]}}
+{"key":"eci|o3","model":"o3","date":"2025-04-16","scores":{"eci":"147.03"},"ci":{"eci":["145.53","148.52"]}}
+{"key":"eci|o3-mini","model":"o3-mini","date":"2025-01-31","scores":{"eci":"140.69"},"ci":{"eci":["138.99","142.28"]}}
+{"key":"eci|o3-pro","model":"o3-pro","date":"2025-06-10","scores":{"eci":"147.43"},"ci":{"eci":["145.58","149.35"]}}
+{"key":"eci|o4-mini","model":"o4-mini","date":"2025-04-16","scores":{"eci":"145.24"},"ci":{"eci":["143.74","146.68"]}}
+{"key":"eci|open_llama_7b","model":"open_llama_7b","date":"2023-06-07","scores":{"eci":"65.38"},"ci":{"eci":["48.54","79.93"]}}
+{"key":"eci|phi-3-medium 14B","model":"phi-3-medium 14B","date":"2024-04-23","scores":{"eci":"114.26"},"ci":{"eci":["109.6","118.52"]}}
+{"key":"eci|phi-3-mini 3.8B","model":"phi-3-mini 3.8B","date":"2024-04-23","scores":{"eci":"110.75"},"ci":{"eci":["104.58","116.45"]}}
+{"key":"eci|phi-3-small 7.4B","model":"phi-3-small 7.4B","date":"2024-04-23","scores":{"eci":"116.38"},"ci":{"eci":["110.57","121.87"]}}
+{"key":"eci|vicuna-13b-v1.1","model":"vicuna-13b-v1.1","date":"2023-04-12","scores":{"eci":"76.92"},"ci":{"eci":["62.43","89.23"]}}
 {"key":"frontiermath_tier_4_v2|Inkling_xhigh","model":"Inkling_xhigh","model_label":"Inkling (xhigh)","date":"2026-08-06T20:14:32.000Z","scores":{"frontiermath_tier_4_v2":"0.04878048780487805"},"extra":{"mean_score":"0.04878048780487805","Release date":"2026-07-15","Organization":"Thinking Machines","Country":"United States of America","Training compute (FLOP)":"1.1e+25","Training compute notes":"6ND = 6 * 41e9 active parameters * 45e12 tokens = 1.1e25 FLOP","stderr":"0.03405912205797303","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjvJPoRYkPH9Sb5MX252oHp.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/jvJPoRYkPH9Sb5MX252oHp.eval","id":"jvJPoRYkPH9Sb5MX252oHp"}}
 {"key":"frontiermath_tier_4_v2|Muse-Spark-Open-816B-A42B_xhigh","model":"Muse-Spark-Open-816B-A42B_xhigh","model_label":"Muse Spark Open (xhigh)","date":"2026-10-15T18:52:04.000Z","scores":{"frontiermath_tier_4_v2":"0.3170731707317073"},"extra":{"mean_score":"0.3170731707317073","Release date":"2026-10-15","Organization":"Meta AI","Country":"United States of America","stderr":"0.07357611282438223","id":"YifYkfNddMSuE8uBNdbvLi"}}
 {"key":"frontiermath_tier_4_v2|claude-fable-5-1_max","model":"claude-fable-5-1_max","model_label":"Claude Fable 5.1 (max)","date":"2026-09-01T18:38:24.000Z","scores":{"frontiermath_tier_4_v2":"0.8780487804878049"},"extra":{"mean_score":"0.8780487804878049","Release date":"2026-09-01","Organization":"Anthropic","Country":"United States of America","stderr":"0.051739520574625435","id":"T56N3X4KLA3xz7tf5aCMGb"}}
@@ -491,7 +492,7 @@
 {"key":"frontiermath_tier_4_v2|deepseek-v4-flash-0731_max","model":"deepseek-v4-flash-0731_max","model_label":"DeepSeek V4 Flash 0731 (max)","date":"2026-08-02T02:15:37.000Z","scores":{"frontiermath_tier_4_v2":"0.24390243902439024"},"extra":{"mean_score":"0.24390243902439024","Release date":"2026-07-31","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"2.496e+24","Training compute notes":"From https://api-docs.deepseek.com/updates/: \"DeepSeek-V4-Flash-0731 keeps the same model architecture and size as DeepSeek-V4-Flash-Preview, and was only re-post-trained.\"\n\n6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training","stderr":"0.06789956540036612","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWYs83xB6NwrkMNyQJtuMcQ.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/WYs83xB6NwrkMNyQJtuMcQ.eval","id":"WYs83xB6NwrkMNyQJtuMcQ"}}
 {"key":"frontiermath_tier_4_v2|deepseek-v4-pro-0813_max","model":"deepseek-v4-pro-0813_max","model_label":"DeepSeek V4 Pro 0813 (max)","date":"2026-08-19T13:35:48.000Z","scores":{"frontiermath_tier_4_v2":"0.2682926829268293"},"extra":{"mean_score":"0.2682926829268293","Release date":"2026-08-13","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).","stderr":"0.07005564203095158","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fa4uV8HMMBAcHXLVSmZfBgX.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/a4uV8HMMBAcHXLVSmZfBgX.eval","id":"a4uV8HMMBAcHXLVSmZfBgX"}}
 {"key":"frontiermath_tier_4_v2|deepseek-v4-pro_max","model":"deepseek-v4-pro_max","model_label":"DeepSeek v4 Pro (max)","date":"2026-06-17T02:30:14.000Z","scores":{"frontiermath_tier_4_v2":"0.024390243902439025"},"extra":{"mean_score":"0.024390243902439025","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.024390243902439025","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRAZ6VMfGtQSE8EvUZRRz4Q.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/RAZ6VMfGtQSE8EvUZRRz4Q.eval","id":"RAZ6VMfGtQSE8EvUZRRz4Q"}}
-{"key":"frontiermath_tier_4_v2|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"frontiermath_tier_4_v2":"0.4634146341463415"},"extra":{"mean_score":"0.4634146341463415","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.07884502378168105","id":"jnCfi6VttQBv3t54B3xp9G"}}
+{"key":"frontiermath_tier_4_v2|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"frontiermath_tier_4_v2":"0.4634146341463415"},"extra":{"mean_score":"0.4634146341463415","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.07884502378168105","id":"jnCfi6VttQBv3t54B3xp9G"}}
 {"key":"frontiermath_tier_4_v2|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-08T19:02:32.000Z","scores":{"frontiermath_tier_4_v2":"0.2682926829268293"},"extra":{"mean_score":"0.2682926829268293","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.07005564203095158","id":"KansJcyeGR4m7G4p8GupDn"}}
 {"key":"frontiermath_tier_4_v2|gdm-ai-co-mathematician","model":"gdm-ai-co-mathematician","model_label":"AI co-mathematician","date":"2026-06-12T14:01:58.023Z","scores":{"frontiermath_tier_4_v2":"0.756"},"extra":{"mean_score":"0.756","Release date":"2026-05-08","Organization":"Google DeepMind","Country":"United States of America","stderr":"0.067","id":"gdm-ai-co-mathematician-manual-run-v2"}}
 {"key":"frontiermath_tier_4_v2|gemini-2.5-pro","model":"gemini-2.5-pro","date":"2026-06-11T23:56:12.000Z","scores":{"frontiermath_tier_4_v2":"0.0"},"extra":{"mean_score":"0.0","Release date":"2025-06-17","Organization":"Google DeepMind","Country":"United States of America","Training compute notes":"Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.","stderr":"0.0","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2z7kL9DpfvY44T9Wo99FYx.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/2z7kL9DpfvY44T9Wo99FYx.eval","id":"2z7kL9DpfvY44T9Wo99FYx"}}
@@ -651,7 +652,7 @@
 {"key":"frontiermath_tiers_1_3_v2|deepseek-v4-flash-0731_max","model":"deepseek-v4-flash-0731_max","model_label":"DeepSeek V4 Flash 0731 (max)","date":"2026-08-02T02:15:37.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.5754385964912281"},"extra":{"mean_score":"0.5754385964912281","Release date":"2026-07-31","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"2.496e+24","Training compute notes":"From https://api-docs.deepseek.com/updates/: \"DeepSeek-V4-Flash-0731 keeps the same model architecture and size as DeepSeek-V4-Flash-Preview, and was only re-post-trained.\"\n\n6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training","stderr":"0.029329899789943818","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmKhVMEicZeGjdvJdTRd7mK.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/mKhVMEicZeGjdvJdTRd7mK.eval","id":"mKhVMEicZeGjdvJdTRd7mK"}}
 {"key":"frontiermath_tiers_1_3_v2|deepseek-v4-pro-0813_max","model":"deepseek-v4-pro-0813_max","model_label":"DeepSeek V4 Pro 0813 (max)","date":"2026-08-19T13:35:48.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.6456140350877193"},"extra":{"mean_score":"0.6456140350877193","Release date":"2026-08-13","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).","stderr":"0.028383475205435625","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb6yWmeFgsWeEiG9Qzs3NSf.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/b6yWmeFgsWeEiG9Qzs3NSf.eval","id":"b6yWmeFgsWeEiG9Qzs3NSf"}}
 {"key":"frontiermath_tiers_1_3_v2|deepseek-v4-pro_max","model":"deepseek-v4-pro_max","model_label":"DeepSeek v4 Pro (max)","date":"2026-06-17T02:30:14.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.45263157894736844"},"extra":{"mean_score":"0.45263157894736844","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.029536098269922092","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKUar3FaFjzq5SMKrEhtn8e.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/KUar3FaFjzq5SMKrEhtn8e.eval","id":"KUar3FaFjzq5SMKrEhtn8e"}}
-{"key":"frontiermath_tiers_1_3_v2|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.712280701754386"},"extra":{"mean_score":"0.712280701754386","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.02686277751301251","id":"UnaMiD4Yy8W4WzyeSRwybr"}}
+{"key":"frontiermath_tiers_1_3_v2|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.712280701754386"},"extra":{"mean_score":"0.712280701754386","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.02686277751301251","id":"UnaMiD4Yy8W4WzyeSRwybr"}}
 {"key":"frontiermath_tiers_1_3_v2|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-08T19:02:32.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.6736842105263158"},"extra":{"mean_score":"0.6736842105263158","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.027821981570324446","id":"b6dXtaGSwvfRYADKYnj9Ci"}}
 {"key":"frontiermath_tiers_1_3_v2|gemini-2.5-pro","model":"gemini-2.5-pro","date":"2026-06-11T23:56:12.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.24561403508771928"},"extra":{"mean_score":"0.24561403508771928","Release date":"2025-06-17","Organization":"Google DeepMind","Country":"United States of America","Training compute notes":"Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.","stderr":"0.0255425481026507","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFkywQ2KS4AkLPzjSPmhHcS.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/FkywQ2KS4AkLPzjSPmhHcS.eval","id":"FkywQ2KS4AkLPzjSPmhHcS"}}
 {"key":"frontiermath_tiers_1_3_v2|gemini-3-flash-preview","model":"gemini-3-flash-preview","model_label":"Gemini 3 Flash Preview","date":"2026-06-11T23:44:30.000Z","scores":{"frontiermath_tiers_1_3_v2":"0.512280701754386"},"extra":{"mean_score":"0.512280701754386","Release date":"2025-12-17","Organization":"Google DeepMind","Country":"United States of America","stderr":"0.02966059084324674","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEtgrDq6ei6kZe8K7QbXUe3.eval","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/EtgrDq6ei6kZe8K7QbXUe3.eval","id":"EtgrDq6ei6kZe8K7QbXUe3"}}
@@ -909,6 +910,7 @@
 {"key":"furniture_assembly|mistral-large-4-0_high","model":"mistral-large-4-0_high","model_label":"Mistral Large 4 Preview (high)","date":"2026-10-14T00:39:04.000Z","scores":{"furniture_assembly":"0.20833333333333334"},"extra":{"mean_score":"0.20833333333333334","Release date":"2026-10-06","Organization":"Mistral AI","Country":"France","Training compute (FLOP)":"1.24e+25","Training compute notes":"From tech report: \"Mistral Large 4 was pretrained on 3,840 NVIDIA GB200 GPUs in a Mistral data center near Paris.\nOur internal training stack is built on PyTorch and CUDA. Pretraining took 45 days, or about 4.15 million GPU-hours, with a model FLOPs utilization (MFU) of 36% and a goodput of 94.1%. Webmeasure MFU against peak hardware BF16 FLOP/s, include matrix-multiplication and attention\nFLOPs.\"\n\nGB200 is 2500 TFLOP/s BF16 peak, so 36% MFU and 94.1% goodput is 32.9% overall utilization. \n3840 * 45 * 24*3600 * 0.329 * 2500 trillion = 1.23e25 FLOP pretraining.\n\nThis suggests roughly 40T training tokens, using 6ND: 1.23e25 = 6* 52 billion * D.\n\nFor post-training, RL involved 162.5 billion output tokens during rollouts for RL, so RL FLOP was <1% of pre-training. SFT and mid-training tokens were not disclosed.\n\nMFU is reported against bf16 spec, but report mentions FP8 in the pretraining without clarifying the primary format.","stderr":"0.052199728697406675","id":"cETggiScYbsKGvPW5BAVWJ"}}
 {"key":"furniture_assembly|muse-ember-1.0_max","model":"muse-ember-1.0_max","model_label":"Muse Ember (max)","date":"2026-11-19T08:36:34.000Z","scores":{"furniture_assembly":"0.48333333333333334"},"extra":{"mean_score":"0.48333333333333334","Release date":"2026-11-09","Organization":"Meta AI","Country":"United States of America","stderr":"0.06396356071867541","id":"BkQafyqYdLPVwUUL5YBaeK"}}
 {"key":"furniture_assembly|muse-wonder-1.0_max","model":"muse-wonder-1.0_max","model_label":"Muse Wonder (max)","date":"2026-10-15T22:49:11.000Z","scores":{"furniture_assembly":"0.5416666666666666"},"extra":{"mean_score":"0.5416666666666666","Release date":"2026-10-12","Organization":"Meta AI","Country":"United States of America","stderr":"0.06432138878020231","id":"iuNhWVj65sV54m3cKVwv9x"}}
+{"key":"furniture_assembly|qwen3.8-27b_xhigh","model":"qwen3.8-27b_xhigh","model_label":"Qwen3.8 27B (xhigh)","date":"2026-12-01T16:20:35.000Z","scores":{"furniture_assembly":"0.15"},"extra":{"mean_score":"0.15","Release date":"2026-08-14","Organization":"Alibaba","Country":"China","stderr":"0.04494189594687161","id":"LV2z7yNMmdoaDrKUABQdiK"}}
 {"key":"furniture_assembly|qwen3.8-max-0902_xhigh","model":"qwen3.8-max-0902_xhigh","model_label":"Qwen3.8 Max (0902) (xhigh)","date":"2026-09-10T20:24:14.000Z","scores":{"furniture_assembly":"0.2"},"extra":{"mean_score":"0.2","Release date":"2026-09-01","Organization":"Alibaba","Country":"China","stderr":"0.05207556439232955","id":"kpiLkPjDgoKRYp2SiKm9Zo"}}
 {"key":"furniture_assembly|qwen4-max_xhigh","model":"qwen4-max_xhigh","model_label":"Qwen4-Max (xhigh)","date":"2026-11-20T18:07:55.000Z","scores":{"furniture_assembly":"0.3416666666666667"},"extra":{"mean_score":"0.3416666666666667","Release date":"2026-11-16","Organization":"Alibaba","Country":"China","stderr":"0.06000431560123094","id":"kMmqVC2ykQbP458ZheJkuv"}}
 {"key":"gpqa_diamond|DeepSeek-R1","model":"DeepSeek-R1","date":"2025-05-26T18:38:03.702Z","scores":{"gpqa_diamond":"0.7171717171717171"},"extra":{"mean_score":"0.6922348484848484","Release date":"2025-01-20","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"3.3e+24","Training compute notes":"Base model is DeepSeek-V3/R1-Zero (3.3e24). Post-training RL FLOP is likely a small fraction (around 2e22 FLOP, or <1%) of base FLOP. https://joshbuild.substack.com/p/deepseek-r1-zeros-rl-training-used \n\nthis supersedes Ege Erdil's earlier estimate that R1's RL cost was around 20% of pre-training, using updated RL hyperparameters disclosed by DeepSeek. R1 used cold-start SFT data from R1-Zero (i.e. it was distilled from R1-Zero), plus additional RL training","stderr":"0.03070485693321271","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfFGyQR2mfDufvrSV2rzWyV.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/fFGyQR2mfDufvrSV2rzWyV.eval","id":"fFGyQR2mfDufvrSV2rzWyV"}}
@@ -1016,7 +1018,7 @@
 {"key":"gpqa_diamond|deepseek-v4-pro_high","model":"deepseek-v4-pro_high","model_label":"DeepSeek v4 Pro (high)","date":"2026-08-06T23:58:27.000Z","scores":{"gpqa_diamond":"0.9090909090909091"},"extra":{"mean_score":"0.9090909090909091","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.020482086775424225","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTPdRwHTJtaJYSu2Cxc5Czn.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/TPdRwHTJtaJYSu2Cxc5Czn.eval","id":"TPdRwHTJtaJYSu2Cxc5Czn"}}
 {"key":"gpqa_diamond|deepseek-v4-pro_max","model":"deepseek-v4-pro_max","model_label":"DeepSeek v4 Pro (max)","date":"2026-06-16T20:16:55.000Z","scores":{"gpqa_diamond":"0.8964646464646465"},"extra":{"mean_score":"0.8964646464646465","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.017473014662966007","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLuZUnhD5rBLjRw36DaqfvZ.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/LuZUnhD5rBLjRw36DaqfvZ.eval","id":"LuZUnhD5rBLjRw36DaqfvZ"}}
 {"key":"gpqa_diamond|deepseek-v4-pro_none","model":"deepseek-v4-pro_none","model_label":"DeepSeek v4 Pro (unknown thinking)","date":"2026-08-06T23:58:34.000Z","scores":{"gpqa_diamond":"0.7323232323232324"},"extra":{"mean_score":"0.7323232323232324","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.031544498882702825","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFtGueFbnFnKBAuLmEEufFg.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/FtGueFbnFnKBAuLmEEufFg.eval","id":"FtGueFbnFnKBAuLmEEufFg"}}
-{"key":"gpqa_diamond|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:38:32.000Z","scores":{"gpqa_diamond":"0.9318181818181818"},"extra":{"mean_score":"0.9318181818181818","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.015671362011907143","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZK85PJtsCSeQJgV8dA4R4G.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/ZK85PJtsCSeQJgV8dA4R4G.eval","id":"ZK85PJtsCSeQJgV8dA4R4G"}}
+{"key":"gpqa_diamond|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:38:32.000Z","scores":{"gpqa_diamond":"0.9318181818181818"},"extra":{"mean_score":"0.9318181818181818","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.015671362011907143","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZK85PJtsCSeQJgV8dA4R4G.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/ZK85PJtsCSeQJgV8dA4R4G.eval","id":"ZK85PJtsCSeQJgV8dA4R4G"}}
 {"key":"gpqa_diamond|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-09T14:38:01.000Z","scores":{"gpqa_diamond":"0.8983585858585859"},"extra":{"mean_score":"0.8983585858585859","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.017287759372442393","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZU5ebpDaDPiDZLgv7cG8B9.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/ZU5ebpDaDPiDZLgv7cG8B9.eval","id":"ZU5ebpDaDPiDZLgv7cG8B9"}}
 {"key":"gpqa_diamond|doubao-seed-2.0-lite-260428_high","model":"doubao-seed-2.0-lite-260428_high","model_label":"Doubao Seed 2.0 Lite (Apr 2026, high)","date":"2026-10-28T23:55:56.000Z","scores":{"gpqa_diamond":"0.8813131313131313"},"extra":{"mean_score":"0.8813131313131313","Release date":"2026-04-28","Organization":"ByteDance","Country":"China","stderr":"0.01944079830983592","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTJUDw6vaSyDFKZ2UacuD5L.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/TJUDw6vaSyDFKZ2UacuD5L.eval","id":"TJUDw6vaSyDFKZ2UacuD5L"}}
 {"key":"gpqa_diamond|doubao-seed-2.0-pro-260215_high","model":"doubao-seed-2.0-pro-260215_high","model_label":"Doubao-Seed-2.0 Pro (high)","date":"2026-10-28T23:55:39.000Z","scores":{"gpqa_diamond":"0.8819444444444444"},"extra":{"mean_score":"0.8819444444444444","Release date":"2026-02-14","Organization":"ByteDance","Country":"China","stderr":"0.019429399729068986","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2z8ecBVZbXKHtpyFyxpJyB.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/2z8ecBVZbXKHtpyFyxpJyB.eval","id":"2z8ecBVZbXKHtpyFyxpJyB"}}
@@ -1445,7 +1447,7 @@
 {"key":"mystery_game_puzzles|deepseek-v4-flash-0731_max","model":"deepseek-v4-flash-0731_max","model_label":"DeepSeek V4 Flash 0731 (max)","date":"2026-08-05T23:40:26.000Z","scores":{"mystery_game_puzzles":"0.34"},"extra":{"mean_score":"0.34","Release date":"2026-07-31","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"2.496e+24","Training compute notes":"From https://api-docs.deepseek.com/updates/: \"DeepSeek-V4-Flash-0731 keeps the same model architecture and size as DeepSeek-V4-Flash-Preview, and was only re-post-trained.\"\n\n6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training","stderr":"0.04760952285695233","id":"4S4GXbkRhLz8wWP97jYG57"}}
 {"key":"mystery_game_puzzles|deepseek-v4-pro-0813_max","model":"deepseek-v4-pro-0813_max","model_label":"DeepSeek V4 Pro 0813 (max)","date":"2026-08-19T18:14:49.000Z","scores":{"mystery_game_puzzles":"0.43"},"extra":{"mean_score":"0.43","Release date":"2026-08-13","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).","stderr":"0.0497569851956243","id":"c2KVkMCWnpo6BbnMWgdaDH"}}
 {"key":"mystery_game_puzzles|deepseek-v4-pro_none","model":"deepseek-v4-pro_none","model_label":"DeepSeek v4 Pro (unknown thinking)","date":"2026-08-27T18:01:08.000Z","scores":{"mystery_game_puzzles":"0.17"},"extra":{"mean_score":"0.17","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.03775251680686369","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/BmvJaHMCnZzb24ErpAsozU.eval","id":"BmvJaHMCnZzb24ErpAsozU"}}
-{"key":"mystery_game_puzzles|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"mystery_game_puzzles":"0.49"},"extra":{"mean_score":"0.49","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.05024183937956914","id":"GLNTwoU6njn58DbPF9cbxb"}}
+{"key":"mystery_game_puzzles|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"mystery_game_puzzles":"0.49"},"extra":{"mean_score":"0.49","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.05024183937956914","id":"GLNTwoU6njn58DbPF9cbxb"}}
 {"key":"mystery_game_puzzles|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-08T19:02:32.000Z","scores":{"mystery_game_puzzles":"0.43"},"extra":{"mean_score":"0.43","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.0497569851956243","id":"K3JABAsJCbXU5YrCPH2yVW"}}
 {"key":"mystery_game_puzzles|gemini-3-flash-preview_high","model":"gemini-3-flash-preview_high","model_label":"Gemini 3 Flash Preview","date":"2026-08-05T23:47:26.000Z","scores":{"mystery_game_puzzles":"0.2"},"extra":{"mean_score":"0.2","Release date":"2025-12-17","Organization":"Google DeepMind","Country":"United States of America","stderr":"0.04020151261036849","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/MvdunHkVURna3JuyDjhzEc.eval","id":"MvdunHkVURna3JuyDjhzEc"}}
 {"key":"mystery_game_puzzles|gemini-3-flash-preview_low","model":"gemini-3-flash-preview_low","model_label":"Gemini 3 Flash Preview","date":"2026-08-05T23:47:24.000Z","scores":{"mystery_game_puzzles":"0.26"},"extra":{"mean_score":"0.26","Release date":"2025-12-17","Organization":"Google DeepMind","Country":"United States of America","stderr":"0.0440844002276808","Logs":"https://epoch-benchmarks-staging-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/ZQMcTQjHcDSevCN2dYYHKY.eval","id":"ZQMcTQjHcDSevCN2dYYHKY"}}
@@ -1667,7 +1669,7 @@
 {"key":"otis_mock_aime_2024_2025|deepseek-v4-pro_high","model":"deepseek-v4-pro_high","model_label":"DeepSeek v4 Pro (high)","date":"2026-08-06T23:58:58.000Z","scores":{"otis_mock_aime_2024_2025":"0.9555555555555556"},"extra":{"mean_score":"0.9555555555555556","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.031067790907534743","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGLZkYFDFDENRiHyL68Nq43.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/GLZkYFDFDENRiHyL68Nq43.eval","id":"GLZkYFDFDENRiHyL68Nq43"}}
 {"key":"otis_mock_aime_2024_2025|deepseek-v4-pro_max","model":"deepseek-v4-pro_max","model_label":"DeepSeek v4 Pro (max)","date":"2026-06-17T00:34:52.000Z","scores":{"otis_mock_aime_2024_2025":"0.9666666666666667"},"extra":{"mean_score":"0.9666666666666667","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.02002208376727653","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHjTDENSpy9sancDzr7pccY.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/HjTDENSpy9sancDzr7pccY.eval","id":"HjTDENSpy9sancDzr7pccY"}}
 {"key":"otis_mock_aime_2024_2025|deepseek-v4-pro_none","model":"deepseek-v4-pro_none","model_label":"DeepSeek v4 Pro (unknown thinking)","date":"2026-08-06T23:59:05.000Z","scores":{"otis_mock_aime_2024_2025":"0.4666666666666667"},"extra":{"mean_score":"0.4666666666666667","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.07521014330903548","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7bwsMdahVHrkaiN5x49Dk7.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/7bwsMdahVHrkaiN5x49Dk7.eval","id":"7bwsMdahVHrkaiN5x49Dk7"}}
-{"key":"otis_mock_aime_2024_2025|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"otis_mock_aime_2024_2025":"0.9944444444444445"},"extra":{"mean_score":"0.9944444444444445","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.003883473863441843","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FchayEvHvpt2Wcif7pg64hF.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/chayEvHvpt2Wcif7pg64hF.eval","id":"chayEvHvpt2Wcif7pg64hF"}}
+{"key":"otis_mock_aime_2024_2025|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:39:00.000Z","scores":{"otis_mock_aime_2024_2025":"0.9944444444444445"},"extra":{"mean_score":"0.9944444444444445","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.003883473863441843","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FchayEvHvpt2Wcif7pg64hF.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/chayEvHvpt2Wcif7pg64hF.eval","id":"chayEvHvpt2Wcif7pg64hF"}}
 {"key":"otis_mock_aime_2024_2025|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-08T19:02:32.000Z","scores":{"otis_mock_aime_2024_2025":"0.9833333333333333"},"extra":{"mean_score":"0.9833333333333333","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.006405884289881728","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7eHNiVQCzLcAyj5LxmeeSU.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/7eHNiVQCzLcAyj5LxmeeSU.eval","id":"7eHNiVQCzLcAyj5LxmeeSU"}}
 {"key":"otis_mock_aime_2024_2025|doubao-seed-2.0-lite-260428_high","model":"doubao-seed-2.0-lite-260428_high","model_label":"Doubao Seed 2.0 Lite (Apr 2026, high)","date":"2026-10-30T11:38:33.000Z","scores":{"otis_mock_aime_2024_2025":"0.9111111111111111"},"extra":{"mean_score":"0.9111111111111111","Release date":"2026-04-28","Organization":"ByteDance","Country":"China","stderr":"0.036111111111111115","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRpVeo88Yf93kMhHgwz6jcj.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/RpVeo88Yf93kMhHgwz6jcj.eval","id":"RpVeo88Yf93kMhHgwz6jcj"}}
 {"key":"otis_mock_aime_2024_2025|doubao-seed-2.0-pro-260215_high","model":"doubao-seed-2.0-pro-260215_high","model_label":"Doubao-Seed-2.0 Pro (high)","date":"2026-10-30T11:38:36.000Z","scores":{"otis_mock_aime_2024_2025":"0.9388888888888889"},"extra":{"mean_score":"0.9388888888888889","Release date":"2026-02-14","Organization":"ByteDance","Country":"China","stderr":"0.02741556776322574","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGVKTrNdpeZhFRevQFSFkRY.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/GVKTrNdpeZhFRevQFSFkRY.eval","id":"GVKTrNdpeZhFRevQFSFkRY"}}
@@ -1919,7 +1921,7 @@
 {"key":"simpleqa_verified|deepseek-v4-flash-0731_max","model":"deepseek-v4-flash-0731_max","model_label":"DeepSeek V4 Flash 0731 (max)","date":"2026-08-27T19:30:16.000Z","scores":{"simpleqa_verified":"0.33633633633633636"},"extra":{"mean_score":"0.33633633633633636","Release date":"2026-07-31","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"2.496e+24","Training compute notes":"From https://api-docs.deepseek.com/updates/: \"DeepSeek-V4-Flash-0731 keeps the same model architecture and size as DeepSeek-V4-Flash-Preview, and was only re-post-trained.\"\n\n6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training","stderr":"0.01495531772489948","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTqFmiGvqozt7TSZYmhgF8m.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/TqFmiGvqozt7TSZYmhgF8m.eval","id":"TqFmiGvqozt7TSZYmhgF8m"}}
 {"key":"simpleqa_verified|deepseek-v4-pro-0813_max","model":"deepseek-v4-pro-0813_max","model_label":"DeepSeek V4 Pro 0813 (max)","date":"2026-08-27T19:30:20.000Z","scores":{"simpleqa_verified":"0.5290581162324649"},"extra":{"mean_score":"0.5290581162324649","Release date":"2026-08-13","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).","stderr":"0.015808394665706597","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2xfFf6KZAp2gUWYhHGkFgs.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/2xfFf6KZAp2gUWYhHGkFgs.eval","id":"2xfFf6KZAp2gUWYhHGkFgs"}}
 {"key":"simpleqa_verified|deepseek-v4-pro_max","model":"deepseek-v4-pro_max","model_label":"DeepSeek v4 Pro (max)","date":"2026-08-27T19:30:29.000Z","scores":{"simpleqa_verified":"0.46993987975951906"},"extra":{"mean_score":"0.46993987975951906","Release date":"2026-04-24","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"9.702e+24","Training compute notes":"6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training","stderr":"0.015806515332355317","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSq9xqkVTmFvELpQy9KH5TM.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/Sq9xqkVTmFvELpQy9KH5TM.eval","id":"Sq9xqkVTmFvELpQy9KH5TM"}}
-{"key":"simpleqa_verified|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:38:54.000Z","scores":{"simpleqa_verified":"0.425"},"extra":{"mean_score":"0.425","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","Training compute notes":"A","stderr":"0.01564032031704017","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEi4XWaCH5drYUnDRo2MYCW.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/Ei4XWaCH5drYUnDRo2MYCW.eval","id":"Ei4XWaCH5drYUnDRo2MYCW"}}
+{"key":"simpleqa_verified|deepseek-v4.1-flash-1017_max","model":"deepseek-v4.1-flash-1017_max","model_label":"DeepSeek V4.1 Flash 1017 (max)","date":"2026-10-19T22:38:54.000Z","scores":{"simpleqa_verified":"0.425"},"extra":{"mean_score":"0.425","Release date":"2026-10-17","Organization":"DeepSeek","Country":"China","stderr":"0.01564032031704017","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEi4XWaCH5drYUnDRo2MYCW.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/Ei4XWaCH5drYUnDRo2MYCW.eval","id":"Ei4XWaCH5drYUnDRo2MYCW"}}
 {"key":"simpleqa_verified|deepseek-v4.1-flash_max","model":"deepseek-v4.1-flash_max","model_label":"DeepSeek V4.1 Flash (max)","date":"2026-10-13T12:59:33.000Z","scores":{"simpleqa_verified":"0.429"},"extra":{"mean_score":"0.429","Release date":"2026-09-09","Organization":"DeepSeek","Country":"China","Training compute (FLOP)":"4.32e+24","Training compute notes":"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP\n","stderr":"0.015658997547870177","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3JJ4ChNxMo8CGAh3HrKNrw.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/3JJ4ChNxMo8CGAh3HrKNrw.eval","id":"3JJ4ChNxMo8CGAh3HrKNrw"}}
 {"key":"simpleqa_verified|doubao-seed-2.0-lite-260428_high","model":"doubao-seed-2.0-lite-260428_high","model_label":"Doubao Seed 2.0 Lite (Apr 2026, high)","date":"2026-10-28T23:55:56.000Z","scores":{"simpleqa_verified":"0.315"},"extra":{"mean_score":"0.315","Release date":"2026-04-28","Organization":"ByteDance","Country":"China","stderr":"0.014696631960792619","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3rTiRa2THK8MWXtVJZQHxS.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/3rTiRa2THK8MWXtVJZQHxS.eval","id":"3rTiRa2THK8MWXtVJZQHxS"}}
 {"key":"simpleqa_verified|doubao-seed-2.0-pro-260215_high","model":"doubao-seed-2.0-pro-260215_high","model_label":"Doubao-Seed-2.0 Pro (high)","date":"2026-10-28T23:55:39.000Z","scores":{"simpleqa_verified":"0.394"},"extra":{"mean_score":"0.394","Release date":"2026-02-14","Organization":"ByteDance","Country":"China","stderr":"0.015459721957493382","Log viewer":"https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGvNEYw523w8aUy63WpgovD.eval","Logs":"https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/GvNEYw523w8aUy63WpgovD.eval","id":"GvNEYw523w8aUy63WpgovD"}}
