@@ -4,7 +4,7 @@
 # file.
 #
 # Fields: id, name, provider, released (YYYY-MM or YYYY-MM-DD), open_weights, license, params_b,
-# active_b, context_k, model_repo, note. A new model needs at least id and name. For example:
+# active_b, context_k, model_repo, quantizations_url, note. A new model needs at least id and name. For example:
 #
 # - id: example-model-7b
 #   name: Example Model 7B
@@ -35,6 +35,18 @@
   note: >-
     Epoch's models database. The open 389B model of November 2024, not the catalogue's
     Hunyuan-Large (2025-02-10) API version.
+
+- id: qwen4-35b-a3b
+  name: Qwen4-35B-A3B
+  provider: Alibaba
+  released: 2026-12-04
+  open_weights: true
+  license: apache-2.0
+  params_b: 57
+  context_k: 1048.576
+  model_repo: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  quantizations_url: https://huggingface.co/models?other=base_model:quantized:Qwen/Qwen4-35B-A3B
+  note: Hugging Face reports 57B checkpoint parameters, including n-gram embeddings and MTP.
 
 - id: seed-1-6-thinking
   note: Epoch's models database. A model of its own, as models named "... Thinking" are.

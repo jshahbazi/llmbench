@@ -307,15 +307,21 @@ ${entries.map(({ s, e }) => {
       .sort((a, b) => (a.t < b.t ? 1 : -1))
       .slice(0, 50);
     const repo = safeUrl(m.model_repo);
+    const quantizations = safeUrl(m.quantizations_url);
     const body = html`
 <p class="crumbs"><a href="${u}">Explorer</a> › Models</p>
 <h1>${m.name}</h1>
 ${m.unlisted
   ? html`<div class="notice soft"><p>Not in the model catalogue yet, so its maker, release date and size are unknown. These are names from the sources that agree with each other. If this is a catalogue model under another name, one line in <a href="https://github.com/jshahbazi/llmbench/blob/main/curation/aliases.csv">curation/aliases.csv</a> moves its scores there; to add it, use <a href="https://github.com/jshahbazi/llmbench/blob/main/curation/models.yaml">curation/models.yaml</a>.</p></div>`
   : html`<p class="meta">${modelMeta(m)}</p>`}
-<p class="links">${repo ? html`<a href="${repo}" rel="noopener">Model repository</a> · ` : ''}${m.origin === 'whatmodel' ? html`<a href="https://whatmodel.sh/model/${m.id}" rel="noopener">whatmodel.sh page</a> (memory needed, how to run it) · ` : m.origin && sourceName.has(m.origin) ? html`Model details from <a href="${u}sources/${m.origin}/">${sourceName.get(m.origin)!}</a> · ` : ''}<a href="${explorerHref(u, { q: m.name, min: '1' })}">Show in the explorer</a> · <a href="${explorerHref(u, { m: m.id, view: 'compare' })}">Compare with other models</a></p>
+<p class="links">${[
+  repo && html`<a href="${repo}" rel="noopener">Model repository</a>`,
+  quantizations && html`<a href="${quantizations}" rel="noopener">Quantized models</a>`,
+  m.origin === 'whatmodel' ? html`<a href="https://whatmodel.sh/model/${m.id}" rel="noopener">whatmodel.sh page</a> (memory needed, how to run it)` : m.origin && sourceName.has(m.origin) && html`Model details from <a href="${u}sources/${m.origin}/">${sourceName.get(m.origin)!}</a>`,
+  cols.length > 0 && html`<a href="${explorerHref(u, { q: m.name, min: '1' })}">Show in the explorer</a> · <a href="${explorerHref(u, { m: m.id, view: 'compare' })}">Compare with other models</a>`,
+].filter((link): link is Html => !!link).map((link, i) => html`${i > 0 ? ' · ' : ''}${link}`)}</p>
 ${summarySection(mi, u)}
-<p>${cols.length} benchmark scores from ${bySource.size} source${bySource.size === 1 ? '' : 's'}. Rank is among every model with a score in that column, using each model's best score.</p>
+${cols.length ? html`<p>${cols.length} benchmark scores from ${bySource.size} source${bySource.size === 1 ? '' : 's'}. Rank is among every model with a score in that column, using each model's best score.</p>` : html`<p>No benchmark scores yet.</p>`}
 ${[...bySource].map(([sid, cis]) => {
   const main = cis.filter((ci) => index.columns[ci]!.headline);
   const subs = cis.filter((ci) => !index.columns[ci]!.headline);
@@ -324,8 +330,8 @@ ${[...bySource].map(([sid, cis]) => {
 ${main.length ? scoreTable(main) : ''}
 ${subs.length ? html`<details class="subscores"${main.length ? '' : raw(' open')}><summary>${subs.length} sub-score${subs.length === 1 ? '' : 's'}</summary>${scoreTable(subs)}</details>` : ''}`;
 })}
-<h2>Names in the sources</h2>
-<ul class="names">${aliases.map((a) => html`<li><a href="${u}sources/${a.sid}/#names">${sourceName.get(a.sid) ?? a.sid}</a>: “${a.raw}” <span class="muted">(${methodText(a.method)}${a.qualifiers ? `; context: ${a.qualifiers}` : ''})</span></li>`)}</ul>
+${aliases.length ? html`<h2>Names in the sources</h2>
+<ul class="names">${aliases.map((a) => html`<li><a href="${u}sources/${a.sid}/#names">${sourceName.get(a.sid) ?? a.sid}</a>: “${a.raw}” <span class="muted">(${methodText(a.method)}${a.qualifiers ? `; context: ${a.qualifiers}` : ''})</span></li>`)}</ul>` : ''}
 ${changes.length ? html`<h2>Recent changes</h2><ul class="history">${changes.map((e) => html`<li>${day(e.t)} · ${sourceName.get(e.sid) ?? e.sid} · ${e.column !== undefined ? index.columns[e.column]!.label : e.metric}: ${changeText(e.op, e.from, e.to)}</li>`)}</ul>` : ''}
 `;
     pages.push({
@@ -501,10 +507,15 @@ function changeText(op: string, from: unknown, to: unknown): string {
 function explorerPage(d: SiteData): string {
   const makers = new Map<string, number>();
   for (const m of d.index.models) if (m.provider) makers.set(m.provider, (makers.get(m.provider) ?? 0) + 1);
+  const downloads = d.index.models.flatMap((m) => {
+    const url = safeUrl(m.quantizations_url);
+    return url ? [html`<p class="links"><a href="${modelHref('', m)}">${m.name}</a> · <a href="${url}" rel="noopener">Quantized models</a></p>`] : [];
+  });
   const body = html`
 <h1 class="sr">llmbench explorer</h1>
 <p class="lede">Benchmark results from every listed source, side by side. Pick any columns, sort by any of them, and click a score to see where it came from.${d.summaries.some((s) => s.scored) ? html` The first columns are llmbench's own <a href="summary/">summary scores</a>; every other number is as its source published it.` : ''}</p>
 <p id="stats" class="stats">Loading…</p>
+${downloads}
 
 <div class="toolbar" role="toolbar" aria-label="Columns">
   <button type="button" id="pick" aria-haspopup="dialog">Choose columns</button>

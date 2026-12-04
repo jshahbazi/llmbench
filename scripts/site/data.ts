@@ -18,7 +18,7 @@ import { parseScore } from '../lib/scores.ts';
 import { readHistory, readJson, readRows, readRunCache, readState, sourceDir } from '../lib/store.ts';
 import { computeSummary, loadSummarySpecs, type SummaryResult } from '../lib/summary.ts';
 import { presentMetrics, TAGS } from '../lib/tags.ts';
-import type { HistoryEvent, Metric, RunBy, SourceConfig } from '../lib/types.ts';
+import type { CatalogModel, HistoryEvent, Metric, RunBy, SourceConfig } from '../lib/types.ts';
 
 const RUN_BY_CODE: Record<RunBy, number> = { independent: 0, submitted: 1, lab: 2 };
 
@@ -125,6 +125,24 @@ export async function loadSiteData(): Promise<SiteData> {
 
   const models: SiteModel[] = [];
   const modelIndex = new Map<string, number>();
+  const addModel = (model: SiteModel): number => {
+    const i = models.push(model) - 1;
+    modelIndex.set(model.id, i);
+    return i;
+  };
+  const fromCatalog = (cat: CatalogModel): SiteModel => ({
+    id: cat.id,
+    name: cat.name,
+    provider: cat.provider,
+    released: cat.released,
+    open_weights: cat.open_weights,
+    license: cat.license,
+    params_b: cat.params_b,
+    active_b: cat.active_b,
+    model_repo: cat.model_repo,
+    quantizations_url: cat.quantizations_url,
+    origin: cat.origin,
+  });
   const idFor = (sourceId: string, raw: string): string =>
     aliases.get(`${sourceId}\u0000${raw}`)?.modelId ?? `unlisted-${slugifyModel(sourceId)}-${slugifyModel(raw)}`;
   const modelFor = (sourceId: string, raw: string): { index: number; resolved?: Resolved } => {
@@ -133,22 +151,7 @@ export async function loadSiteData(): Promise<SiteData> {
     let i = modelIndex.get(id);
     if (i === undefined) {
       const cat = byId.get(id);
-      const m: SiteModel = cat
-        ? {
-            id: cat.id,
-            name: cat.name,
-            provider: cat.provider,
-            released: cat.released,
-            open_weights: cat.open_weights,
-            license: cat.license,
-            params_b: cat.params_b,
-            active_b: cat.active_b,
-            model_repo: cat.model_repo,
-            origin: cat.origin,
-          }
-        : { id, name: unlisted.get(id) ?? raw, unlisted: true };
-      i = models.push(m) - 1;
-      modelIndex.set(id, i);
+      i = addModel(cat ? fromCatalog(cat) : { id, name: unlisted.get(id) ?? raw, unlisted: true });
     }
     return { index: i, ...(hit && { resolved: hit }) };
   };
@@ -330,6 +333,10 @@ export async function loadSiteData(): Promise<SiteData> {
       }),
     );
     cellsFiles.push(file);
+  }
+
+  for (const m of catalog) {
+    if (m.quantizations_url && !modelIndex.has(m.id)) addModel(fromCatalog(m));
   }
 
   for (const [ci, ms] of columnModels) columns[ci]!.coverage = ms.size;

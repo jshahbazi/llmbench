@@ -58,6 +58,7 @@ export interface SiteModel {
   params_b?: number;
   active_b?: number;
   model_repo?: string;
+  quantizations_url?: string;
   /** The catalogue feed (a source id) or "curation" that the model's entry came from. */
   origin?: string;
   /**

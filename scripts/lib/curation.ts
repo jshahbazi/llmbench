@@ -92,6 +92,7 @@ const MODEL_FIELDS: Record<string, 'string' | 'number' | 'boolean'> = {
   active_b: 'number',
   context_k: 'number',
   model_repo: 'string',
+  quantizations_url: 'string',
   note: 'string',
 };
 

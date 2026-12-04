@@ -72,6 +72,7 @@ export interface CatalogModel {
   active_b?: number;
   context_k?: number;
   model_repo?: string;
+  quantizations_url?: string;
   origin: string;
 }
 
