@@ -1,0 +1,9 @@
+{"t":"2026-12-04T08:00:44Z","key":"glm-5.4","model":"glm-5.4","metric":"overall_score_100","op":"add","to":"79.8"}
+{"t":"2026-12-04T08:00:44Z","key":"glm-5.4","model":"glm-5.4","metric":"slop_score","op":"add","to":"8.62"}
+{"t":"2026-12-04T08:00:44Z","key":"glm-5.4","model":"glm-5.4","metric":"repetition_score","op":"add","to":"4.8"}
+{"t":"2026-12-04T08:00:44Z","key":"thinkingmachines/Inkling-2-Mini","model":"thinkingmachines/Inkling-2-Mini","metric":"overall_score_100","op":"add","to":"31.4"}
+{"t":"2026-12-04T08:00:44Z","key":"thinkingmachines/Inkling-2-Mini","model":"thinkingmachines/Inkling-2-Mini","metric":"slop_score","op":"add","to":"3.42"}
+{"t":"2026-12-04T08:00:44Z","key":"thinkingmachines/Inkling-2-Mini","model":"thinkingmachines/Inkling-2-Mini","metric":"repetition_score","op":"add","to":"28.3"}
+{"t":"2026-12-04T08:00:44Z","key":"gemini-4-carbon","model":"gemini-4-carbon","metric":"overall_score_100","op":"add","to":"81.2"}
+{"t":"2026-12-04T08:00:44Z","key":"gemini-4-carbon","model":"gemini-4-carbon","metric":"slop_score","op":"add","to":"16.74"}
+{"t":"2026-12-04T08:00:44Z","key":"gemini-4-carbon","model":"gemini-4-carbon","metric":"repetition_score","op":"add","to":"4.0"}

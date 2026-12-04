@@ -1,7 +1,7 @@
 {
-  "upstream_revision": "vals:62:af8bf2972f3e9dd6",
-  "payload_hash": "6bbbc4d3af214d24b5a37186d8bcb4fe5837247e613b5b219ae391dae93a7f4b",
-  "row_count": 3792,
+  "upstream_revision": "vals:62:9ea00bb916d4ac31",
+  "payload_hash": "db69c0be1d980f7ed0199b0f14029c28c051ecb7918a3a6fa12a4c2368d287f9",
+  "row_count": 3809,
   "baseline_at": "2026-11-13T13:29:28Z",
-  "changed_at": "2026-12-03T07:43:29Z"
+  "changed_at": "2026-12-04T08:00:44Z"
 }

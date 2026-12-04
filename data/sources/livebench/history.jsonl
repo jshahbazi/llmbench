@@ -83,3 +83,14 @@
 {"t":"2026-12-03T07:43:29Z","key":"v2/2026-11-06/glm-5.4","model":"glm-5.4","metric":"v2/2026-11-06/design","op":"add","to":74.2,"rev":"static/js/main.2fb667bf.js?v=1796265361"}
 {"t":"2026-12-03T07:43:29Z","key":"v2/2026-11-06/glm-5.4","model":"glm-5.4","metric":"v2/2026-11-06/overall","op":"add","to":68.172,"rev":"static/js/main.2fb667bf.js?v=1796265361"}
 {"t":"2026-12-03T07:43:29Z","key":"v2/2026-11-06/glm-5.4","model":"glm-5.4","metric":"v2/2026-11-06/cost_per_task","op":"add","to":1.2061,"rev":"static/js/main.2fb667bf.js?v=1796265361"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/gemini-4-argon","model":"gemini-4-argon","metric":"v2/2026-11-06/cost_per_task","op":"change","from":1.4151,"to":2.5816,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/gemini-4-carbon","model":"gemini-4-carbon","metric":"v2/2026-11-06/cost_per_task","op":"change","from":1.6902,"to":3.3805,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/long_agentic","op":"add","to":50.9,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/reasoning","op":"add","to":85.8,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/coding","op":"add","to":79.3,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/browser","op":"add","to":68.5,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/data_analysis","op":"add","to":78.8,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/research","op":"add","to":86.8,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/design","op":"add","to":77.3,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/overall","op":"add","to":72.956,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.3931,"rev":"static/js/main.d8911c86.js?v=1796352886"}

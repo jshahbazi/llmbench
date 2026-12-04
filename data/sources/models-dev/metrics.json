@@ -281,7 +281,7 @@
  },
  {
   "id": "claw-eval",
-  "label": "Claw-eval",
+  "label": "Claw-Eval",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1009,7 +1009,7 @@
  },
  {
   "id": "mls-bench-lite",
-  "label": "MLS-Bench-Lite",
+  "label": "MLS Bench Lite",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1030,7 +1030,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU Pro",
+  "label": "MMMU-Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1471,7 +1471,7 @@
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE-Marathon 1.1",
+  "label": "SWE Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1569,7 +1569,7 @@
  },
  {
   "id": "toolathlon-verified",
-  "label": "Toolathlon Verified",
+  "label": "Toolathlon-Verified",
   "direction": "higher",
   "unit": "percent",
   "headline": true

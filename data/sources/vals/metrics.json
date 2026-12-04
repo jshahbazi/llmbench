@@ -5551,7 +5551,7 @@
   "description": "Can models build web applications from scratch?. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
  },
  {
-  "id": "vibe-code/cost_per_test",
+  "id": "vibe-code-v1-1/cost_per_test",
   "label": "Vibe Code Bench v1.1 cost per test ($)",
   "direction": "lower",
   "unit": "USD",
@@ -5560,11 +5560,11 @@
    "coding",
    "agents"
   ],
-  "url": "https://www.vals.ai/benchmarks/vibe-code",
+  "url": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
   "description": "Average cost of one test, in US dollars, as Vals measured it."
  },
  {
-  "id": "vibe-code/latency",
+  "id": "vibe-code-v1-1/latency",
   "label": "Vibe Code Bench v1.1 time per test (s)",
   "direction": "lower",
   "unit": "seconds",
@@ -5573,11 +5573,11 @@
    "coding",
    "agents"
   ],
-  "url": "https://www.vals.ai/benchmarks/vibe-code",
+  "url": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
   "description": "Average time to complete one test, in seconds, as Vals measured it."
  },
  {
-  "id": "vibe-code/overall",
+  "id": "vibe-code-v1-1/overall",
   "label": "Vibe Code Bench v1.1",
   "direction": "higher",
   "unit": "percent",
@@ -5587,7 +5587,7 @@
    "agents"
   ],
   "family": "vals-vibe-code-bench",
-  "url": "https://www.vals.ai/benchmarks/vibe-code",
+  "url": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
   "description": "Can models build web applications from scratch?. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
  },
  {

@@ -369,6 +369,7 @@
 {"id":"minimax-m3","name":"MiniMax-M3","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-06-01","open_weights":true,"context_k":1048.576,"model_repo":"https://huggingface.co/MiniMaxAI/MiniMax-M3"}
 {"id":"minimax-m3-1-flash","name":"MiniMax-M3.1-Flash","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-10-19","open_weights":true,"context_k":1000,"model_repo":"https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"}
 {"id":"minimax-m3-1-flash-preview","name":"MiniMax-M3.1-Flash-Preview","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-09-27","open_weights":false,"context_k":1000}
+{"id":"minimax-m4","name":"MiniMax-M4","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-12-03","open_weights":false,"context_k":1000}
 {"id":"minimax-text-01","name":"MiniMax Text 01 (MiniMax)","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2025-01-15","open_weights":false,"context_k":1000}
 {"id":"ministral-14b","name":"Ministral 14B","category":"llm","origin":"models-dev","provider":"Mistral","released":"2025-12-02","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"}
 {"id":"ministral-14b-2512","name":"Ministral 3 14B 2512","category":"llm","origin":"models-dev","provider":"Mistral","released":"2025-12-02","open_weights":true,"context_k":262.144,"model_repo":"https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"}
@@ -597,6 +598,7 @@
 {"id":"step-5","name":"Step 5","category":"llm","origin":"models-dev","provider":"StepFun (China)","released":"2026-12-01","open_weights":false,"context_k":1000}
 {"id":"step-5-preview","name":"Step 5 Preview","category":"llm","origin":"models-dev","provider":"StepFun (China)","released":"2026-09-16","open_weights":true,"context_k":1000,"model_repo":"https://huggingface.co/stepfun-ai/Step-5-Preview"}
 {"id":"stepaudio-2-5-chat","name":"StepAudio 2.5 Chat","category":"llm","origin":"models-dev","provider":"StepFun (China)","released":"2026-05-09","open_weights":false}
+{"id":"subq-savant-1-4","name":"SubQ Savant 1.4","category":"llm","origin":"models-dev","provider":"subquadratic","released":"2026-12-02","open_weights":false,"context_k":4194.304}
 {"id":"ternary-bonsai-27b","name":"Ternary Bonsai 27B","category":"llm","origin":"models-dev","provider":"prism-ml","released":"2026-07-04","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf"}
 {"id":"tiny-aya-earth","name":"Tiny Aya Earth","category":"llm","origin":"models-dev","provider":"Cohere","released":"2026-02-17","open_weights":true,"license":"cc-by-nc-4.0","context_k":8,"model_repo":"https://huggingface.co/CohereLabs/tiny-aya-earth"}
 {"id":"tiny-aya-fire","name":"Tiny Aya Fire","category":"llm","origin":"models-dev","provider":"Cohere","released":"2026-02-17","open_weights":true,"license":"cc-by-nc-4.0","context_k":8,"model_repo":"https://huggingface.co/CohereLabs/tiny-aya-fire"}

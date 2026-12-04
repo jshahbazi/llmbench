@@ -508,6 +508,7 @@
 {"id":"glm-5-2","name":"GLM-5.2","category":"llm","origin":"epoch-models","provider":"Z.ai (Zhipu AI)","released":"2026-06","open_weights":true,"params_b":744}
 {"id":"glm-5-3","name":"GLM-5.3","category":"llm","origin":"epoch-models","provider":"Z.ai (Zhipu AI)","released":"2026-08","open_weights":true,"params_b":744}
 {"id":"glm-5-3-flash","name":"GLM-5.3-Flash","category":"llm","origin":"epoch-models","provider":"Z.ai (Zhipu AI)","released":"2026-08","open_weights":true,"params_b":320}
+{"id":"glm-5-4","name":"GLM-5.4","category":"llm","origin":"epoch-models","provider":"Z.ai (Zhipu AI)","released":"2026-11","open_weights":false}
 {"id":"glm-z1-rumination-32b-0414","name":"GLM-Z1-Rumination-32B-0414","category":"llm","origin":"epoch-models","provider":"Tsinghua University","released":"2025-04","open_weights":true,"params_b":32}
 {"id":"glove-32b","name":"GloVe (32B)","category":"llm","origin":"epoch-models","provider":"Stanford University","released":"2014-01","params_b":0.12}
 {"id":"glove-6b","name":"GloVe (6B)","category":"llm","origin":"epoch-models","provider":"Stanford University","released":"2014-01","params_b":0.12}
