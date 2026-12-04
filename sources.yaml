@@ -8,7 +8,7 @@
 #          unstated licences are shown as such on the site and in every download.
 #
 # Quick reference for a source without a plugin:
-#   fetch       github:owner/repo/path (globs allowed) | hf:owner/dataset | https://...
+#   fetch       github:owner/repo/path (globs allowed) | hf:owner/dataset | https://... | local:curation/<file>
 #               CSV, TSV, JSON, JSON Lines, YAML, Parquet, a Markdown or HTML table, or a
 #               variable in a JavaScript file (read as data, never run)
 #   table       for Markdown: which table, by position (0 = first) or heading text; HTML: position
@@ -70,6 +70,37 @@ sources:
     attribution: >-
       whatmodel.sh by Merlinsbeard Pty Ltd, CC BY-SA 4.0. The underlying sources keep their own
       licences; see data/sources/whatmodel/upstream-sources.jsonl.
+    terms: allowed
+
+  - id: qwen4-model-card
+    name: Qwen4 launch benchmarks
+    homepage: https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c06f0c19d9411aba77f8d5948f69ae825c7161cb/README.md#benchmark-results
+    fetch: local:curation/qwen4-launch-benchmarks.csv
+    model: model
+    model_url: source
+    scores: [deepswe-v1-1, nl2repo, work360, healthbench-professional, gpqa, chartography, videoindex]
+    labels:
+      deepswe-v1-1: DeepSWE v1.1
+      nl2repo: NL2Repo
+      work360: Work360
+      healthbench-professional: HealthBench Professional
+      gpqa: GPQA (split unspecified)
+      chartography: ChartoGraphy
+      videoindex: VideoIndex
+    tags:
+      deepswe-v1-1: [coding, agents]
+      nl2repo: [coding]
+      work360: [agents]
+      gpqa: [knowledge]
+      chartography: [vision]
+      videoindex: [vision]
+    unit: percent
+    run_by: lab
+    min_rows: 4
+    license: none stated
+    attribution: >-
+      Scores transcribed from Qwen's launch chart. The card gives no run precision and omits the
+      GPQA split. Results attributed by the chart to third-party leaderboards are omitted.
     terms: allowed
 
   # Catalogue feeds that follow whatmodel. models.dev covers the newest API and open
@@ -578,6 +609,17 @@ sources:
     min_rows: 40
     license: none stated
     attribution: Creative short-story writing benchmark by Lech Mazur (github.com/lechmazur/writing)
+    terms: allowed
+
+  # Independently measured Qwen4-35B-A3B accuracy tables; API precision is undisclosed.
+  - id: lilting-qwen4
+    name: lilting channel (Qwen4-35B-A3B quantization study)
+    homepage: https://lilting.ch/en/articles/qwen4-35b-a3b-quantization-vs-api
+    fetch: https://lilting.ch/en/articles/qwen4-35b-a3b-quantization-vs-api
+    plugin: lilting-qwen4
+    every: 1d
+    license: none stated
+    attribution: lilting channel, “Comparing Four Quantized Qwen4-35B-A3B Builds Against the Provider API”
     terms: allowed
 
   - id: lechmazur-debate

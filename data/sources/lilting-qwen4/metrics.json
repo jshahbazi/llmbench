@@ -1,0 +1,41 @@
+[
+ {
+  "id": "jcommonsenseqa",
+  "label": "JCommonsenseQA accuracy",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "knowledge"
+  ],
+  "family": "lilting-jcommonsenseqa",
+  "url": "https://lilting.ch/en/articles/qwen4-35b-a3b-quantization-vs-api",
+  "description": "Japanese-language evaluation with thinking disabled. See the article for test sizes and scoring."
+ },
+ {
+  "id": "jmmlu",
+  "label": "JMMLU accuracy",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "knowledge"
+  ],
+  "family": "lilting-jmmlu",
+  "url": "https://lilting.ch/en/articles/qwen4-35b-a3b-quantization-vs-api",
+  "description": "Japanese-language evaluation with thinking disabled. See the article for test sizes and scoring."
+ },
+ {
+  "id": "mgsm-ja",
+  "label": "MGSM Japanese accuracy",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "math"
+  ],
+  "family": "lilting-mgsm-ja",
+  "url": "https://lilting.ch/en/articles/qwen4-35b-a3b-quantization-vs-api",
+  "description": "Japanese-language evaluation with thinking disabled. See the article for test sizes and scoring."
+ }
+]

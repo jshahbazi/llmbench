@@ -1,0 +1,5 @@
+model,source,deepswe-v1-1,nl2repo,work360,healthbench-professional,gpqa,chartography,videoindex
+Qwen4-35B-A3B,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,61.8,51.7,42.9,47.4,86.9,27.8,52.9
+Qwen3.8-Flash-Next,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,58.7,48.1,43.7,34.8,91.7,24.6,51.4
+Qwen3.8-27B,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,42.2,42.3,37.1,29.8,89.2,27.8,51.9
+Inkling2 Mini,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,48.2,41.8,30.4,45.7,86.9,22.1,44.0

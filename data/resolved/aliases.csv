@@ -2382,6 +2382,11 @@ lechmazur-writing,Qwen3.8-27B^,qwen3-8-27b,exact,
 lechmazur-writing,Xiaomi MiMo V2 Pro,mimo-v2-pro,maker,
 lechmazur-writing,Xiaomi MiMo V2.5 Pro,mimo-v2-5-pro,maker,
 lechmazur-writing,Xiaomi MiMo V2.6 Pro (thinking)※,xiaomi-mimo-v2-6-pro-thinking,unlisted,
+lilting-qwen4,Qwen4-35B-A3B,qwen4-35b-a3b,exact,
+lilting-qwen4,Qwen4-35B-A3B (4-bit),qwen4-35b-a3b,variant,quant:4-bit
+lilting-qwen4,Qwen4-35B-A3B (NVFP4),qwen4-35b-a3b,variant,quant:NVFP4
+lilting-qwen4,Qwen4-35B-A3B (Q4_K_M),qwen4-35b-a3b,variant,quant:Q4_K_M
+lilting-qwen4,Qwen4-35B-A3B (Q8_0),qwen4-35b-a3b,variant,quant:Q8_0
 livebench,amazon.nova-lite-v1:0,nova-lite,exact,
 livebench,amazon.nova-micro-v1:0,nova-micro,exact,
 livebench,amazon.nova-pro-v1:0,nova-pro,exact,
@@ -3717,6 +3722,10 @@ nyt-connections,Tencent Hy4 (high),hy4,maker,effort:high
 nyt-connections,Tencent Hy4 Preview,hy4-preview,maker,
 nyt-connections,Xiaomi MiMo V2 Pro,mimo-v2-pro,maker,
 nyt-connections,Xiaomi MiMo V2.5 Pro,mimo-v2-5-pro,maker,
+qwen4-model-card,Inkling2 Mini,inkling-2-mini,exact,
+qwen4-model-card,Qwen3.8-27B,qwen3-8-27b,exact,
+qwen4-model-card,Qwen3.8-Flash-Next,qwen3-8-flash-next,exact,
+qwen4-model-card,Qwen4-35B-A3B,qwen4-35b-a3b,exact,
 simplebench,Claude 3 Opus,claude-3-opus-20240229,exact,
 simplebench,Claude 3.5 Sonnet 06-20,claude-3-5-sonnet-20240620,variant,
 simplebench,Claude 3.5 Sonnet 10-22,claude-3-5-sonnet-20241022,variant,

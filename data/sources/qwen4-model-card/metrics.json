@@ -1,0 +1,44 @@
+[
+ {
+  "id": "chartography",
+  "label": "ChartoGraphy",
+  "direction": "higher",
+  "unit": "percent"
+ },
+ {
+  "id": "deepswe-v1-1",
+  "label": "DeepSWE v1.1",
+  "direction": "higher",
+  "unit": "percent"
+ },
+ {
+  "id": "gpqa",
+  "label": "GPQA (split unspecified)",
+  "direction": "higher",
+  "unit": "percent"
+ },
+ {
+  "id": "healthbench-professional",
+  "label": "HealthBench Professional",
+  "direction": "higher",
+  "unit": "percent"
+ },
+ {
+  "id": "nl2repo",
+  "label": "NL2Repo",
+  "direction": "higher",
+  "unit": "percent"
+ },
+ {
+  "id": "videoindex",
+  "label": "VideoIndex",
+  "direction": "higher",
+  "unit": "percent"
+ },
+ {
+  "id": "work360",
+  "label": "Work360",
+  "direction": "higher",
+  "unit": "percent"
+ }
+]

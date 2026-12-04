@@ -507,15 +507,10 @@ function changeText(op: string, from: unknown, to: unknown): string {
 function explorerPage(d: SiteData): string {
   const makers = new Map<string, number>();
   for (const m of d.index.models) if (m.provider) makers.set(m.provider, (makers.get(m.provider) ?? 0) + 1);
-  const downloads = d.index.models.flatMap((m) => {
-    const url = safeUrl(m.quantizations_url);
-    return url ? [html`<p class="links"><a href="${modelHref('', m)}">${m.name}</a> · <a href="${url}" rel="noopener">Quantized models</a></p>`] : [];
-  });
   const body = html`
 <h1 class="sr">llmbench explorer</h1>
 <p class="lede">Benchmark results from every listed source, side by side. Pick any columns, sort by any of them, and click a score to see where it came from.${d.summaries.some((s) => s.scored) ? html` The first columns are llmbench's own <a href="summary/">summary scores</a>; every other number is as its source published it.` : ''}</p>
 <p id="stats" class="stats">Loading…</p>
-${downloads}
 
 <div class="toolbar" role="toolbar" aria-label="Columns">
   <button type="button" id="pick" aria-haspopup="dialog">Choose columns</button>

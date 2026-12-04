@@ -6,6 +6,7 @@ import { globToRegExp } from '../scripts/lib/http.ts';
 import { planIssues, TITLE_PREFIX } from '../scripts/lib/issues.ts';
 import type { RunEntry, SourceConfig } from '../scripts/lib/types.ts';
 import { transform as epoch } from '../scripts/sources/epoch.ts';
+import { readArticle as readLiltingQwen4 } from '../scripts/sources/lilting-qwen4.ts';
 import { releaseRows, releasesFromScript, slug } from '../scripts/sources/livebench.ts';
 import { entryRow, readLeaderboards } from '../scripts/sources/swebench.ts';
 
@@ -78,6 +79,27 @@ test('globs and intervals', () => {
   assert.ok(globToRegExp('results/**/score.json').test('results/a/b/score.json'));
   assert.equal(intervalMs('6h'), 21_600_000);
   assert.equal(intervalMs('7d'), 604_800_000);
+});
+
+test('lilting Qwen4: three accuracy tables combine setups with precision/runtime context', () => {
+  const table = (value: string) =>
+    `<table><thead><tr><th>Setup</th><th>Accuracy</th></tr></thead><tbody>${[
+      'API Pass 1', 'API Pass 2', 'llama.cpp Q8_0', 'llama.cpp Q4_K_M', 'MLX 4bit', 'Ollama nvfp4',
+    ].map((name) => `<tr><td>${name}</td><td>${value}%</td></tr>`).join('')}</tbody></table>`;
+  const html = `<p>JCommonsenseQA results</p>${table('93.6')}<p>And JMMLU results</p>${table('73.6')}<h2>MGSM Japanese</h2>${table('86.8')}`;
+  const out = readLiltingQwen4(html);
+  assert.deepEqual(out.problems, []);
+  assert.equal(out.metrics.length, 3);
+  assert.equal(out.rows.length, 6);
+  const api = out.rows.find((r) => r.context?.['pass'] === '1')!;
+  assert.equal(api.model, 'Qwen4-35B-A3B');
+  assert.deepEqual(api.scores, { jcommonsenseqa: 93.6, jmmlu: 73.6, 'mgsm-ja': 86.8 });
+  assert.deepEqual(api.context, { runtime: 'ModelScope API', pass: '1', precision: 'precision undisclosed' });
+  const q4 = out.rows.find((r) => r.model.endsWith('(Q4_K_M)'))!;
+  assert.equal(q4.model, 'Qwen4-35B-A3B (Q4_K_M)');
+  assert.equal(q4.scores['jcommonsenseqa'], 93.6);
+  assert.equal(api.upstream_url, 'https://lilting.ch/en/articles/qwen4-35b-a3b-quantization-vs-api');
+  assert.ok(!('date' in api), 'article publication date is not copied without a verified byline');
 });
 
 const src = (id: string, terms: 'allowed' | 'blocked' = 'allowed'): SourceConfig => ({

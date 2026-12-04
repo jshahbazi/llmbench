@@ -4,9 +4,11 @@
  *   github:owner/repo/path         one file, or a glob (* and **) of files, pinned to a commit
  *   hf:owner/dataset               Parquet files of a Hugging Face dataset, pinned to a commit
  *   https://...                    one file, with conditional requests (ETag / Last-Modified)
+ *   local:curation/<file>          a checked-in snapshot of published results
  *
  * Returns 'unchanged' when the upstream commit, ETag or Last-Modified says nothing moved.
  */
+import { readFile } from 'node:fs/promises';
 import {
   fetchOk,
   githubFile,
@@ -129,7 +131,9 @@ export async function fetchSource(ctx: PluginContext): Promise<Fetched | 'unchan
   if (ref.startsWith('github:')) return fromGithub(ref, ctx);
   if (ref.startsWith('hf:')) return fromHf(ref, ctx);
   if (/^https:\/\//i.test(ref)) return fromUrl(ref, ctx);
-  throw new Error(`unsupported fetch location "${ref}" (use github:, hf: or https://)`);
+  const localPath = /^local:(curation\/[a-z0-9-]+\.(?:csv|json))$/.exec(ref)?.[1];
+  if (localPath) return { files: [{ path: localPath, bytes: await readFile(localPath) }] };
+  throw new Error(`unsupported fetch location "${ref}" (use github:, hf:, https:// or local:curation/<file>)`);
 }
 
 /**
