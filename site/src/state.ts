@@ -22,7 +22,8 @@ export interface ViewState {
   unlisted: boolean;
   /** Leave out quantized runs and runs with web search or grounding. */
   plain: boolean;
-  min: number;
+  /** Minimum visible scores, or null to use the Explorer default. */
+  min: number | null;
   /** A column id, 'name', or '' for newest release first. */
   sort: string;
   dir: 'asc' | 'desc';
@@ -47,7 +48,7 @@ export const DEFAULTS: ViewState = {
   runBy: [0, 1, 2],
   unlisted: true,
   plain: false,
-  min: 3,
+  min: null,
   sort: '',
   dir: 'desc',
   cmp: [],
@@ -64,6 +65,7 @@ const int = (v: string | null, fallback: number): number => {
 export function parseState(search: string): ViewState {
   const p = new URLSearchParams(search);
   const cols = p.getAll('c').filter(Boolean);
+  const min = int(p.get('min'), NaN);
   // "by=" (empty) means the visitor unticked every box; anything unreadable falls back to the default.
   const byRaw = p.get('by');
   const parsed = [...new Set((byRaw ?? '').split('').map(Number).filter((x) => x === 0 || x === 1 || x === 2))];
@@ -81,7 +83,7 @@ export function parseState(search: string): ViewState {
     runBy: runBy.sort(),
     unlisted: p.get('um') !== '0',
     plain: p.get('plain') === '1',
-    min: Math.max(0, int(p.get('min'), DEFAULTS.min)),
+    min: Number.isNaN(min) ? null : Math.max(0, min),
     sort: p.get('sort') ?? '',
     dir: p.get('dir') === 'asc' ? 'asc' : 'desc',
     cmp: p.getAll('m').filter(Boolean).slice(0, 5),
@@ -106,7 +108,7 @@ export function serializeState(s: ViewState): string {
   if (by !== DEFAULTS.runBy.join('')) p.set('by', by);
   if (!s.unlisted) p.set('um', '0');
   if (s.plain) p.set('plain', '1');
-  if (s.min !== DEFAULTS.min) p.set('min', String(s.min));
+  if (s.min !== null) p.set('min', String(s.min));
   if (s.sort) p.set('sort', s.sort);
   if (s.sort && s.dir !== 'desc') p.set('dir', s.dir);
   for (const m of s.cmp) p.append('m', m);

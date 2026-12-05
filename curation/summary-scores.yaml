@@ -46,21 +46,21 @@ coding:
   description: >-
     Writing and changing software: fixing real repositories, long agentic engineering tasks,
     algorithmic problems and building apps.
-  min_benchmarks: 3
+  min_benchmarks: 2
   min_areas: 2
   areas:
     Fixing real repositories:
       SWE-bench Verified: [whatmodel:swe-bench-verified, vals:swebench/overall, swe-bench:verified/bash-only, models-dev:swe-bench-verified]
       SWE-bench Pro: [whatmodel:swe-bench-pro, whatmodel:swe-bench-pro-split-unspecified, models-dev:swe-bench-pro]
       SWE-bench Multilingual: [whatmodel:swe-bench-multilingual, swe-bench:multilingual/bash-only, models-dev:swe-bench-multilingual]
-      DeepSWE v1.1: [whatmodel:deepswe-v1-1, models-dev:deepswe/v1.1]
+      DeepSWE v1.1: [whatmodel:deepswe-v1-1, models-dev:deepswe/v1.1, qwen4-model-card:deepswe-v1-1]
     Long agentic engineering:
       Terminal-Bench 4.0: [whatmodel:terminal-bench-4, vals:terminal-bench-4/overall, models-dev:terminal-bench/v4]
       Terminal-Bench 4.1: [terminal-bench:4.1/accuracy]
       Terminal-Bench 2.1: [whatmodel:terminal-bench-2.1, vals:terminal-bench-2-1/overall, terminal-bench:2.1/accuracy, models-dev:terminal-bench/v2.1]
       Code Migration: [vals:code-migration/overall]
       MirrorCode: [epoch:mirrorcode, whatmodel:epoch-mirrorcode]
-      NL2Repo: [whatmodel:nl2repo, models-dev:nl2repo]
+      NL2Repo: [whatmodel:nl2repo, models-dev:nl2repo, qwen4-model-card:nl2repo]
     Algorithmic problems:
       IOI: [vals:ioi/overall]
       LiveBench 2.0 Coding: [livebench:v2/2026-11-06/coding]

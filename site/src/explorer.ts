@@ -29,6 +29,7 @@ interface View {
   cell: Map<string, Shown>;
   coverage: number[];
   auto: boolean;
+  sortedBySummary: boolean;
 }
 let view: View;
 
@@ -111,19 +112,25 @@ function compute(): View {
     ];
   }
 
-  const min = Math.min(state.min, cols.length);
+  const sortCol = colById.get(state.sort);
+  const displayedSort = sortCol !== undefined && cols.includes(sortCol) ? sortCol : undefined;
+  const rankedColumn = displayedSort !== undefined && summaries.has(displayedSort) ? displayedSort : undefined;
+  const min = Math.max(1, Math.min(state.min ?? 3, cols.length));
   const rows: number[] = [];
   index.models.forEach((_, mi) => {
     if (!ok[mi]) return;
+    if (state.min === null && rankedColumn !== undefined && cell.has(key(mi, rankedColumn))) {
+      rows.push(mi);
+      return;
+    }
     let k = 0;
     for (const ci of cols) if (cell.has(key(mi, ci))) k++;
-    if (k >= Math.max(min, 1)) rows.push(mi);
+    if (k >= min) rows.push(mi);
   });
 
-  const sortCol = state.sort && state.sort !== 'name' ? colById.get(state.sort) : undefined;
-  if (sortCol !== undefined && cols.includes(sortCol)) {
+  if (displayedSort !== undefined) {
     const sign = state.dir === 'desc' ? -1 : 1;
-    const v = (mi: number) => cell.get(key(mi, sortCol))?.best.value;
+    const v = (mi: number) => cell.get(key(mi, displayedSort))?.best.value;
     rows.sort((a, b) => {
       const va = v(a);
       const vb = v(b);
@@ -139,7 +146,7 @@ function compute(): View {
     const rel = (mi: number) => index.models[mi]!.released ?? '';
     rows.sort((a, b) => rel(b).localeCompare(rel(a)) || index.models[a]!.name.localeCompare(index.models[b]!.name));
   }
-  return { rows, cols, cell, coverage, auto };
+  return { rows, cols, cell, coverage, auto, sortedBySummary: rankedColumn !== undefined };
 }
 
 // ---- Rendering ----------------------------------------------------------------------------------
@@ -260,7 +267,7 @@ function renderTable() {
 
   const table = el('table', { class: 'matrix' }, el('thead', {}, head), body);
   if (!rows.length || !cols.length) {
-    $('table-wrap').replaceChildren(el('p', { class: 'empty-note' }, 'No models match these filters and columns. Try fewer filters, a lower “fewer than” number, or other columns.'));
+    $('table-wrap').replaceChildren(el('p', { class: 'empty-note' }, 'No models match these filters and columns. Try fewer filters, a lower minimum, or other columns.'));
   } else {
     $('table-wrap').replaceChildren(table);
   }
@@ -388,7 +395,7 @@ function renderChartView() {
   }
   const missing = rows.filter((mi) => cell.has(key(mi, yCol))).length - points.length;
   if (points.length < 2) {
-    $('table-wrap').replaceChildren(el('p', { class: 'empty-note' }, 'Fewer than two models have both values. Try another axis, fewer filters, or a lower “fewer than” number.'));
+    $('table-wrap').replaceChildren(el('p', { class: 'empty-note' }, 'Fewer than two models have both values. Try another axis, fewer filters, or a lower minimum.'));
   } else {
     renderChart($('table-wrap'), points, {
       xLabel: xCol ? label(xc!) : xKey === 'params' ? 'Total parameters (billions, log scale)' : 'Release date',
@@ -429,6 +436,7 @@ function renderToolbar() {
 
 function update() {
   view = compute();
+  $('min-auto').textContent = view.sortedBySummary ? '3 or a ranked score' : '3 (default)';
   renderToolbar();
   if (state.view === 'compare' && state.cmp.length >= 2) renderCompare();
   else if (state.view === 'chart') renderChartView();
@@ -606,7 +614,7 @@ function syncControls() {
   $<HTMLInputElement>('perm').checked = state.permissive;
   $<HTMLInputElement>('um').checked = state.unlisted;
   $<HTMLInputElement>('plain').checked = state.plain;
-  $<HTMLSelectElement>('min').value = String(state.min);
+  $<HTMLSelectElement>('min').value = state.min === null ? '' : String(Math.max(1, state.min));
   for (const box of document.querySelectorAll<HTMLInputElement>('input[data-runby]')) box.checked = state.runBy.includes(Number(box.dataset['runby']));
 }
 
@@ -693,7 +701,8 @@ function wire() {
     update();
   });
   on('min', 'change', () => {
-    state.min = Number($<HTMLSelectElement>('min').value);
+    const choice = $<HTMLSelectElement>('min').value;
+    state.min = choice === '' ? null : Number(choice);
     update();
   });
   for (const box of document.querySelectorAll<HTMLInputElement>('input[data-runby]')) {

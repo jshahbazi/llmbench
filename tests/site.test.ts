@@ -35,6 +35,9 @@ test('URL state: defaults serialize to nothing, and every field round-trips', ()
   assert.deepEqual(parseState('?n=abc&by=9x&dir=sideways&min=-4'), { ...DEFAULTS, min: 0 });
   // Old links that asked to show unmatched names still show them (now the default).
   assert.equal(parseState('?um=1').unlisted, true);
+  // An explicit minimum of three differs from the automatic threshold when ranking by a summary.
+  assert.equal(parseState('?sort=summary%3Acoding').min, null);
+  assert.equal(serializeState(parseState('?min=3&sort=summary%3Acoding')), '?min=3&sort=summary%3Acoding');
 });
 
 test('number formatting by unit', () => {

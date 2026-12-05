@@ -533,7 +533,7 @@ function explorerPage(d: SiteData): string {
   </fieldset>
   <label><input id="um" type="checkbox" checked> <span id="um-label">Models not in the catalogue</span></label>
   <label title="Leave out scores from quantized models and from runs with web search or grounding"><input id="plain" type="checkbox"> Plain runs only</label>
-  <label><span>Hide models with fewer than</span> <select id="min"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="5">5</option><option value="10">10</option></select> <span>scores in view</span></label>
+  <label><span>Minimum scores in view</span> <select id="min"><option id="min-auto" value="">3 (default)</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="5">5</option><option value="10">10</option></select></label>
 </form>
 
 <div class="viewbar">
