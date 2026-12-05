@@ -1,7 +1,7 @@
 source,raw_name,unlisted_as,rows,scores,suggestions
 vals,thinkingmachines/inkling-mini-1117,inkling-mini-1117,26,242,inkling inkling-2-mini
+vals,google/cobalt-c-high-1p00,cobalt-c-high-1p00,17,196,
 vals,alibaba/qwen3.8-max-internal,qwen3-8-max-internal,15,194,qwen3-8-2-4t-a95b qwen3-8-max-0902
-vals,google/cobalt-c-high-1p00,cobalt-c-high-1p00,16,185,
 vals,mistralai/mistral-large-4-oss,mistral-large-4-oss,11,160,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 vals,fireworks/nemotron-lightning-3p5-30b-a3b,nemotron-lightning-3p5-30b-a3b,14,156,
 vals,ant/ling-3.0-flash-af-rc3,ling-3-0-flash-af-rc3,12,144,ling-3-0-flash

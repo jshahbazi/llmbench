@@ -631,7 +631,7 @@
  },
  {
   "id": "gdp-pdf",
-  "label": "GDP.pdf",
+  "label": "GDP.PDF",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1030,7 +1030,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU-Pro",
+  "label": "MMMU Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true

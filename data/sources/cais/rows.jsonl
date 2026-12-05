@@ -81,6 +81,7 @@
 {"key":"rli/Gemini 3 Pro","model":"Gemini 3 Pro","scores":{"rli":1.25},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"google"}}
 {"key":"rli/Gemini 3.7 Flash","model":"Gemini 3.7 Flash","scores":{"rli":5},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"google"}}
 {"key":"rli/Gemini 3.8 Flash","model":"Gemini 3.8 Flash","scores":{"rli":5.83},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"google"}}
+{"key":"rli/Gemini 4 Neon","model":"Gemini 4 Neon","scores":{"rli":23.33},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"google"}}
 {"key":"rli/Grok 4","model":"Grok 4","scores":{"rli":2.08},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"xai"}}
 {"key":"rli/Manus 1.5","model":"Manus 1.5","scores":{"rli":2.5},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"manus"}}
 {"key":"rli/Manus 1.6 Max","model":"Manus 1.6 Max","scores":{"rli":2.92},"run_by":"independent","upstream_url":"https://dashboard.safe.ai/#automation","extra":{"provider":"manus"}}

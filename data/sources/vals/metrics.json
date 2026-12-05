@@ -471,7 +471,7 @@
  },
  {
   "id": "cua_bench/cost_per_test",
-  "label": "CUA-bench cost per test ($)",
+  "label": "CUA-bench Game cost per test ($)",
   "direction": "lower",
   "unit": "USD",
   "headline": false,
@@ -483,7 +483,7 @@
  },
  {
   "id": "cua_bench/efootball",
-  "label": "CUA-bench: eFootball",
+  "label": "CUA-bench Game: eFootball",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -494,7 +494,7 @@
  },
  {
   "id": "cua_bench/held-out-reflex",
-  "label": "CUA-bench: Hidden reflex",
+  "label": "CUA-bench Game: Hidden reflex",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -505,7 +505,7 @@
  },
  {
   "id": "cua_bench/held-out-sandbox",
-  "label": "CUA-bench: Hidden sandbox",
+  "label": "CUA-bench Game: Hidden sandbox",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -516,7 +516,7 @@
  },
  {
   "id": "cua_bench/held-out-sports",
-  "label": "CUA-bench: Hidden sports",
+  "label": "CUA-bench Game: Hidden sports",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -527,7 +527,7 @@
  },
  {
   "id": "cua_bench/latency",
-  "label": "CUA-bench time per test (s)",
+  "label": "CUA-bench Game time per test (s)",
   "direction": "lower",
   "unit": "seconds",
   "headline": false,
@@ -539,7 +539,7 @@
  },
  {
   "id": "cua_bench/minecraft-nether",
-  "label": "CUA-bench: Minecraft",
+  "label": "CUA-bench Game: Minecraft",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -550,7 +550,7 @@
  },
  {
   "id": "cua_bench/overall",
-  "label": "CUA-bench",
+  "label": "CUA-bench Game",
   "direction": "higher",
   "unit": "percent",
   "headline": true,
@@ -563,7 +563,7 @@
  },
  {
   "id": "cua_bench/superhot",
-  "label": "CUA-bench: SUPERHOT",
+  "label": "CUA-bench Game: SUPERHOT",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -571,6 +571,131 @@
    "agents"
   ],
   "url": "https://www.vals.ai/benchmarks/cua_bench"
+ },
+ {
+  "id": "cua_work/blender",
+  "label": "CUA-bench Work: Blender",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/carla",
+  "label": "CUA-bench Work: CARLA",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/cost_per_test",
+  "label": "CUA-bench Work cost per test ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work",
+  "description": "Average cost of one test, in US dollars, as Vals measured it."
+ },
+ {
+  "id": "cua_work/freecad",
+  "label": "CUA-bench Work: FreeCAD",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/kicad",
+  "label": "CUA-bench Work: KiCad",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/latency",
+  "label": "CUA-bench Work time per test (s)",
+  "direction": "lower",
+  "unit": "seconds",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work",
+  "description": "Average time to complete one test, in seconds, as Vals measured it."
+ },
+ {
+  "id": "cua_work/mujoco",
+  "label": "CUA-bench Work: MuJoCo",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/obs",
+  "label": "CUA-bench Work: OBS Studio",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/overall",
+  "label": "CUA-bench Work",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "agents"
+  ],
+  "family": "vals-cua-work",
+  "url": "https://www.vals.ai/benchmarks/cua_work",
+  "description": "Can an AI agent do a professional's job in a real desktop application, with only the screen, a keyboard and a mouse?. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
+ },
+ {
+  "id": "cua_work/resolve",
+  "label": "CUA-bench Work: DaVinci Resolve",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
+ },
+ {
+  "id": "cua_work/slicer",
+  "label": "CUA-bench Work: 3D Slicer",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/cua_work"
  },
  {
   "id": "cyber/cost_per_test",

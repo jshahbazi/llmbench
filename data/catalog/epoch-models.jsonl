@@ -284,6 +284,7 @@
 {"id":"deepseek-v3-2-exp","name":"DeepSeek-V3.2-Exp","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2025-09","open_weights":true,"params_b":671}
 {"id":"deepseek-v3-mar-2025","name":"DeepSeek-V3 (Mar 2025)","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2025-03","open_weights":true,"params_b":671}
 {"id":"deepseek-v4-1-flash","name":"DeepSeek V4.1 Flash","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2026-09","open_weights":true,"params_b":552}
+{"id":"deepseek-v4-1-flash-1017","name":"DeepSeek V4.1 Flash 1017","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2026-10","open_weights":true,"params_b":552}
 {"id":"deepseek-v4-flash","name":"DeepSeek-V4-Flash","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2026-04","open_weights":true,"params_b":284}
 {"id":"deepseek-v4-flash-0731","name":"DeepSeek V4 Flash 0731","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2026-07","open_weights":true,"params_b":284}
 {"id":"deepseek-v4-pro","name":"DeepSeek-V4-Pro","category":"llm","origin":"epoch-models","provider":"DeepSeek","released":"2026-04","open_weights":true,"params_b":1600}

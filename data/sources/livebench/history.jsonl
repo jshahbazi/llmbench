@@ -94,3 +94,12 @@
 {"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/design","op":"add","to":77.3,"rev":"static/js/main.d8911c86.js?v=1796352886"}
 {"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/overall","op":"add","to":72.956,"rev":"static/js/main.d8911c86.js?v=1796352886"}
 {"t":"2026-12-04T08:00:44Z","key":"v2/2026-11-06/minimax-m4","model":"minimax-m4","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.3931,"rev":"static/js/main.d8911c86.js?v=1796352886"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/long_agentic","op":"add","to":24.7,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/reasoning","op":"add","to":75.8,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/coding","op":"add","to":77.8,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/browser","op":"add","to":49.9,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/data_analysis","op":"add","to":74.2,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/research","op":"add","to":77.5,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/design","op":"add","to":71.1,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/overall","op":"add","to":61.128,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.0318,"rev":"static/js/main.c4466d1c.js?v=1796428554"}

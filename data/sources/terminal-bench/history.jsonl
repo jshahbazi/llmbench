@@ -30,3 +30,5 @@
 {"t":"2026-12-02T02:55:54Z","key":"4.1/e65ec2e5-52a8-4cbf-bc91-c5a56ddfa5a2","model":"Qwen4 Max","metric":"4.1/cost_per_trial","op":"add","to":3.8985,"rev":"2026-12-01T23:53:23.771115+00:00"}
 {"t":"2026-12-04T08:00:44Z","key":"4.1/c2e034ec-c1c4-4914-a3dc-c3b43bb85048","model":"GLM 5.4","metric":"4.1/accuracy","op":"add","to":44.24,"rev":"2026-12-03T22:02:44.054902+00:00"}
 {"t":"2026-12-04T08:00:44Z","key":"4.1/c2e034ec-c1c4-4914-a3dc-c3b43bb85048","model":"GLM 5.4","metric":"4.1/cost_per_trial","op":"add","to":4.5995,"rev":"2026-12-03T22:02:44.054902+00:00"}
+{"t":"2026-12-05T07:59:02Z","key":"4.1/bed2be4d-1ba5-4490-bf2d-a94d0ae6dbad","model":"Amazon Ergo 1.0","metric":"4.1/accuracy","op":"add","to":33.94,"rev":"2026-12-05T00:15:14.436836+00:00"}
+{"t":"2026-12-05T07:59:02Z","key":"4.1/bed2be4d-1ba5-4490-bf2d-a94d0ae6dbad","model":"Amazon Ergo 1.0","metric":"4.1/cost_per_trial","op":"add","to":5.1784,"rev":"2026-12-05T00:15:14.436836+00:00"}

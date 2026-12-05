@@ -1068,3 +1068,11 @@
 {"t":"2026-12-04T08:00:44Z","key":"chess_puzzles|qwen3.8-27b_xhigh","model":"qwen3.8-27b_xhigh","metric":"chess_puzzles","op":"add","to":"0.18"}
 {"t":"2026-12-04T08:00:44Z","key":"mystery_game_puzzles|Ergo","model":"Ergo","metric":"mystery_game_puzzles","op":"add","to":"0.41"}
 {"t":"2026-12-04T08:00:44Z","key":"mystery_game_puzzles|qwen3.8-27b_xhigh","model":"qwen3.8-27b_xhigh","metric":"mystery_game_puzzles","op":"add","to":"0.17"}
+{"t":"2026-12-05T07:59:02Z","key":"gpqa_diamond|glm-5.4_max","model":"glm-5.4_max","metric":"gpqa_diamond","op":"add","to":"0.9053030303030303"}
+{"t":"2026-12-05T07:59:02Z","key":"frontiermath_tiers_1_3_v2|glm-5.4_max","model":"glm-5.4_max","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.6736842105263158"}
+{"t":"2026-12-05T07:59:02Z","key":"frontiermath_tier_4_v2|glm-5.4_max","model":"glm-5.4_max","metric":"frontiermath_tier_4_v2","op":"add","to":"0.4146341463414634"}
+{"t":"2026-12-05T07:59:02Z","key":"otis_mock_aime_2024_2025|glm-5.4_max","model":"glm-5.4_max","metric":"otis_mock_aime_2024_2025","op":"add","to":"0.9722222222222222"}
+{"t":"2026-12-05T07:59:02Z","key":"simpleqa_verified|glm-5.4_max","model":"glm-5.4_max","metric":"simpleqa_verified","op":"add","to":"0.37"}
+{"t":"2026-12-05T07:59:02Z","key":"chess_puzzles|Ergo","model":"Ergo","metric":"chess_puzzles","op":"add","to":"0.4"}
+{"t":"2026-12-05T07:59:02Z","key":"mystery_game_puzzles|glm-5.4_max","model":"glm-5.4_max","metric":"mystery_game_puzzles","op":"add","to":"0.43"}
+{"t":"2026-12-05T07:59:02Z","key":"furniture_assembly|glm-5.4_max","model":"glm-5.4_max","metric":"furniture_assembly","op":"add","to":"0.23333333333333334"}
