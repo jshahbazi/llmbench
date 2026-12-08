@@ -1076,3 +1076,4 @@
 {"t":"2026-12-05T07:59:02Z","key":"chess_puzzles|Ergo","model":"Ergo","metric":"chess_puzzles","op":"add","to":"0.4"}
 {"t":"2026-12-05T07:59:02Z","key":"mystery_game_puzzles|glm-5.4_max","model":"glm-5.4_max","metric":"mystery_game_puzzles","op":"add","to":"0.43"}
 {"t":"2026-12-05T07:59:02Z","key":"furniture_assembly|glm-5.4_max","model":"glm-5.4_max","metric":"furniture_assembly","op":"add","to":"0.23333333333333334"}
+{"t":"2026-12-08T02:14:25Z","key":"chess_puzzles|glm-5.4_max","model":"glm-5.4_max","metric":"chess_puzzles","op":"add","to":"0.39"}

@@ -106,6 +106,7 @@
 {"id":"ernie-4-5-21b-a3b","name":"ERNIE 4.5 21B A3B","category":"llm","origin":"models-dev","provider":"baidu","released":"2025-06-30","open_weights":true,"license":"apache-2.0","context_k":131.072,"model_repo":"https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-PT"}
 {"id":"ernie-4-5-300b-a47b","name":"ERNIE 4.5 300B A47B","category":"llm","origin":"models-dev","provider":"baidu","released":"2025-06-30","open_weights":true,"license":"apache-2.0","context_k":131.072,"model_repo":"https://huggingface.co/baidu/ERNIE-4.5-300B-A47B-Paddle"}
 {"id":"ernie-4-5-vl-424b-a47b","name":"ERNIE 4.5 VL 424B A47B","category":"llm","origin":"models-dev","provider":"baidu","released":"2025-06-30","open_weights":true,"context_k":123,"model_repo":"https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-PT"}
+{"id":"evon-v3-5","name":"Evon v3.5","category":"llm","origin":"models-dev","provider":"Gnani AI","released":"2026-11","open_weights":false,"context_k":131.072}
 {"id":"flint","name":"Flint","category":"llm","origin":"models-dev","provider":"recursive","released":"2026-10-21","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/RecursiveSI/flint"}
 {"id":"fugu","name":"Fugu","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-06-15","open_weights":false,"context_k":1000}
 {"id":"fugu-max","name":"Fugu Max","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-09-11","open_weights":false,"context_k":1000}
