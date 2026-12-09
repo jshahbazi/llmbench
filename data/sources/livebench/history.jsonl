@@ -103,3 +103,12 @@
 {"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/design","op":"add","to":71.1,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
 {"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/overall","op":"add","to":61.128,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
 {"t":"2026-12-05T07:59:02Z","key":"v2/2026-11-06/qwen4-35b-a3b","model":"qwen4-35b-a3b","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.0318,"rev":"static/js/main.c4466d1c.js?v=1796428554"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/long_agentic","op":"add","to":40.1,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/reasoning","op":"add","to":90.6,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/coding","op":"add","to":78.2,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/browser","op":"add","to":63.7,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/data_analysis","op":"add","to":80,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/research","op":"add","to":90.9,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/design","op":"add","to":70.8,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/overall","op":"add","to":69.878,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.0254,"rev":"static/js/main.38e8e20d.js?v=1796806613"}

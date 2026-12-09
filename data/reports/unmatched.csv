@@ -3,6 +3,7 @@ vals,thinkingmachines/inkling-mini-1117,inkling-mini-1117,26,242,inkling inkling
 vals,google/cobalt-c-high-1p00,cobalt-c-high-1p00,17,196,
 vals,alibaba/qwen3.8-max-internal,qwen3-8-max-internal,15,194,qwen3-8-2-4t-a95b qwen3-8-max-0902
 vals,mistralai/mistral-large-4-oss,mistral-large-4-oss,11,160,mistral-large-4 mistral-large-4-2610 mistral-large-2402
+vals,meta/ember_1_1,ember-1-1,10,157,ember-1
 vals,fireworks/nemotron-lightning-3p5-30b-a3b,nemotron-lightning-3p5-30b-a3b,14,156,
 vals,ant/ling-3.0-flash-af-rc3,ling-3-0-flash-af-rc3,12,144,ling-3-0-flash
 livebench,dracarys2-llama-3.1-70b-instruct,dracarys2-llama-3-1-70b-instruct,4,99,dracarys-llama-3-1-70b-instruct
@@ -162,7 +163,6 @@ vals,openai/gpt-5.6-sol-parallel-advanced,gpt-5-6-sol-parallel-advanced,1,5,gpt-
 vals,openai/gpt-5.6-sol-parallel-fast,gpt-5-6-sol-parallel-fast,1,5,gpt-5-6-sol gpt-5
 vals,openai/gpt-live-transcribe,gpt-live-transcribe,1,5,
 vals,reson8/resonant-1,resonant-1,1,5,
-arena,Spark-X2.6,spark-x2-6,1,4,spark-x2-6-4b spark spark-x2-6-1-7b
 creative-writing-v3,AlexWortega/Qwen3.8-27B-antislop,qwen3-8-27b-antislop,1,4,qwen3-8-27b
 creative-writing-v3,Altworld/Hemmingway-1,hemmingway-1,1,4,
 creative-writing-v3,ToastyPigeon/Gemma-3-Starshine-12B,gemma-3-starshine-12b,1,4,
@@ -400,7 +400,6 @@ terminal-bench,Copilot Fusion,copilot-fusion,1,2,
 terminal-bench,Inkling Small 2,inkling-small-2,1,2,inkling-small inkling inkling-2-small
 vals,devin/swe-1-6-fast,swe-1-6-fast,1,2,swe-1-6
 arena,Amazon-Web-Search-Agent,amazon-web-search-agent,1,1,
-arena,Diffbot-Small-XL,diffbot-small-xl,1,1,
 arena,GPT-4o (Search),gpt-4o,1,1,gpt-4o-2024-05-13 gpt-4o-2024-08-06 gpt-4o-2024-11-20
 cais,Manus 1.5,manus-1-5,1,1,
 cais,Manus 1.6 Max,manus-1-6-max,1,1,

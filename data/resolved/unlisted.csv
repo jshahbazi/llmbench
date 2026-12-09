@@ -119,7 +119,6 @@ deepseekmath-7b-instruct,DeepseekMath-7B-Instruct,mmlu-pro,15
 deepswe,DeepSWE,swe-bench,2
 devlo,devlo,swe-bench,2
 devstral-small-2505,Devstral-Small (2505),swe-bench kagi,5
-diffbot-small-xl,Diffbot-Small-XL,arena,1
 distyl-buttonagent,Distyl ButtonAgent,tau2-bench,4
 dracarys-72b-instruct,dracarys-72b-instruct,livebench,49
 dracarys2-llama-3-1-70b-instruct,dracarys2-llama-3.1-70b-instruct,livebench,99
@@ -129,6 +128,7 @@ drex-v2-0,drex-v2.0,vals,11
 echo-ego-v2-14b,ECHO_Ego_v2_14B,mmlu-pro,15
 elephant-1,elephant-1,vals,8
 elephant-alpha,elephant-alpha,livebench,31
+ember-1-1,ember_1_1,vals,157
 emergent-e1,Emergent E1,swe-bench,2
 ernie-4-5-21b-a3b-base,ERNIE-4.5-21B-A3B-Base,mmlu-pro,1
 ernie-4-5-300b-a47b-base,ERNIE-4.5-300B-A47B-Base,mmlu-pro,1
@@ -459,7 +459,6 @@ solver-2024-09-12,Solver (2024-09-12),swe-bench,2
 solver-2024-10-28,Solver (2024-10-28),swe-bench,1
 sonoma-sky-alpha,sonoma-sky-alpha,creative-writing-longform,3
 space-bunny-alpha,space-bunny-alpha,creative-writing-v3,4
-spark-x2-6,Spark-X2.6,arena,4
 spotlight,spotlight,kagi,4
 staring-7b,Staring-7B,mmlu-pro,15
 supercoder2-0,SuperCoder2.0,swe-bench,1

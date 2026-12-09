@@ -1077,3 +1077,15 @@
 {"t":"2026-12-05T07:59:02Z","key":"mystery_game_puzzles|glm-5.4_max","model":"glm-5.4_max","metric":"mystery_game_puzzles","op":"add","to":"0.43"}
 {"t":"2026-12-05T07:59:02Z","key":"furniture_assembly|glm-5.4_max","model":"glm-5.4_max","metric":"furniture_assembly","op":"add","to":"0.23333333333333334"}
 {"t":"2026-12-08T02:14:25Z","key":"chess_puzzles|glm-5.4_max","model":"glm-5.4_max","metric":"chess_puzzles","op":"add","to":"0.39"}
+{"t":"2026-12-09T11:38:41Z","key":"gpqa_diamond|flint","model":"flint","metric":"gpqa_diamond","op":"add","to":"0.73989898989899"}
+{"t":"2026-12-09T11:38:41Z","key":"gpqa_diamond|flint-int4-gguf","model":"flint-int4-gguf","metric":"gpqa_diamond","op":"add","to":"0.7089646464646465"}
+{"t":"2026-12-09T11:38:41Z","key":"gpqa_diamond|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"gpqa_diamond","op":"change","from":"0.8680555555555556","to":"0.8693181818181818"}
+{"t":"2026-12-09T11:38:41Z","key":"otis_mock_aime_2024_2025|flint","model":"flint","metric":"otis_mock_aime_2024_2025","op":"add","to":"0.825"}
+{"t":"2026-12-09T11:38:41Z","key":"otis_mock_aime_2024_2025|flint-int4-gguf","model":"flint-int4-gguf","metric":"otis_mock_aime_2024_2025","op":"add","to":"0.8305555555555556"}
+{"t":"2026-12-09T11:38:41Z","key":"simpleqa_verified|flint","model":"flint","metric":"simpleqa_verified","op":"add","to":"0.069"}
+{"t":"2026-12-09T11:38:41Z","key":"simpleqa_verified|flint-int4-gguf","model":"flint-int4-gguf","metric":"simpleqa_verified","op":"add","to":"0.073"}
+{"t":"2026-12-09T11:38:41Z","key":"simpleqa_verified|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"simpleqa_verified","op":"change","from":"0.09","to":"0.086"}
+{"t":"2026-12-09T11:38:41Z","key":"chess_puzzles|inkling-2-mini_xhigh","model":"inkling-2-mini_xhigh","metric":"chess_puzzles","op":"change","from":"0.39","to":"0.42"}
+{"t":"2026-12-09T11:38:41Z","key":"mystery_game_puzzles|flint","model":"flint","metric":"mystery_game_puzzles","op":"add","to":"0.09"}
+{"t":"2026-12-09T11:38:41Z","key":"mystery_game_puzzles|flint-int4-gguf","model":"flint-int4-gguf","metric":"mystery_game_puzzles","op":"add","to":"0.13"}
+{"t":"2026-12-09T11:38:41Z","key":"mirrorcode|claude-fable-5-2_max","model":"claude-fable-5-2_max","metric":"mirrorcode","op":"add","to":"0.9888888888888889"}

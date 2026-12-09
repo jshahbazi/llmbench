@@ -25,7 +25,6 @@
 {"id":"dolphin-2-6-mixtral-8x7b","name":"Dolphin 2.6 Mixtral 8x7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/dphn/dolphin-2.6-mixtral-8x7b","license":"apache-2.0"}
 {"id":"dolphin-mistral-24b-venice-edition","name":"Uncensored","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition","params_b":24.01,"license":"apache-2.0"}
 {"id":"dracarys-llama-3-1-70b-instruct","name":"Dracarys Llama 3.1 70B Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/abacusai/Dracarys-Llama-3.1-70B-Instruct","params_b":70.55,"license":"llama3"}
-{"id":"ergo-1-0","name":"Ergo 1.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/Amazon-FMR/Ergo","license":"amazon-ergo-open-weight-license"}
 {"id":"ernie-4-5-vl-424b-a47b","name":"ERNIE 4.5 VL 424B A47B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-PT","params_b":423.53,"license":"apache-2.0"}
 {"id":"fusechat-gemma-2-9b-instruct","name":"FuseChat-Gemma-2-9B-Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FuseAI/FuseChat-Gemma-2-9B-Instruct","params_b":9.24}
 {"id":"fusechat-llama-3-2-1b-instruct","name":"FuseChat-Llama-3.2-1B-Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FuseAI/FuseChat-Llama-3.2-1B-Instruct","params_b":1.24}

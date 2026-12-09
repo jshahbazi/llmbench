@@ -235,19 +235,19 @@
 {"id":"granite-4-2-8b","name":"Granite 4.2 8B","category":"llm","origin":"models-dev","provider":"ibm","released":"2026-08-25","open_weights":true,"context_k":131.072,"model_repo":"https://huggingface.co/ibm-granite/granite-4.2-8b"}
 {"id":"granite-4-h-micro","name":"Granite-4.0-H-Micro","category":"llm","origin":"models-dev","provider":"ibm","released":"2025-10-02","open_weights":true,"context_k":131.072,"model_repo":"https://huggingface.co/ibm-granite/granite-4.0-h-micro"}
 {"id":"granite-4-h-small","name":"Granite-4.0-H-Small","category":"llm","origin":"models-dev","provider":"ibm","released":"2025-10-02","open_weights":true,"context_k":131.072,"model_repo":"https://huggingface.co/ibm-granite/granite-4.0-h-small"}
-{"id":"grok-4-1-fast","name":"Grok 4.1 Fast","category":"llm","origin":"models-dev","provider":"xAI","released":"2025-11-19","open_weights":false,"context_k":2000}
-{"id":"grok-4-1-fast-reasoning","name":"Grok 4.1 Fast (Reasoning)","category":"llm","origin":"models-dev","provider":"xAI","released":"2025-11-19","open_weights":false,"context_k":2000}
-{"id":"grok-4-20-0309-non-reasoning","name":"Grok 4.20 (Non-Reasoning)","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-03-09","open_weights":false,"context_k":1000}
-{"id":"grok-4-20-0309-reasoning","name":"Grok 4.20 (Reasoning)","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-03-09","open_weights":false,"context_k":1000}
-{"id":"grok-4-20-multi-agent-0309","name":"Grok 4.20 Multi-Agent","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-03-09","open_weights":false,"context_k":1000}
-{"id":"grok-4-3","name":"Grok 4.3","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-04-17","open_weights":false,"context_k":1000}
-{"id":"grok-4-5","name":"Grok 4.5","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-07-08","open_weights":false,"context_k":500}
-{"id":"grok-4-6","name":"Grok 4.6","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-08-12","open_weights":false,"context_k":500}
-{"id":"grok-4-7","name":"Grok 4.7","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-09-21","open_weights":false,"context_k":500}
-{"id":"grok-4-fast-non-reasoning","name":"Grok 4 Fast (Non-Reasoning)","category":"llm","origin":"models-dev","provider":"xAI","released":"2025-09-19","open_weights":false,"context_k":2000}
-{"id":"grok-4-fast-reasoning","name":"Grok 4 Fast","category":"llm","origin":"models-dev","provider":"xAI","released":"2025-09-19","open_weights":false,"context_k":2000}
-{"id":"grok-build-0-1","name":"Grok Build 0.1","category":"llm","origin":"models-dev","provider":"xAI","released":"2026-04-16","open_weights":false,"context_k":256}
-{"id":"grok-code-fast-1","name":"Grok Code Fast 1","category":"llm","origin":"models-dev","provider":"xAI","released":"2025-08-28","open_weights":false,"context_k":256}
+{"id":"grok-4-1-fast","name":"Grok 4.1 Fast","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2025-11-19","open_weights":false,"context_k":2000}
+{"id":"grok-4-1-fast-reasoning","name":"Grok 4.1 Fast (Reasoning)","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2025-11-19","open_weights":false,"context_k":2000}
+{"id":"grok-4-20-0309-non-reasoning","name":"Grok 4.20 (Non-Reasoning)","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-03-09","open_weights":false,"context_k":1000}
+{"id":"grok-4-20-0309-reasoning","name":"Grok 4.20 (Reasoning)","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-03-09","open_weights":false,"context_k":1000}
+{"id":"grok-4-20-multi-agent-0309","name":"Grok 4.20 Multi-Agent","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-03-09","open_weights":false,"context_k":1000}
+{"id":"grok-4-3","name":"Grok 4.3","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-04-17","open_weights":false,"context_k":1000}
+{"id":"grok-4-5","name":"Grok 4.5","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-07-08","open_weights":false,"context_k":500}
+{"id":"grok-4-6","name":"Grok 4.6","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-08-12","open_weights":false,"context_k":500}
+{"id":"grok-4-7","name":"Grok 4.7","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-09-21","open_weights":false,"context_k":500}
+{"id":"grok-4-fast-non-reasoning","name":"Grok 4 Fast (Non-Reasoning)","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2025-09-19","open_weights":false,"context_k":2000}
+{"id":"grok-4-fast-reasoning","name":"Grok 4 Fast","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2025-09-19","open_weights":false,"context_k":2000}
+{"id":"grok-build-0-1","name":"Grok Build 0.1","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2026-04-16","open_weights":false,"context_k":256}
+{"id":"grok-code-fast-1","name":"Grok Code Fast 1","category":"llm","origin":"models-dev","provider":"SpaceXSI","released":"2025-08-28","open_weights":false,"context_k":256}
 {"id":"hermes-2-pro-llama-3-8b","name":"Hermes 2 Pro Llama 3 8B","category":"llm","origin":"models-dev","provider":"nousresearch","released":"2024-04-30","open_weights":true,"license":"Llama 3 Community License","context_k":8.192,"model_repo":"https://huggingface.co/NousResearch/Hermes-2-Pro-Llama-3-8B"}
 {"id":"hermes-3-llama-3-1-405b","name":"Hermes 3 405B Instruct","category":"llm","origin":"models-dev","provider":"nousresearch","released":"2024-08-16","open_weights":true,"context_k":131.072,"model_repo":"https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-405B"}
 {"id":"hermes-3-llama-3-1-70b","name":"Hermes 3 70B Instruct","category":"llm","origin":"models-dev","provider":"nousresearch","released":"2024-08-18","open_weights":true,"context_k":131.072,"model_repo":"https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B"}
@@ -291,9 +291,9 @@
 {"id":"laguna-s-2-1","name":"Laguna S 2.1","category":"llm","origin":"models-dev","provider":"Poolside","released":"2026-07-21","open_weights":true,"context_k":1048.576,"model_repo":"https://huggingface.co/poolside/Laguna-S-2.1"}
 {"id":"laguna-xs-2","name":"Laguna XS.2","category":"llm","origin":"models-dev","provider":"Poolside","released":"2026-04-28","open_weights":true,"context_k":262.144,"model_repo":"https://huggingface.co/poolside/Laguna-XS.2"}
 {"id":"laguna-xs-2-1","name":"Laguna XS 2.1","category":"llm","origin":"models-dev","provider":"Poolside","released":"2026-07-02","open_weights":true,"context_k":262.144,"model_repo":"https://huggingface.co/poolside/Laguna-XS-2.1"}
-{"id":"lfm2-24b-a2b","name":"LFM2 24B A2B","category":"llm","origin":"models-dev","provider":"Liquid Inference","released":"2026-02-24","open_weights":true,"license":"LFM Open License v1.0","context_k":32.768,"model_repo":"https://huggingface.co/LiquidAI/LFM2-24B-A2B"}
-{"id":"lfm2-5-24b-a2b","name":"LFM2.5-24B-A2B","category":"llm","origin":"models-dev","provider":"Liquid Inference","released":"2026-10-13","open_weights":true,"license":"LFM Open License v1.0","context_k":131.072,"model_repo":"https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"}
-{"id":"lfm3-1-7b","name":"LFM3-1.7B","category":"llm","origin":"models-dev","provider":"Liquid Inference","released":"2026-10-27","open_weights":true,"license":"LFM Open License v1.0","context_k":262.144,"model_repo":"https://huggingface.co/LiquidAI/LFM3-1.7B"}
+{"id":"lfm2-24b-a2b","name":"LFM2 24B A2B","category":"llm","origin":"models-dev","provider":"Architect Inference","released":"2026-02-24","open_weights":true,"license":"LFM Open License v1.0","context_k":32.768,"model_repo":"https://huggingface.co/LiquidAI/LFM2-24B-A2B"}
+{"id":"lfm2-5-24b-a2b","name":"LFM2.5-24B-A2B","category":"llm","origin":"models-dev","provider":"Architect Inference","released":"2026-10-13","open_weights":true,"license":"LFM Open License v1.0","context_k":131.072,"model_repo":"https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"}
+{"id":"lfm3-1-7b","name":"LFM3-1.7B","category":"llm","origin":"models-dev","provider":"Architect Inference","released":"2026-10-27","open_weights":true,"license":"LFM Open License v1.0","context_k":262.144,"model_repo":"https://huggingface.co/LiquidAI/LFM3-1.7B"}
 {"id":"lightonocr-2-1b","name":"LightOnOCR 2 1B","category":"llm","origin":"models-dev","provider":"lightonai","released":"2026-01-16","open_weights":true,"license":"apache-2.0","context_k":16.384,"model_repo":"https://huggingface.co/lightonai/LightOnOCR-2-1B"}
 {"id":"lightonocr-3-0-8b","name":"LightOnOCR-3 0.8B","category":"llm","origin":"models-dev","provider":"lightonai","released":"2026-10-08","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/lightonai/LightOnOCR-3-0.8B"}
 {"id":"ling-3-0-flash","name":"Ling 3.0 Flash","category":"llm","origin":"models-dev","provider":"inclusionai","released":"2026-07-23","open_weights":true,"license":"mit","context_k":262.144,"model_repo":"https://huggingface.co/inclusionAI/Ling-3.0-flash"}
@@ -372,7 +372,7 @@
 {"id":"minimax-m3-1-flash","name":"MiniMax-M3.1-Flash","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-10-19","open_weights":true,"context_k":1000,"model_repo":"https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"}
 {"id":"minimax-m3-1-flash-preview","name":"MiniMax-M3.1-Flash-Preview","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-09-27","open_weights":false,"context_k":1000}
 {"id":"minimax-m4","name":"MiniMax-M4","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2026-12-03","open_weights":false,"context_k":1000}
-{"id":"minimax-text-01","name":"MiniMax Text 01 (MiniMax)","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2025-01-15","open_weights":false,"context_k":1000}
+{"id":"minimax-text-01","name":"MiniMax-Text-01","category":"llm","origin":"models-dev","provider":"MiniMax (minimax.io)","released":"2025-01-15","open_weights":true,"license":"MiniMax Model License","context_k":1000,"model_repo":"https://huggingface.co/MiniMaxAI/MiniMax-Text-01"}
 {"id":"ministral-14b","name":"Ministral 14B","category":"llm","origin":"models-dev","provider":"Mistral","released":"2025-12-02","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"}
 {"id":"ministral-14b-2512","name":"Ministral 3 14B 2512","category":"llm","origin":"models-dev","provider":"Mistral","released":"2025-12-02","open_weights":true,"context_k":262.144,"model_repo":"https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"}
 {"id":"ministral-3-14b-instruct-2512","name":"Ministral 3 14B","category":"llm","origin":"models-dev","provider":"Mistral","released":"2025-12-02","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"}
@@ -412,6 +412,7 @@
 {"id":"morph-v3-large","name":"Morph V3 Large","category":"llm","origin":"models-dev","provider":"Morph","released":"2025-07-07","open_weights":false,"context_k":262.144}
 {"id":"motif-3","name":"Motif 3","category":"llm","origin":"models-dev","provider":"motif-technologies","released":"2026-08-07","open_weights":true,"license":"mit","context_k":262.144,"model_repo":"https://huggingface.co/Motif-Technologies/Motif-3"}
 {"id":"muse-ember-1-0","name":"Muse Ember","category":"llm","origin":"models-dev","provider":"Meta","released":"2026-11-09","open_weights":false,"context_k":1048.576}
+{"id":"muse-ember-1-1","name":"Muse Ember 1.1","category":"llm","origin":"models-dev","provider":"Meta","released":"2026-12-08","open_weights":false,"context_k":1048.576}
 {"id":"muse-glimmer-30b","name":"Muse Glimmer 30B","category":"llm","origin":"models-dev","provider":"Meta","released":"2026-08-10","open_weights":true,"license":"apache-2.0","context_k":131.072,"model_repo":"https://huggingface.co/meta-models/Muse-Glimmer-30B"}
 {"id":"muse-spark-1-1","name":"Muse Spark 1.1","category":"llm","origin":"models-dev","provider":"Meta","released":"2026-04-08","open_weights":false,"context_k":1048.576}
 {"id":"muse-spark-1-2","name":"Muse Spark 1.2","category":"llm","origin":"models-dev","provider":"Meta","released":"2026-08-05","open_weights":false,"context_k":1048.576}
@@ -576,18 +577,19 @@
 {"id":"seed-1-6-vision","name":"Seed 1.6 Vision","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2025-08-15","open_weights":false,"context_k":256}
 {"id":"seed-1-8","name":"Seed 1.8","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2025-12-28","open_weights":false,"context_k":256}
 {"id":"seed-2-0-code","name":"Seed 2.0 Code","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":262.144}
-{"id":"seed-2-0-lite","name":"Seed 2.0 Lite","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":256}
-{"id":"seed-2-0-mini","name":"Seed 2.0 Mini","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":256}
-{"id":"seed-2-0-pro","name":"Seed 2.0 Pro","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":256}
-{"id":"seed-2-1-lite","name":"Seed 2.1 Lite","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-09-15","open_weights":false,"context_k":1024}
-{"id":"seed-2-1-pro","name":"Seed 2.1 Pro","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":1024}
-{"id":"seed-2-1-turbo","name":"Seed 2.1 Turbo","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":256}
-{"id":"seed-character","name":"Seed Character","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":128}
-{"id":"seed-evolving","name":"Seed Evolving","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":1024}
+{"id":"seed-2-0-lite","name":"Seed 2.0 Lite","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":262.144}
+{"id":"seed-2-0-mini","name":"Seed 2.0 Mini","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":262.144}
+{"id":"seed-2-0-pro","name":"Seed 2.0 Pro","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-02-14","open_weights":false,"context_k":262.144}
+{"id":"seed-2-1-lite","name":"Seed 2.1 Lite","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-09-15","open_weights":false,"context_k":1048.576}
+{"id":"seed-2-1-pro","name":"Seed 2.1 Pro","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":1048.576}
+{"id":"seed-2-1-turbo","name":"Seed 2.1 Turbo","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":262.144}
+{"id":"seed-character","name":"Seed Character","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":131.072}
+{"id":"seed-evolving","name":"Seed Evolving","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":1048.576}
 {"id":"seed-oss-36b-instruct","name":"Seed-OSS-36B-Instruct","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2025-08-20","open_weights":true,"license":"apache-2.0","context_k":524.288,"model_repo":"https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct"}
 {"id":"seed-translation","name":"Seed Translation","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2025-09-15","open_weights":false,"context_k":4}
 {"id":"skyfall-36b-v2","name":"Skyfall 36B V2","category":"llm","origin":"models-dev","provider":"thedrummer","released":"2025-03-10","open_weights":true,"context_k":32.768,"model_repo":"https://huggingface.co/TheDrummer/Skyfall-36B-v2"}
 {"id":"solar-10-7b-instruct-v1-0","name":"SOLAR 10.7B Instruct v1.0","category":"llm","origin":"models-dev","provider":"Upstage","released":"2023-12-12","open_weights":true,"license":"cc-by-nc-4.0","context_k":4.096,"model_repo":"https://huggingface.co/upstage/SOLAR-10.7B-Instruct-v1.0"}
+{"id":"solar-mini-4-5","name":"Solar Mini 4.5","category":"llm","origin":"models-dev","provider":"Upstage","released":"2026-12-03","open_weights":false,"context_k":524.288}
 {"id":"solar-mini4","name":"Solar Mini 4","category":"llm","origin":"models-dev","provider":"Upstage","released":"2026-09-22","open_weights":false,"context_k":524.288}
 {"id":"solar-pro2","name":"Solar Pro 2","category":"llm","origin":"models-dev","provider":"Upstage","released":"2025-05-20","open_weights":false,"context_k":65.536}
 {"id":"solar-pro3","name":"Solar Pro 3","category":"llm","origin":"models-dev","provider":"Upstage","released":"2026-01-26","open_weights":false,"context_k":131.072}
