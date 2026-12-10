@@ -1089,3 +1089,9 @@
 {"t":"2026-12-09T11:38:41Z","key":"mystery_game_puzzles|flint","model":"flint","metric":"mystery_game_puzzles","op":"add","to":"0.09"}
 {"t":"2026-12-09T11:38:41Z","key":"mystery_game_puzzles|flint-int4-gguf","model":"flint-int4-gguf","metric":"mystery_game_puzzles","op":"add","to":"0.13"}
 {"t":"2026-12-09T11:38:41Z","key":"mirrorcode|claude-fable-5-2_max","model":"claude-fable-5-2_max","metric":"mirrorcode","op":"add","to":"0.9888888888888889"}
+{"t":"2026-12-10T23:00:37Z","key":"ebr_bench|claude-opus-4-5-20251101_48K","model":"claude-opus-4-5-20251101_48K","metric":"ebr_bench","op":"add","to":"0.14285714285714285"}
+{"t":"2026-12-10T23:00:37Z","key":"ebr_bench|claude-sonnet-4-5-20250929_48K","model":"claude-sonnet-4-5-20250929_48K","metric":"ebr_bench","op":"add","to":"0.023809523809523808"}
+{"t":"2026-12-10T23:00:37Z","key":"ebr_bench|claude-opus-4-1-20250805_24K","model":"claude-opus-4-1-20250805_24K","metric":"ebr_bench","op":"add","to":"0.079365"}
+{"t":"2026-12-10T23:00:37Z","key":"ebr_bench|claude-opus-4-1-20250805","model":"claude-opus-4-1-20250805","metric":"ebr_bench","op":"remove","from":"0.079365"}
+{"t":"2026-12-10T23:00:37Z","key":"ebr_bench|claude-opus-4-5-20251101_128K","model":"claude-opus-4-5-20251101_128K","metric":"ebr_bench","op":"remove","from":"0.14285714285714285"}
+{"t":"2026-12-10T23:00:37Z","key":"ebr_bench|claude-sonnet-4-5-20250929","model":"claude-sonnet-4-5-20250929","metric":"ebr_bench","op":"remove","from":"0.023809523809523808"}

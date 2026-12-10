@@ -69,7 +69,6 @@ claude-sonnet-5-range,claude-sonnet-5-range,vals,5
 clef,clef,vals,11
 clef-flash,clef-flash,vals,8
 clef-omni,clef-omni,vals,11
-cobalt-c-high-1p00,cobalt-c-high-1p00,vals,196
 codart-ai,Codart AI,swe-bench,1
 codefuse-aais,CodeFuse-AAIS,swe-bench,1
 codefuse-cgm,CodeFuse-CGM,swe-bench,1
@@ -128,7 +127,6 @@ drex-v2-0,drex-v2.0,vals,11
 echo-ego-v2-14b,ECHO_Ego_v2_14B,mmlu-pro,15
 elephant-1,elephant-1,vals,8
 elephant-alpha,elephant-alpha,livebench,31
-ember-1-1,ember_1_1,vals,157
 emergent-e1,Emergent E1,swe-bench,2
 ernie-4-5-21b-a3b-base,ERNIE-4.5-21B-A3B-Base,mmlu-pro,1
 ernie-4-5-300b-a47b-base,ERNIE-4.5-300B-A47B-Base,mmlu-pro,1
@@ -179,6 +177,7 @@ glm-4-6-exacto,glm-4.6:exacto,kagi,4
 glm-4-9b,GLM-4-9B,mmlu-pro,15
 glm-legal,glm-legal,vals,79
 globant-code-fixer-agent,Globant Code Fixer Agent,swe-bench,2
+goedel-prover-v3,Goedel-Prover-V3,matharena,2
 google-gemma-3-12b-it-iq4-xs,google_gemma-3-12b-it@iq4_xs,llm-chess,3
 google-gemma-3-27b-it-iq4-xs,google_gemma-3-27b-it@iq4_xs,llm-chess,3
 google-jules-plus-gemini-2-0-flash-v20241212-experimental,Google Jules + Gemini 2.0 Flash (v20241212-experimental),swe-bench,1
@@ -262,7 +261,6 @@ hunyuanturbos,HunyuanTurboS,mmlu-pro,1
 ibm-ai-agent-swe-1-0,IBM AI Agent SWE-1.0,swe-bench,1
 ibm-research-agent-101,IBM Research Agent-101,swe-bench,1
 ink-2,ink-2,vals,4
-inkling-mini-1117,inkling-mini (1117),vals,242
 inkling-small-2,Inkling Small 2,terminal-bench,2
 intern-s1,Intern-S1,mmlu-pro,1
 internlm-20b,internlm-20b,epoch,1
@@ -291,7 +289,6 @@ lemonharness-plus-gemini-3-1-pro-preview-plus-gpt-3-5-codex,LemonHarness + gemin
 lemonharness-plus-gemini-3-1-pro-preview-plus-gpt-5-3-codex,LemonHarness + gemini-3.1-pro-preview + gpt-5.3-codex,terminal-bench,1
 lfm-7b,lfm-7b,creative-writing-v3,4
 ling-2-6-1t,Ling 2.6 1T,nyt-connections,1
-ling-3-0-flash-af-rc3,ling-3.0-flash-af-rc3,vals,144
 lingma-agent-plus-lingma-swe-gpt-72b-v0918,Lingma Agent + Lingma SWE-GPT 72b (v0918),swe-bench,1
 lingma-agent-plus-lingma-swe-gpt-72b-v0925,Lingma Agent + Lingma SWE-GPT 72b (v0925),swe-bench,1
 lingma-agent-plus-lingma-swe-gpt-7b-v0918,Lingma Agent + Lingma SWE-GPT 7b (v0918),swe-bench,1
@@ -330,7 +327,7 @@ mistral-7b-v0-2,Mistral-7B-v0.2,mmlu-pro,15
 mistral-large,Mistral Large,epoch,1
 mistral-large-2512,mistral-large (2512),vals,87
 mistral-large-4-0,mistral-large-4-0,livebench,27
-mistral-large-4-oss,mistral-large-4-oss,vals,160
+mistral-large-4-oss,mistral-large-4-oss,vals,190
 mistral-medium,mistral-medium,kagi,4
 mistral-medium-latest,mistral-medium-latest,models-dev,1
 mistral-nemo-12b-instruct,mistral-nemo-12b-instruct,llm-chess,3
@@ -418,7 +415,6 @@ qwen3-30b-a3b-base,Qwen3-30B-A3B-Base,mmlu-pro,1
 qwen3-32b-fast-thinking,Qwen3-32B-fast Thinking,kagi,4
 qwen3-8-27b-antislop,Qwen3.8-27B-antislop,creative-writing-v3 creative-writing-longform,7
 qwen3-8-27b-q2-k-xl,qwen3.8-27b@q2_k_xl,llm-chess,4
-qwen3-8-max-internal,qwen3.8-max-internal,vals,194
 qwen3-max,Qwen3-Max,epoch vals kagi,83
 qwq-32b-plus-qwen-2-5-coder-instruct,QwQ-32B + Qwen 2.5 Coder Instruct,aider-polyglot,3
 raft-30b-a3b,RAFT-30B-A3B,tau2-bench,5

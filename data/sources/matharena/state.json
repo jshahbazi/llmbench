@@ -1,7 +1,7 @@
 {
-  "upstream_revision": "matharena:1796126101000000000:56",
-  "payload_hash": "4629aa98fea3b1e486b9e7d84c0a647d142986c00fc6300490957e1762bb29bf",
-  "row_count": 1296,
+  "upstream_revision": "matharena:1796935475000000000:59",
+  "payload_hash": "c8f7fbe7b514fa38fbac4422634d7e9b7a5dea0ec1f38d47b7fb3ffe02b85fc2",
+  "row_count": 1313,
   "baseline_at": "2026-11-13T13:34:13Z",
-  "changed_at": "2026-12-01T02:29:28Z"
+  "changed_at": "2026-12-10T23:00:37Z"
 }

@@ -1572,7 +1572,6 @@ epoch,claude-opus-4-20250514,claude-opus-4-20250514,exact,
 epoch,claude-opus-4-20250514_16K,claude-opus-4-20250514,exact,
 epoch,claude-opus-4-20250514_27K,claude-opus-4-20250514,exact,
 epoch,claude-opus-4-5-20251101,claude-opus-4-5,variant,snapshot:20251101
-epoch,claude-opus-4-5-20251101_128K,claude-opus-4-5,variant,budget:128K; snapshot:20251101
 epoch,claude-opus-4-5-20251101_16K,claude-opus-4-5,variant,budget:16K; snapshot:20251101
 epoch,claude-opus-4-5-20251101_32K,claude-opus-4-5,variant,budget:32K; snapshot:20251101
 epoch,claude-opus-4-5-20251101_48K,claude-opus-4-5,variant,budget:48K; snapshot:20251101
@@ -3059,6 +3058,7 @@ llm-chess,qwq-32b,qwq-32b,exact,
 llm-chess,qwq-32b-preview@q4_k_m,qwq-32b-preview,variant,quant:Q4_K_M
 llm-chess,ring-mini-2.0@q8_0,ring-mini-2-0,unlisted,quant:Q8_0
 llm-chess,sky-t1-32b-preview,sky-t1-32b-preview,exact,
+llm-chess,subq-savant-1.4-high,subq-savant-1-4,variant,effort:high
 llm-chess,unsloth/qwen3.8-27b@q2_k_xl,qwen3-8-27b-q2-k-xl,unlisted,
 llm-chess,zai.glm-5,glm-5,maker,
 matharena,AlephProver,alephprover,unlisted,
@@ -3079,6 +3079,7 @@ matharena,Claude-Opus-4.8 (max),claude-opus-4-8,variant,effort:max
 matharena,Claude-Opus-5 (max),claude-opus-5,variant,effort:max
 matharena,Claude-Opus-5.5 (high),claude-opus-5-5,variant,effort:high
 matharena,Claude-Opus-5.5 (low),claude-opus-5-5,variant,effort:low
+matharena,Claude-Opus-5.5 (max),claude-opus-5-5,variant,effort:max
 matharena,Claude-Sonnet-4.5 (Think),claude-sonnet-4-5,variant,reasoning:thinking
 matharena,Claude-Sonnet-5.5 (low),claude-sonnet-5-5,variant,effort:low
 matharena,DeepSeek-R1,deepseek-r1,exact,
@@ -3162,6 +3163,7 @@ matharena,Gemini Deep Think 3 (12/25),gemini-deep-think-3,unlisted,other:12/25
 matharena,Gemini IMO Deep Think,gemini-imo-deep-think,unlisted,
 matharena,Gemma 4 26B A4B (off),gemma-4-26b-a4b,variant,other:off
 matharena,Gemma 4 31B (off),gemma-4-31b,variant,other:off
+matharena,Goedel-Prover-V3,goedel-prover-v3,unlisted,
 matharena,Grok 3 (Think),grok-3-beta,variant,reasoning:thinking
 matharena,Grok 3 Mini (high),grok-3-mini-beta,variant,effort:high
 matharena,Grok 3 Mini (low),grok-3-mini-beta,variant,effort:low
@@ -3179,6 +3181,7 @@ matharena,Kimi K2 Thinking,kimi-k2-thinking,exact,
 matharena,Kimi K2.5 (high),kimi-k2-5,variant,effort:high
 matharena,Kimi K2.6 (high),kimi-k2-6,variant,effort:high
 matharena,Kimi K3 (max),kimi-k3,variant,effort:max
+matharena,Kimi K3.1 Pro (Think),kimi-k3-1-pro,variant,reasoning:thinking
 matharena,Kimi K3.1 Pro (low),kimi-k3-1-pro,variant,effort:low
 matharena,Kimi K3.1 Pro (max),kimi-k3-1-pro,variant,effort:max
 matharena,Leanstral 1.5,leanstral-1-5,unlisted,
@@ -3214,6 +3217,7 @@ matharena,Qwen3.6-35B,qwen3-6-35b-a3b,alias,
 matharena,Qwen3.8-2.4T-A95B (max),qwen3-8-2-4t-a95b,variant,effort:max
 matharena,Qwen3.8-27B (low),qwen3-8-27b,variant,effort:low
 matharena,Qwen3.8-Max (max),qwen3-8-2-4t-a95b,variant,effort:max
+matharena,Qwen4 35B A3B (low),qwen4-35b-a3b,variant,effort:low
 matharena,Qwen4 Max,qwen4-max,exact,
 matharena,Step 3.5 Flash,step-3-5-flash,exact,
 matharena,Step 3.7 Flash (high),step-3-7-flash,variant,effort:high
@@ -4186,6 +4190,7 @@ terminal-bench,MiniMax M3,minimax-m3,exact,
 terminal-bench,MiniMax-M2.7-highspeed,minimax-m2-7-highspeed,unlisted,
 terminal-bench,Mistral Large 4,mistral-large-4,exact,
 terminal-bench,Muse Ember,muse-ember,exact,
+terminal-bench,Muse Ember 1.1,muse-ember-1-1,exact,
 terminal-bench,Muse Spark 1.1,muse-spark-1-1,exact,
 terminal-bench,Muse Spark 1.3,muse-spark-1-3,exact,
 terminal-bench,Muse Wonder,muse-wonder,exact,
@@ -4271,11 +4276,11 @@ vals,alibaba/qwen3.7-max,qwen3-7-max,exact,
 vals,alibaba/qwen3.7-plus,qwen3-7-plus,exact,
 vals,alibaba/qwen3.8-27b,qwen3-8-27b,exact,
 vals,alibaba/qwen3.8-max,qwen3-8-2-4t-a95b,variant,
-vals,alibaba/qwen3.8-max-internal,qwen3-8-max-internal,unlisted,
+vals,alibaba/qwen3.8-max-0902,qwen3-8-max-0902,exact,
 vals,alibaba/qwen4-max,qwen4-max,exact,
 vals,amazon/ergo-1.0,amazon-ergo-1-0,exact,
 vals,ant/ling-3.0-flash-2607,ling-3-0-flash,variant,snapshot:2607
-vals,ant/ling-3.0-flash-af-rc3,ling-3-0-flash-af-rc3,unlisted,
+vals,ant/ling-3.0-flash-fin,ling-3-0-flash-fin,exact,
 vals,anthropic/claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,exact,
 vals,anthropic/claude-3-5-sonnet-20241022,claude-3-5-sonnet-20241022,exact,
 vals,anthropic/claude-3-7-sonnet-20250219,claude-3-7-sonnet-20250219,exact,
@@ -4378,7 +4383,6 @@ vals,fireworks/gpt-oss-20b,gpt-oss-20b,exact,
 vals,fireworks/llama4-maverick-instruct-basic,llama4-maverick-instruct-basic,unlisted,
 vals,fireworks/nemotron-lightning-3p5-30b-a3b,nemotron-lightning-3p5-30b-a3b,unlisted,
 vals,fireworks/qwen3-235b-a22b,qwen3-235b-a22b,exact,
-vals,google/cobalt-c-high-1p00,cobalt-c-high-1p00,unlisted,
 vals,google/gemini-1.0-pro-002,gemini-1-0-pro-002,unlisted,
 vals,google/gemini-1.5-flash-001,gemini-1-5-flash-001,exact,
 vals,google/gemini-1.5-flash-002,gemini-1-5-flash-002,exact,
@@ -4412,6 +4416,7 @@ vals,google/gemini-3.8-flash,gemini-3-8-flash,exact,
 vals,google/gemini-4-argon,gemini-4-argon,exact,
 vals,google/gemini-4-carbon,gemini-4-carbon,exact,
 vals,google/gemini-4-hydrogen,gemini-4-hydrogen,exact,
+vals,google/gemini-4-neon,gemini-4-neon,exact,
 vals,google/gemma-4-31b-it,gemma-4-31b,exact,
 vals,google_cloud/chirp_3,chirp-3,unlisted,
 vals,grok/grok-2-1212,grok-2-1212,exact,
@@ -4446,13 +4451,13 @@ vals,kimi/kimi-k2.7-code,kimi-k2-7-code,exact,
 vals,kimi/kimi-k3,kimi-k3,exact,
 vals,kimi/kimi-k3.1-pro,kimi-k3-1-pro,exact,
 vals,logicalintelligence/alephprover,alephprover,unlisted,
-vals,meta/ember_1_1,ember-1-1,unlisted,
 vals,meta/muse-ember,muse-ember,exact,
+vals,meta/muse-ember-1-1,muse-ember-1-1,exact,
+vals,meta/muse-spark-1.1,muse-spark-1-1,exact,
 vals,meta/muse-spark-open,muse-spark-open,exact,
 vals,meta/muse-wonder,muse-wonder,exact,
 vals,meta/muse-wonder-full,muse-wonder-full,exact,
 vals,meta/muse_spark,muse-spark,exact,
-vals,meta/muse_spark_1_1,muse-spark-1-1,exact,
 vals,meta/muse_spark_1_2,muse-spark-1-2,exact,
 vals,meta/muse_spark_1_3,muse-spark-1-3,exact,
 vals,meta/muse_spark_1_3_max,muse-spark-1-3,variant,effort:max
@@ -4540,8 +4545,8 @@ vals,tencent/hy4,hy4,exact,
 vals,tencent/hy4-flash,hy4-flash,exact,
 vals,tencent/hy4-preview,hy4-preview,exact,
 vals,thinkingmachines/inkling,inkling,exact,
+vals,thinkingmachines/inkling-2-mini,inkling-2-mini,exact,
 vals,thinkingmachines/inkling-2-small,inkling-2-small,exact,
-vals,thinkingmachines/inkling-mini-1117,inkling-mini-1117,unlisted,snapshot:1117
 vals,thinkingmachines/inkling-small,inkling-small,exact,
 vals,together/Qwen/Qwen2.5-72B-Instruct-Turbo,qwen2-5-72b,variant,quant:Turbo (FP8)
 vals,together/Qwen/Qwen2.5-7B-Instruct-Turbo,qwen2-5-7b,variant,quant:Turbo (FP8)
@@ -5337,6 +5342,7 @@ whatmodel,lamda-2b,lamda-2b,exact,
 whatmodel,lamda-422m,lamda-422m,exact,
 whatmodel,lamda-68b,lamda-68b,exact,
 whatmodel,lamda-8b,lamda-8b,exact,
+whatmodel,lara-mini-base,lara-mini-base,exact,
 whatmodel,lfm2-1-2b,lfm2-1-2b,exact,
 whatmodel,lfm2-2-6b,lfm2-2-6b,exact,
 whatmodel,lfm2-24b-a2b,lfm2-24b-a2b,exact,
@@ -5463,6 +5469,7 @@ whatmodel,minichat-1-5-3b,minichat-1-5-3b,exact,
 whatmodel,minichat-3b,minichat-3b,exact,
 whatmodel,minicpm-v-2-6,minicpm-v-2-6,exact,
 whatmodel,minicpm3-4b,minicpm3-4b,exact,
+whatmodel,minicpm5-15b-a2-5b,minicpm5-15b-a2-5b,exact,
 whatmodel,minicpm5-2b,minicpm5-2b,exact,
 whatmodel,minimax-m1,minimax-m1,exact,
 whatmodel,minimax-m1-40k,minimax-m1-40k,exact,
@@ -5521,6 +5528,7 @@ whatmodel,mpt-30b-chat,mpt-30b-chat,exact,
 whatmodel,mpt-7b,mpt-7b,exact,
 whatmodel,mpt-7b-chat,mpt-7b-chat,exact,
 whatmodel,muse-ember,muse-ember,exact,
+whatmodel,muse-ember-1-1,muse-ember-1-1,exact,
 whatmodel,muse-glimmer-30b,muse-glimmer-30b,exact,
 whatmodel,muse-spark,muse-spark,exact,
 whatmodel,muse-spark-1-1,muse-spark-1-1,exact,
@@ -5530,6 +5538,7 @@ whatmodel,muse-spark-open,muse-spark-open,exact,
 whatmodel,muse-wonder,muse-wonder,exact,
 whatmodel,muse-wonder-full,muse-wonder-full,exact,
 whatmodel,nanbeige4-3-33b,nanbeige4-3-33b,exact,
+whatmodel,nanbeige4-3-3b,nanbeige4-3-3b,exact,
 whatmodel,nanbeige4-3b-thinking-2511,nanbeige4-3b-thinking-2511,exact,
 whatmodel,nemotron-3-5-bolt-74b-a9b,nemotron-3-5-bolt-74b-a9b,exact,
 whatmodel,nemotron-3-5-bolt-e4b-4gb,nemotron-3-5-bolt-e4b-4gb,exact,
@@ -5550,6 +5559,7 @@ whatmodel,neo-7b-instruct-v0-1,neo-7b-instruct-v0-1,exact,
 whatmodel,neo-7b-instruct-v0-1-expo,neo-7b-instruct-v0-1-expo,exact,
 whatmodel,neural-chat-7b-v3-3,neural-chat-7b-v3-3,exact,
 whatmodel,nex-n2-6,nex-n2-6,exact,
+whatmodel,nex-n3-266b-base,nex-n3-266b-base,exact,
 whatmodel,nexusraven-v2-13b,nexusraven-v2-13b,exact,
 whatmodel,north-micro-vision-instruct,north-micro-vision-instruct,exact,
 whatmodel,north-small-translate-1-0,north-small-translate-1-0,exact,
@@ -5806,6 +5816,7 @@ whatmodel,rwkv-4-raven-14b,rwkv-4-raven-14b,exact,
 whatmodel,rzn-t,rzn-t,exact,
 whatmodel,s1-1-32b,s1-1-32b,exact,
 whatmodel,s5-nano,s5-nano,exact,
+whatmodel,sage-evolve-35b,sage-evolve-35b,exact,
 whatmodel,sarvam-m,sarvam-m,exact,
 whatmodel,seed-1-8,seed-1-8,exact,
 whatmodel,seed-2-0-lite,seed-2-0-lite,exact,
@@ -5820,6 +5831,7 @@ whatmodel,smollm3-3b,smollm3-3b,exact,
 whatmodel,snorkel-mistral-pairrm-dpo,snorkel-mistral-pairrm-dpo,exact,
 whatmodel,snowflake-arctic-instruct,snowflake-arctic-instruct,exact,
 whatmodel,solar-10-7b-instruct,solar-10-7b-instruct,exact,
+whatmodel,solar-mini-4-5,solar-mini-4-5,exact,
 whatmodel,solar-open-100b,solar-open-100b,exact,
 whatmodel,solar-open-2,solar-open-2,exact,
 whatmodel,solar-pro-4,solar-pro-4,exact,
@@ -5934,6 +5946,7 @@ whatmodel,wizardlm-13b-v1-2,wizardlm-13b-v1-2,exact,
 whatmodel,wizardlm-2-8x22b,wizardlm-2-8x22b,exact,
 whatmodel,wizardlm-70b-v1-0,wizardlm-70b-v1-0,exact,
 whatmodel,xdan-l1-chat-rl-v1,xdan-l1-chat-rl-v1,exact,
+whatmodel,xing4-1-preview,xing4-1-preview,exact,
 whatmodel,xlam-2-1b-fc-r,xlam-2-1b-fc-r,exact,
 whatmodel,xlam-2-32b-fc-r,xlam-2-32b-fc-r,exact,
 whatmodel,xlam-2-3b-fc-r,xlam-2-3b-fc-r,exact,

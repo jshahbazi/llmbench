@@ -34,3 +34,15 @@
 {"t":"2026-12-08T02:14:25Z","key":"gpt-6.2-sol-xhigh","model":"gpt-6.2-sol-xhigh","metric":"win_loss","op":"add","to":"0.63","rev":"acbd32cdb8611d8d432f1a1d7b9660ccabec3ce6"}
 {"t":"2026-12-08T02:14:25Z","key":"gpt-6.2-sol-xhigh","model":"gpt-6.2-sol-xhigh","metric":"mistakes_per_1000moves","op":"add","to":"4.161","rev":"acbd32cdb8611d8d432f1a1d7b9660ccabec3ce6"}
 {"t":"2026-12-08T02:14:25Z","key":"gpt-6.2-sol-xhigh","model":"gpt-6.2-sol-xhigh","metric":"price_per_1000_moves","op":"add","to":"26.989049","rev":"acbd32cdb8611d8d432f1a1d7b9660ccabec3ce6"}
+{"t":"2026-12-10T23:00:37Z","key":"subq-savant-1.4-high","model":"subq-savant-1.4-high","metric":"elo","op":"add","to":"834.869","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"subq-savant-1.4-high","model":"subq-savant-1.4-high","metric":"win_loss","op":"add","to":"0.55","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"subq-savant-1.4-high","model":"subq-savant-1.4-high","metric":"mistakes_per_1000moves","op":"add","to":"91.009","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"subq-savant-1.4-high","model":"subq-savant-1.4-high","metric":"price_per_1000_moves","op":"add","to":"2.4818024999999997","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-high","model":"qwen4-35b-a3b-high","metric":"elo","op":"change","from":"997.638","to":"1005.951","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-high","model":"qwen4-35b-a3b-high","metric":"win_loss","op":"change","from":"0.588","to":"0.51","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-high","model":"qwen4-35b-a3b-high","metric":"mistakes_per_1000moves","op":"change","from":"16.008","to":"17.36","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-high","model":"qwen4-35b-a3b-high","metric":"price_per_1000_moves","op":"change","from":"4.7985775","to":"4.7666","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-xhigh","model":"qwen4-35b-a3b-xhigh","metric":"elo","op":"change","from":"905.184","to":"942.705","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-xhigh","model":"qwen4-35b-a3b-xhigh","metric":"win_loss","op":"change","from":"0.5","to":"0.448","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-xhigh","model":"qwen4-35b-a3b-xhigh","metric":"mistakes_per_1000moves","op":"change","from":"18.182","to":"17.101","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}
+{"t":"2026-12-10T23:00:37Z","key":"qwen4-35b-a3b-xhigh","model":"qwen4-35b-a3b-xhigh","metric":"price_per_1000_moves","op":"change","from":"5.617084736842105","to":"5.4594275","rev":"4a0ef11d3165d25bd534541153d828e850462fbd"}

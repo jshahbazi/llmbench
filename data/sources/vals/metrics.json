@@ -3005,7 +3005,7 @@
  },
  {
   "id": "legal_index/legal-research",
-  "label": "Vals Legal Index: Legal Research",
+  "label": "Vals Legal Index: Legal Research v2",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -3070,6 +3070,230 @@
    "agents"
   ],
   "url": "https://www.vals.ai/benchmarks/legal_index"
+ },
+ {
+  "id": "legal_research_v2/administrative-regulatory",
+  "label": "Legal Research Bench v2: Administrative / Regulatory",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/business-commercial",
+  "label": "Legal Research Bench v2: Business & Commercial",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/civil-litigation",
+  "label": "Legal Research Bench v2: Civil Litigation",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/constitutional-civil-rights",
+  "label": "Legal Research Bench v2: Constitutional / Civil Rights",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/cost_per_test",
+  "label": "Legal Research Bench v2 cost per test ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2",
+  "description": "Average cost of one test, in US dollars, as Vals measured it."
+ },
+ {
+  "id": "legal_research_v2/criminal",
+  "label": "Legal Research Bench v2: Criminal",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/family",
+  "label": "Legal Research Bench v2: Family",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/health",
+  "label": "Legal Research Bench v2: Health",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/immigration",
+  "label": "Legal Research Bench v2: Immigration",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/latency",
+  "label": "Legal Research Bench v2 time per test (s)",
+  "direction": "lower",
+  "unit": "seconds",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2",
+  "description": "Average time to complete one test, in seconds, as Vals measured it."
+ },
+ {
+  "id": "legal_research_v2/overall",
+  "label": "Legal Research Bench v2",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "agents"
+  ],
+  "family": "vals-legal-research",
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2",
+  "description": "Evaluating agents on legal research tasks across diverse areas of US law (v2 dataset). Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
+ },
+ {
+  "id": "legal_research_v2/weighted-pass",
+  "label": "Legal Research Bench v2: Weighted Pass",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-administrative-regulatory",
+  "label": "Legal Research Bench v2: Administrative / Regulatory",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-business-commercial",
+  "label": "Legal Research Bench v2: Business & Commercial",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-civil-litigation",
+  "label": "Legal Research Bench v2: Civil Litigation",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-constitutional-civil-rights",
+  "label": "Legal Research Bench v2: Constitutional / Civil Rights",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-criminal",
+  "label": "Legal Research Bench v2: Criminal",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-family",
+  "label": "Legal Research Bench v2: Family",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-health",
+  "label": "Legal Research Bench v2: Health",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
+ },
+ {
+  "id": "legal_research_v2/weighted-pass-immigration",
+  "label": "Legal Research Bench v2: Immigration",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/legal_research_v2"
  },
  {
   "id": "legal_research/administrative-regulatory",
@@ -5047,6 +5271,130 @@
   "description": "State-of-the-art set of difficult terminal-based tasks. Vals has retired this version. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
  },
  {
+  "id": "terminal-bench-4-1/cost_per_test",
+  "label": "Terminal-Bench 4.1 cost per test ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+  "description": "Average cost of one test, in US dollars, as Vals measured it."
+ },
+ {
+  "id": "terminal-bench-4-1/hardware",
+  "label": "Terminal-Bench 4.1: Hardware",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
+  "id": "terminal-bench-4-1/latency",
+  "label": "Terminal-Bench 4.1 time per test (s)",
+  "direction": "lower",
+  "unit": "seconds",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+  "description": "Average time to complete one test, in seconds, as Vals measured it."
+ },
+ {
+  "id": "terminal-bench-4-1/media",
+  "label": "Terminal-Bench 4.1: Media",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
+  "id": "terminal-bench-4-1/ml",
+  "label": "Terminal-Bench 4.1: ML",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
+  "id": "terminal-bench-4-1/operations",
+  "label": "Terminal-Bench 4.1: Operations",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
+  "id": "terminal-bench-4-1/overall",
+  "label": "Terminal-Bench 4.1",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "family": "terminal-bench-accuracy",
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+  "description": "Frontier-difficulty terminal tasks across software, science, ML, operations, hardware, security, and media. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
+ },
+ {
+  "id": "terminal-bench-4-1/science",
+  "label": "Terminal-Bench 4.1: Science",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
+  "id": "terminal-bench-4-1/security",
+  "label": "Terminal-Bench 4.1: Security",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
+  "id": "terminal-bench-4-1/software",
+  "label": "Terminal-Bench 4.1: Software",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "tags": [
+   "coding",
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+ },
+ {
   "id": "terminal-bench-4/cost_per_test",
   "label": "Terminal-Bench 4.0 cost per test ($)",
   "direction": "lower",
@@ -5376,7 +5724,7 @@
  },
  {
   "id": "vals_index/legal-research",
-  "label": "Vals Index: Legal Research",
+  "label": "Vals Index: Legal Research v2",
   "direction": "higher",
   "unit": "percent",
   "headline": false,
@@ -5411,7 +5759,7 @@
  },
  {
   "id": "vals_index/terminal-bench-4",
-  "label": "Vals Index: Terminal-Bench 4.0",
+  "label": "Vals Index: Terminal-Bench 4.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false,

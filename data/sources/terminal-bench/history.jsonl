@@ -32,3 +32,5 @@
 {"t":"2026-12-04T08:00:44Z","key":"4.1/c2e034ec-c1c4-4914-a3dc-c3b43bb85048","model":"GLM 5.4","metric":"4.1/cost_per_trial","op":"add","to":4.5995,"rev":"2026-12-03T22:02:44.054902+00:00"}
 {"t":"2026-12-05T07:59:02Z","key":"4.1/bed2be4d-1ba5-4490-bf2d-a94d0ae6dbad","model":"Amazon Ergo 1.0","metric":"4.1/accuracy","op":"add","to":33.94,"rev":"2026-12-05T00:15:14.436836+00:00"}
 {"t":"2026-12-05T07:59:02Z","key":"4.1/bed2be4d-1ba5-4490-bf2d-a94d0ae6dbad","model":"Amazon Ergo 1.0","metric":"4.1/cost_per_trial","op":"add","to":5.1784,"rev":"2026-12-05T00:15:14.436836+00:00"}
+{"t":"2026-12-10T23:00:37Z","key":"4.1/59900b4c-7011-4d43-850f-8f7ca4aaed8d","model":"Muse Ember 1.1","metric":"4.1/accuracy","op":"add","to":47.27,"rev":"2026-12-09T22:17:54.115543+00:00"}
+{"t":"2026-12-10T23:00:37Z","key":"4.1/59900b4c-7011-4d43-850f-8f7ca4aaed8d","model":"Muse Ember 1.1","metric":"4.1/cost_per_trial","op":"add","to":0.1017,"rev":"2026-12-09T22:17:54.115543+00:00"}

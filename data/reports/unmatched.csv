@@ -1,11 +1,6 @@
 source,raw_name,unlisted_as,rows,scores,suggestions
-vals,thinkingmachines/inkling-mini-1117,inkling-mini-1117,26,242,inkling inkling-2-mini
-vals,google/cobalt-c-high-1p00,cobalt-c-high-1p00,17,196,
-vals,alibaba/qwen3.8-max-internal,qwen3-8-max-internal,15,194,qwen3-8-2-4t-a95b qwen3-8-max-0902
-vals,mistralai/mistral-large-4-oss,mistral-large-4-oss,11,160,mistral-large-4 mistral-large-4-2610 mistral-large-2402
-vals,meta/ember_1_1,ember-1-1,10,157,ember-1
+vals,mistralai/mistral-large-4-oss,mistral-large-4-oss,13,190,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 vals,fireworks/nemotron-lightning-3p5-30b-a3b,nemotron-lightning-3p5-30b-a3b,14,156,
-vals,ant/ling-3.0-flash-af-rc3,ling-3-0-flash-af-rc3,12,144,ling-3-0-flash
 livebench,dracarys2-llama-3.1-70b-instruct,dracarys2-llama-3-1-70b-instruct,4,99,dracarys-llama-3-1-70b-instruct
 vals,fireworks/llama4-maverick-instruct-basic,llama4-maverick-instruct-basic,16,87,llama-4-maverick
 vals,mistralai/mistral-large-2512,mistral-large-2512,14,87,mistral-large-2402 mistral-large-2407 mistral-large-2
@@ -378,6 +373,7 @@ lechmazur-writing,Xiaomi MiMo V2.6 Pro (thinking)※,xiaomi-mimo-v2-6-pro-thinki
 matharena,DeepSeek-v3.2-Speciale Agent,deepseek-v3-2-speciale-agent,1,2,deepseek-v3-2-speciale deepseek-v3-2 deepseek-v3-2-exp
 matharena,GPT-5 (High) Agent,gpt-5-high-agent,1,2,gpt-5
 matharena,Gemini Deep Think 3 (12/25),gemini-deep-think-3,1,2,gemini-exp-1114 gemini-exp-1121 gemini-exp-1206
+matharena,Goedel-Prover-V3,goedel-prover-v3,2,2,
 swe-bench,Amazon Q Developer Agent (v20241202-dev),amazon-q-developer-agent,2,2,amazon-q-developer
 swe-bench,Amazon Q Developer Agent (v20250405-dev),amazon-q-developer-agent,2,2,amazon-q-developer
 swe-bench,AppMap Navie v2,appmap-navie-v2,2,2,

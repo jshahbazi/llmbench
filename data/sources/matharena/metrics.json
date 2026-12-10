@@ -250,11 +250,36 @@
   "description": "Cost of one model run on one problem, in US dollars."
  },
  {
+  "id": "arxiv_false--november/accuracy",
+  "label": "MathArena BrokenArXiv 2026-11",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "math"
+  ],
+  "family": "matharena-brokenarxiv",
+  "url": "https://matharena.ai/#arxiv_false--november",
+  "description": "Accuracy on BrokenArXiv 2026-11, run by MathArena, with its 95% interval. Models released after the competition are flagged in the row's details."
+ },
+ {
+  "id": "arxiv_false--november/cost",
+  "label": "MathArena BrokenArXiv 2026-11 cost per problem ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "math"
+  ],
+  "url": "https://matharena.ai/#arxiv_false--november",
+  "description": "Cost of one model run on one problem, in US dollars."
+ },
+ {
   "id": "arxiv_false--october/accuracy",
   "label": "MathArena BrokenArXiv 2026-10",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "tags": [
    "math"
   ],
@@ -500,11 +525,36 @@
   "description": "Cost of one model run on one problem, in US dollars."
  },
  {
+  "id": "arxiv--november/accuracy",
+  "label": "MathArena ArXivMath 2026-11",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "math"
+  ],
+  "family": "matharena-arxivmath",
+  "url": "https://matharena.ai/#arxiv--november",
+  "description": "Accuracy on ArXivMath 2026-11, run by MathArena, with its 95% interval. Models released after the competition are flagged in the row's details."
+ },
+ {
+  "id": "arxiv--november/cost",
+  "label": "MathArena ArXivMath 2026-11 cost per problem ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "math"
+  ],
+  "url": "https://matharena.ai/#arxiv--november",
+  "description": "Cost of one model run on one problem, in US dollars."
+ },
+ {
   "id": "arxiv--october/accuracy",
   "label": "MathArena ArXivMath 2026-10",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "tags": [
    "math"
   ],
@@ -600,11 +650,36 @@
   "description": "Cost of one model run on one problem, in US dollars."
  },
  {
+  "id": "arxivlean--november/accuracy",
+  "label": "MathArena ArXivLean 2026-11",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "math"
+  ],
+  "family": "matharena-arxivlean",
+  "url": "https://matharena.ai/#arxivlean--november",
+  "description": "Accuracy on ArXivLean 2026-11, run by MathArena, with its 95% interval. Models released after the competition are flagged in the row's details."
+ },
+ {
+  "id": "arxivlean--november/cost",
+  "label": "MathArena ArXivLean 2026-11 cost per problem ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "math"
+  ],
+  "url": "https://matharena.ai/#arxivlean--november",
+  "description": "Cost of one model run on one problem, in US dollars."
+ },
+ {
   "id": "arxivlean--september/accuracy",
   "label": "MathArena ArXivLean 2026-09",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "tags": [
    "math"
   ],

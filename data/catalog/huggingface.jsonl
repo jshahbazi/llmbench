@@ -26,6 +26,7 @@
 {"id":"dolphin-mistral-24b-venice-edition","name":"Uncensored","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition","params_b":24.01,"license":"apache-2.0"}
 {"id":"dracarys-llama-3-1-70b-instruct","name":"Dracarys Llama 3.1 70B Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/abacusai/Dracarys-Llama-3.1-70B-Instruct","params_b":70.55,"license":"llama3"}
 {"id":"ernie-4-5-vl-424b-a47b","name":"ERNIE 4.5 VL 424B A47B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-PT","params_b":423.53,"license":"apache-2.0"}
+{"id":"flint-v1-1","name":"Flint 1.1","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/RecursiveSI/flint-v1.1","params_b":39.79,"license":"apache-2.0"}
 {"id":"fusechat-gemma-2-9b-instruct","name":"FuseChat-Gemma-2-9B-Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FuseAI/FuseChat-Gemma-2-9B-Instruct","params_b":9.24}
 {"id":"fusechat-llama-3-2-1b-instruct","name":"FuseChat-Llama-3.2-1B-Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FuseAI/FuseChat-Llama-3.2-1B-Instruct","params_b":1.24}
 {"id":"fusechat-llama-3-2-3b-instruct","name":"FuseChat-Llama-3.2-3B-Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FuseAI/FuseChat-Llama-3.2-3B-Instruct","params_b":3.21}
@@ -59,6 +60,7 @@
 {"id":"ling-3-0-flash-fin","name":"Ling 3.0 Flash Fin","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin","params_b":127.49,"license":"mit"}
 {"id":"ling-3-0-flash-vl","name":"Ling 3.0 Flash VL","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.0-flash-VL","params_b":124.85,"license":"mit"}
 {"id":"ling-3-0-tiny","name":"Ling 3.0 Tiny","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.0-tiny","params_b":7.89,"license":"mit"}
+{"id":"ling-3-2-air","name":"Ling 3.2 Air","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.2-air","params_b":127.92,"license":"mit"}
 {"id":"lingsante-3-1-air-vl","name":"LingSante 3.1 Air VL","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/LingSante-3.1-air-VL","params_b":124.85,"license":"mit"}
 {"id":"llama-3-1-nemotron-safety-guard-8b-v3","name":"Llama 3.1 Nemotron Safety Guard 8B v3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3","params_b":8.03,"license":"nvidia-open-model-license"}
 {"id":"llama-3-8b-instruct-skillmix","name":"Llama-3-8B-Instruct-SkillMix","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/PrincetonPLI/Llama-3-8B-Instruct-SkillMix","license":"llama3"}
