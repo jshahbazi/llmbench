@@ -112,3 +112,12 @@
 {"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/design","op":"add","to":70.8,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
 {"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/overall","op":"add","to":69.878,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
 {"t":"2026-12-09T11:38:41Z","key":"v2/2026-11-06/muse-ember-1.1","model":"muse-ember-1.1","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.0254,"rev":"static/js/main.38e8e20d.js?v=1796806613"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/long_agentic","op":"add","to":74.4,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/reasoning","op":"add","to":90.1,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/coding","op":"add","to":89.1,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/browser","op":"add","to":96.6,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/data_analysis","op":"add","to":82.9,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/research","op":"add","to":86.8,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/design","op":"add","to":84.3,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/overall","op":"add","to":85.033,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/cost_per_task","op":"add","to":2.3446,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}

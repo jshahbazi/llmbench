@@ -114,6 +114,9 @@ vals,decision/jev-1.14,jev-1-14,2,11,
 vals,decision/qwen-decision-model,qwen-decision-model,2,11,
 vals,anthropic/claude-opus-5-5-range,claude-opus-5-5-range,2,10,claude-opus-5-5 claude-opus-5 claude
 vals,openai/gpt-daybreak-blue,gpt-daybreak-blue,2,10,
+vals,anthropic/claude-opus-5-5-medium-claude-code,claude-opus-5-5-medium-claude-code,1,8,claude-opus-5-5 claude-opus-5 claude
+vals,anthropic/claude-opus-5-5-medium-opencode,claude-opus-5-5-medium-opencode,1,8,claude-opus-5-5 claude-opus-5 claude
+vals,anthropic/claude-opus-5-5-medium-pi,claude-opus-5-5-medium-pi,1,8,claude-opus-5-5 claude-opus-5 claude
 vals,decision/clef-flash,clef-flash,1,8,
 vals,decision/d1,d1,1,8,
 vals,decision/d1-ultra,d1-ultra,1,8,
@@ -126,6 +129,12 @@ vals,decision/microsoft-decision-1.1,microsoft-decision-1-1,1,8,
 vals,decision/solar-decide,solar-decide,1,8,
 vals,decision/solar-decide-flash,solar-decide-flash,1,8,
 vals,decision/tev1-4b-experimental,tev1-4b,1,8,
+vals,google/gemini-4-neon-medium-antigravity,gemini-4-neon-medium-antigravity,1,8,gemini-4-neon gemini-exp-1114 gemini-exp-1121
+vals,google/gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,1,8,gemini-4-neon gemini-exp-1114 gemini-exp-1121
+vals,google/gemini-4-neon-medium-pi,gemini-4-neon-medium-pi,1,8,gemini-4-neon gemini-exp-1114 gemini-exp-1121
+vals,openai/gpt-6.2-sol-medium-codex,gpt-6-2-sol-medium-codex,1,8,gpt-6-2-sol
+vals,openai/gpt-6.2-sol-medium-opencode,gpt-6-2-sol-medium-opencode,1,8,gpt-6-2-sol
+vals,openai/gpt-6.2-sol-medium-pi,gpt-6-2-sol-medium-pi,1,8,gpt-6-2-sol
 vals,cohere/command-r,command-r,1,7,command-r-03-2024 command-r-08-2024 command-r7b-12-2024
 vals,google/gemini-1.0-pro-002,gemini-1-0-pro-002,1,7,gemini-1-0-pro-001 gemini-exp-1114 gemini-exp-1121
 swe-bench,Qwen 2.5,qwen-2-5,5,5,qwen-max-2025-01-25 qwen2-5-3b qwen2-5-7b

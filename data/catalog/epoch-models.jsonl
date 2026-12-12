@@ -466,6 +466,7 @@
 {"id":"gemma-4-12b","name":"Gemma 4 12B","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2026-06","open_weights":true,"params_b":11.95}
 {"id":"gemma-4-26b-a4b","name":"Gemma 4 26B A4B","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2026-04","open_weights":true,"params_b":25.2}
 {"id":"gemma-4-31b-it","name":"Gemma 4 31B IT","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2026-04","open_weights":true,"params_b":31}
+{"id":"gemma-4-31b-it-qat","name":"Gemma 4 31B IT QAT","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2026-06","open_weights":true}
 {"id":"gemma-4-e2b","name":"Gemma 4 E2B","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2026-07","open_weights":true,"params_b":1.95}
 {"id":"gemma-4-e4b","name":"Gemma 4 E4B","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2026-07","open_weights":true,"params_b":8}
 {"id":"gemma-7b","name":"Gemma 7B","category":"llm","origin":"epoch-models","provider":"Google DeepMind","released":"2024-02","open_weights":true,"params_b":8.54}
@@ -580,6 +581,7 @@
 {"id":"gpt-6-1-terra","name":"GPT-6.1 Terra","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-10","open_weights":false}
 {"id":"gpt-6-2-astra","name":"GPT-6.2 Astra","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-11","open_weights":false}
 {"id":"gpt-6-2-sol","name":"GPT-6.2 Sol","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-11","open_weights":false}
+{"id":"gpt-6-3-astra","name":"GPT-6.3 Astra","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-12","open_weights":false}
 {"id":"gpt-6-astra","name":"GPT-6 Astra","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-09","open_weights":false}
 {"id":"gpt-6-luna","name":"GPT-6 Luna","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-09","open_weights":false}
 {"id":"gpt-6-luna-decisions","name":"GPT-6 Luna Decisions","category":"llm","origin":"epoch-models","provider":"OpenAI","released":"2026-09","open_weights":false}
@@ -1003,6 +1005,7 @@
 {"id":"multilingual-e5-large","name":"Multilingual-E5-large","category":"llm","origin":"epoch-models","provider":"Microsoft","released":"2023-06","open_weights":true,"params_b":0.56}
 {"id":"multiverse-70b","name":"MultiVerse 70B","category":"llm","origin":"epoch-models","provider":"MTS","released":"2024-03","open_weights":true,"params_b":72}
 {"id":"muse-ember","name":"Muse Ember","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-11","open_weights":false}
+{"id":"muse-ember-1-1","name":"Muse Ember 1.1","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-12","open_weights":false}
 {"id":"muse-glimmer","name":"Muse Glimmer","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-08","open_weights":true,"params_b":30}
 {"id":"muse-spark","name":"Muse Spark","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-04","open_weights":false}
 {"id":"muse-spark-1-1","name":"Muse Spark 1.1","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-07","open_weights":false}

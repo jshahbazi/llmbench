@@ -53,6 +53,9 @@ claude-opus-4-8-claude-code,claude-opus-4-8-claude-code,vals,16
 claude-opus-4-8-high,Claude Opus 4.8 (high)‡,lechmazur-writing,2
 claude-opus-4-thinking-16000,claude-opus-4_thinking_16000,llm-chess,4
 claude-opus-4-thinking-16k,Claude Opus 4 Thinking 16K,elimination-game step-game confabulations,6
+claude-opus-5-5-medium-claude-code,claude-opus-5-5-medium-claude-code,vals,8
+claude-opus-5-5-medium-opencode,claude-opus-5-5-medium-opencode,vals,8
+claude-opus-5-5-medium-pi,claude-opus-5-5-medium-pi,vals,8
 claude-opus-5-5-parallel-advanced,claude-opus-5-5-parallel-advanced,vals,5
 claude-opus-5-5-parallel-fast,claude-opus-5-5-parallel-fast,vals,5
 claude-opus-5-5-range,claude-opus-5-5-range,vals,10
@@ -155,6 +158,9 @@ gemini-3-5-flash-exa,gemini-3.5-flash-exa,vals,5
 gemini-3-5-flash-medium,gemini-3.5-flash-medium,llm-chess,4
 gemini-3-6-flash-medium,gemini-3.6-flash-medium,llm-chess,4
 gemini-3-8-flash-medium,gemini-3.8-flash-medium,llm-chess,4
+gemini-4-neon-medium-antigravity,gemini-4-neon-medium-antigravity,vals,8
+gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,vals,8
+gemini-4-neon-medium-pi,gemini-4-neon-medium-pi,vals,8
 gemini-advanced-0514,Gemini Advanced (0514),arena,56
 gemini-decision-1,gemini-decision-1,vals,11
 gemini-deep-think-3,Gemini Deep Think 3,matharena,2
@@ -209,6 +215,9 @@ gpt-5-chat-latest-2025-08-07,gpt-5-chat-latest (2025-08-07),eqbench3 creative-wr
 gpt-5-high-agent,GPT-5 (High) Agent,matharena,2
 gpt-6-2-astra-law,gpt-6.2-astra-law,vals,20
 gpt-6-2-astra-pro,GPT-6.2 Astra Pro,simplebench,1
+gpt-6-2-sol-medium-codex,gpt-6.2-sol-medium-codex,vals,8
+gpt-6-2-sol-medium-opencode,gpt-6.2-sol-medium-opencode,vals,8
+gpt-6-2-sol-medium-pi,gpt-6.2-sol-medium-pi,vals,8
 gpt-6-astra-pro,GPT-6 Astra Pro,simplebench,1
 gpt-6-luna-max,gpt-6-luna-max,llm-chess,4
 gpt-daybreak-blue,gpt-daybreak-blue,vals,10
