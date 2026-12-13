@@ -131,6 +131,7 @@ echo-ego-v2-14b,ECHO_Ego_v2_14B,mmlu-pro,15
 elephant-1,elephant-1,vals,8
 elephant-alpha,elephant-alpha,livebench,31
 emergent-e1,Emergent E1,swe-bench,2
+ergo-1-0-2026-12-11,ergo-1.0 (2026-12-11),vals,199
 ernie-4-5-21b-a3b-base,ERNIE-4.5-21B-A3B-Base,mmlu-pro,1
 ernie-4-5-300b-a47b-base,ERNIE-4.5-300B-A47B-Base,mmlu-pro,1
 experepair-v1-0,ExpeRepair-v1.0,swe-bench,1
@@ -315,6 +316,7 @@ llama4-maverick-instruct-basic,llama4-maverick-instruct-basic,vals,87
 llava-1-6-34b,LLaVA 1.6 34B,arena,3
 maestro-reasoning,maestro-reasoning,kagi,4
 magistral-medium,magistral-medium,kagi,4
+magistral-medium-latest,magistral-medium-latest,models-dev,1
 magistral-small,magistral-small,kagi llm-chess,7
 magnum-72b-v1,magnum-72b-v1,mmlu-pro,15
 mammoth-1,mammoth-1,vals,8

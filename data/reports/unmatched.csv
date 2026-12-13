@@ -1,4 +1,5 @@
 source,raw_name,unlisted_as,rows,scores,suggestions
+vals,amazon/ergo-1.0-2026-12-11,ergo-1-0-2026-12-11,15,199,amazon-ergo-1-0
 vals,mistralai/mistral-large-4-oss,mistral-large-4-oss,13,190,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 vals,fireworks/nemotron-lightning-3p5-30b-a3b,nemotron-lightning-3p5-30b-a3b,14,156,
 livebench,dracarys2-llama-3.1-70b-instruct,dracarys2-llama-3-1-70b-instruct,4,99,dracarys-llama-3-1-70b-instruct
@@ -465,6 +466,7 @@ mmlu-pro,Seed-Thinking-v1.5,seed-thinking-v1-5,1,1,
 mmlu-pro,Seed1.6-Ada-Thinking,seed1-6-ada-thinking,1,1,seed-1-6
 mmlu-pro,Seed1.6-Base,seed1-6-base,1,1,seed-1-6
 mmlu-pro,SkyThought-T1,skythought-t1,1,1,
+models-dev,mistral/magistral-medium-latest,magistral-medium-latest,1,1,magistral-medium-2506 magistral-medium-2507 magistral-medium-2509
 models-dev,mistral/mistral-medium-latest,mistral-medium-latest,1,1,mistral-medium-2312 mistral-medium-2505 mistral-medium-3-1
 nyt-connections,Arcee Trinity Large Thinking,arcee-trinity-large-thinking,1,1,
 nyt-connections,Claude Opus 4.5 Thinking 16K,claude-opus-4-5-thinking-16k,1,1,claude-opus-4-5 claude-opus-4-20250514 claude

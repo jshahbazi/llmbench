@@ -3154,6 +3154,8 @@ matharena,GPT-6.2 Astra (low),gpt-6-2-astra,variant,effort:low
 matharena,GPT-6.2 Astra (max),gpt-6-2-astra,variant,effort:max
 matharena,GPT-6.2 Sol (low),gpt-6-2-sol,variant,effort:low
 matharena,GPT-6.2 Sol (max),gpt-6-2-sol,variant,effort:max
+matharena,GPT-6.3 Astra (low),gpt-6-3-astra,variant,effort:low
+matharena,GPT-6.3 Astra (max),gpt-6-3-astra,variant,effort:max
 matharena,Gemini 2.5 Flash (Thinking),gemini-2-5-flash,variant,reasoning:thinking
 matharena,Gemini 2.5 Pro,gemini-2-5-pro,exact,
 matharena,Gemini 2.5 Pro (05-06),gemini-2-5-pro-preview-05-06,variant,
@@ -3173,6 +3175,7 @@ matharena,Gemini 4 Carbon (high),gemini-4-carbon,variant,effort:high
 matharena,Gemini 4 Carbon (low),gemini-4-carbon,variant,effort:low
 matharena,Gemini 4 Hydrogen (low),gemini-4-hydrogen,variant,effort:low
 matharena,Gemini 4 Neon (high),gemini-4-neon,variant,effort:high
+matharena,Gemini 4 Neon (medium),gemini-4-neon,variant,effort:medium
 matharena,Gemini Deep Think 3 (12/25),gemini-deep-think-3,unlisted,other:12/25
 matharena,Gemini IMO Deep Think,gemini-imo-deep-think,unlisted,
 matharena,Gemma 4 26B A4B (off),gemma-4-26b-a4b,variant,other:off
@@ -3565,6 +3568,7 @@ models-dev,minimax/MiniMax-M2.7,minimax-m2-7,exact,
 models-dev,minimax/MiniMax-M3,minimax-m3,exact,
 models-dev,mistral/devstral-medium-2507,devstral-medium-2507,exact,
 models-dev,mistral/devstral-small-2507,devstral-small-2507,exact,
+models-dev,mistral/magistral-medium-latest,magistral-medium-latest,unlisted,
 models-dev,mistral/mistral-medium-2604,mistral-medium-3-5,exact,
 models-dev,mistral/mistral-medium-latest,mistral-medium-latest,unlisted,
 models-dev,moonshotai/kimi-k2-thinking,kimi-k2-thinking,exact,
@@ -4294,6 +4298,7 @@ vals,alibaba/qwen3.8-max,qwen3-8-2-4t-a95b,variant,
 vals,alibaba/qwen3.8-max-0902,qwen3-8-max-0902,exact,
 vals,alibaba/qwen4-max,qwen4-max,exact,
 vals,amazon/ergo-1.0,amazon-ergo-1-0,exact,
+vals,amazon/ergo-1.0-2026-12-11,ergo-1-0-2026-12-11,unlisted,snapshot:2026-12-11
 vals,ant/ling-3.0-flash-2607,ling-3-0-flash,variant,snapshot:2607
 vals,ant/ling-3.0-flash-fin,ling-3-0-flash-fin,exact,
 vals,anthropic/claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,exact,
@@ -5474,6 +5479,9 @@ whatmodel,magistral-medium-2509,magistral-medium-2509,exact,
 whatmodel,magistral-small-2506,magistral-small-2506,exact,
 whatmodel,magistral-small-2507,magistral-small-2507,exact,
 whatmodel,magistral-small-2509,magistral-small-2509,exact,
+whatmodel,mai-code-2,mai-code-2,exact,
+whatmodel,mai-code-2-flash,mai-code-2-flash,exact,
+whatmodel,mai-thinking-1,mai-thinking-1,exact,
 whatmodel,maral-7b-alpha-1,maral-7b-alpha-1,exact,
 whatmodel,mathstral-7b-v0-1,mathstral-7b-v0-1,exact,
 whatmodel,maximo-atlas-1-6,maximo-atlas-1-6,exact,

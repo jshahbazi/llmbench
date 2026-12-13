@@ -17,10 +17,10 @@ models-dev,grok-4-20-0309-non-reasoning,Grok 4.20 (Non-Reasoning),SpaceXSI,2026-
 models-dev,grok-4-fast-non-reasoning,Grok 4 Fast (Non-Reasoning),SpaceXSI,2025-09-19,grok-4-fast grok-4-0709 grok-4-1-fast
 models-dev,ling-3-1-flash,Ling 3.1 Flash,inclusionai,2026-09-29,ling-3-1-flash-1019 ling-3-0-flash ling-3-2-flash
 models-dev,longcat-2-5-preview,LongCat-2.5-Preview,meituan,2026-09-25,longcat-2-5 longcat-2-0
-models-dev,magistral-medium-latest,Magistral Medium (latest),Mistral,2025-03-17,magistral-medium-2506 magistral-medium-2507 magistral-medium-2509
 models-dev,minimax-m3-1-flash-preview,MiniMax-M3.1-Flash-Preview,MiniMax (minimax.io),2026-09-27,minimax-m3-1-flash minimax-m3
 models-dev,ministral-3b,Ministral 3B,Mistral,2024-10-16,ministral-3b-2410 ministral-8b-2410 ministral-3-3b
 models-dev,mistral-large,Mistral Large,Mistral,2024-02-26,mistral-large-2402 mistral-large-2407 mistral-large-2
+models-dev,mistral-large-latest,Mistral Large (latest),Mistral,2026-10-05,mistral-large-2402 mistral-large-2407 mistral-large-2
 models-dev,mistral-medium-3,Mistral Medium 3,Mistral,2025-05-07,mistral-medium-2505 mistral-medium-2312 mistral-medium-3-1
 models-dev,o1,o1,OpenAI,2024-12-05,
 models-dev,palmyra-x4,Palmyra X4,writer,2024-10-09,palmyra-x-004 palmyra-x5
