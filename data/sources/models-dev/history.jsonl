@@ -1,1 +1,6 @@
 {"t":"2026-12-13T21:52:37Z","key":"mistral/magistral-medium-latest|swe-bench-verified|ed6c15ae","model":"mistral/magistral-medium-latest","metric":"swe-bench-verified","op":"add","to":77.6}
+{"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|terminal-bench/v4.1|968b6e12","model":"deepseek/deepseek-v4.1-flash-1214","metric":"terminal-bench/v4.1","op":"add","to":61.1}
+{"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|terminal-bench-science/v0.1|968b6e12","model":"deepseek/deepseek-v4.1-flash-1214","metric":"terminal-bench-science/v0.1","op":"add","to":46.5}
+{"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|swe-sweep|968b6e12","model":"deepseek/deepseek-v4.1-flash-1214","metric":"swe-sweep","op":"add","to":13.1}
+{"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|osworld/v2.1|07c015af","model":"deepseek/deepseek-v4.1-flash-1214","metric":"osworld/v2.1","op":"add","to":83.3}
+{"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|thu-researchmath/private-65-problem|07c015af","model":"deepseek/deepseek-v4.1-flash-1214","metric":"thu-researchmath/private-65-problem","op":"add","to":65.7}

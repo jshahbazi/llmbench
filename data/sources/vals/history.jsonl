@@ -13054,3 +13054,15 @@
 {"t":"2026-12-13T21:52:37Z","key":"terminal-bench-4-1/amazon/ergo-1.0-2026-12-11","model":"amazon/ergo-1.0-2026-12-11","metric":"terminal-bench-4-1/hardware","op":"add","to":13.333,"rev":"vals:66:735fc74395d3a7dd"}
 {"t":"2026-12-13T21:52:37Z","key":"terminal-bench-4-1/amazon/ergo-1.0-2026-12-11","model":"amazon/ergo-1.0-2026-12-11","metric":"terminal-bench-4-1/security","op":"add","to":66.667,"rev":"vals:66:735fc74395d3a7dd"}
 {"t":"2026-12-13T21:52:37Z","key":"terminal-bench-4-1/amazon/ergo-1.0-2026-12-11","model":"amazon/ergo-1.0-2026-12-11","metric":"terminal-bench-4-1/media","op":"add","to":41.667,"rev":"vals:66:735fc74395d3a7dd"}
+{"t":"2026-12-15T14:06:33Z","key":"legal_research_v1/grok/grok-4.7","model":"grok/grok-4.7","metric":"legal_research_v1/cost_per_test","op":"change","from":4.920812,"to":2.576838,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"legal_research_v1/openai/gpt-6.1-sol","model":"openai/gpt-6.1-sol","metric":"legal_research_v1/cost_per_test","op":"change","from":3.384561,"to":2.131564,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"legal_research_v1/openai/gpt-6-luna","model":"openai/gpt-6-luna","metric":"legal_research_v1/cost_per_test","op":"change","from":0.440296,"to":0.299701,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"legal_research_v1/openai/gpt-6-sol","model":"openai/gpt-6-sol","metric":"legal_research_v1/cost_per_test","op":"change","from":4.897717,"to":2.923119,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/overall","op":"add","to":98.163,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/cost_per_test","op":"add","to":0.00126,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/latency","op":"add","to":0.41,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/direct-support","op":"add","to":99.745,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/missing-evidence","op":"add","to":99.745,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/non-supporting-citation","op":"add","to":98.21,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/numeric-discrepancy","op":"add","to":100,"rev":"vals:66:7a962a1b1848affb"}
+{"t":"2026-12-15T14:06:33Z","key":"claimbench/decision/clef-2","model":"decision/clef-2","metric":"claimbench/subtle-contradiction","op":"add","to":93.112,"rev":"vals:66:7a962a1b1848affb"}

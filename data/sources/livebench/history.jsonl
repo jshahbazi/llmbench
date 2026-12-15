@@ -121,3 +121,12 @@
 {"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/design","op":"add","to":84.3,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
 {"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/overall","op":"add","to":85.033,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
 {"t":"2026-12-12T09:43:52Z","key":"v2/2026-11-06/gpt-6.3-astra","model":"gpt-6.3-astra","metric":"v2/2026-11-06/cost_per_task","op":"add","to":2.3446,"rev":"static/js/main.cc7b26fc.js?v=1797037307"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/long_agentic","op":"add","to":45.8,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/reasoning","op":"add","to":91.1,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/coding","op":"add","to":81.1,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/browser","op":"add","to":70.8,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/data_analysis","op":"add","to":79.4,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/research","op":"add","to":82.4,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/design","op":"add","to":77.4,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/overall","op":"add","to":72.561,"rev":"static/js/main.e1431949.js?v=1797278676"}
+{"t":"2026-12-15T14:06:33Z","key":"v2/2026-11-06/deepseek-v4.1-flash-1214","model":"deepseek-v4.1-flash-1214","metric":"v2/2026-11-06/cost_per_task","op":"add","to":0.1095,"rev":"static/js/main.e1431949.js?v=1797278676"}

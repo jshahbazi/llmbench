@@ -1382,3 +1382,14 @@
 {"t":"2026-12-12T09:43:52Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"50.44","to":"50.76"}
 {"t":"2026-12-12T09:43:52Z","key":"furniture_assembly|claude-opus-4-5-20251101_64K","model":"claude-opus-4-5-20251101_64K","metric":"furniture_assembly","op":"remove","from":"0.2833333333333333"}
 {"t":"2026-12-12T09:43:52Z","key":"simpleqa_verified|claude-haiku-4-5-20251001","model":"claude-haiku-4-5-20251001","metric":"simpleqa_verified","op":"remove","from":"0.132"}
+{"t":"2026-12-15T14:06:33Z","key":"gpqa_diamond|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"gpqa_diamond","op":"add","to":"0.9652777777777778"}
+{"t":"2026-12-15T14:06:33Z","key":"frontiermath_tiers_1_3_v2|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.9438596491228071"}
+{"t":"2026-12-15T14:06:33Z","key":"frontiermath_tier_4_v2|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"frontiermath_tier_4_v2","op":"add","to":"1.0"}
+{"t":"2026-12-15T14:06:33Z","key":"otis_mock_aime_2024_2025|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"otis_mock_aime_2024_2025","op":"add","to":"1.0"}
+{"t":"2026-12-15T14:06:33Z","key":"simpleqa_verified|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"simpleqa_verified","op":"add","to":"0.764"}
+{"t":"2026-12-15T14:06:33Z","key":"chess_puzzles|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"chess_puzzles","op":"add","to":"0.85"}
+{"t":"2026-12-15T14:06:33Z","key":"chess_puzzles|muse-wonder-1.0_max","model":"muse-wonder-1.0_max","metric":"chess_puzzles","op":"add","to":"0.52"}
+{"t":"2026-12-15T14:06:33Z","key":"ebr_bench|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"ebr_bench","op":"add","to":"1.0"}
+{"t":"2026-12-15T14:06:33Z","key":"mystery_game_puzzles|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"mystery_game_puzzles","op":"add","to":"0.97"}
+{"t":"2026-12-15T14:06:33Z","key":"mirrorcode|gpt-5.6-sol_max","model":"gpt-5.6-sol_max","metric":"mirrorcode","op":"add","to":"0.5555555555555556"}
+{"t":"2026-12-15T14:06:33Z","key":"furniture_assembly|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"furniture_assembly","op":"add","to":"0.8916666666666667"}

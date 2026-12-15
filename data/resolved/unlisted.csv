@@ -70,6 +70,7 @@ claude-sonnet-4-thinking-16000,claude-sonnet-4_thinking_16000,llm-chess,4
 claude-sonnet-4-thinking-16k,Claude Sonnet 4 Thinking 16K,elimination-game step-game confabulations,6
 claude-sonnet-5-range,claude-sonnet-5-range,vals,5
 clef,clef,vals,11
+clef-2,clef-2,vals,8
 clef-flash,clef-flash,vals,8
 clef-omni,clef-omni,vals,11
 codart-ai,Codart AI,swe-bench,1

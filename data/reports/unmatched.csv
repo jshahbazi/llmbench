@@ -118,6 +118,7 @@ vals,openai/gpt-daybreak-blue,gpt-daybreak-blue,2,10,
 vals,anthropic/claude-opus-5-5-medium-claude-code,claude-opus-5-5-medium-claude-code,1,8,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-opus-5-5-medium-opencode,claude-opus-5-5-medium-opencode,1,8,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-opus-5-5-medium-pi,claude-opus-5-5-medium-pi,1,8,claude-opus-5-5 claude-opus-5 claude
+vals,decision/clef-2,clef-2,1,8,
 vals,decision/clef-flash,clef-flash,1,8,
 vals,decision/d1,d1,1,8,
 vals,decision/d1-ultra,d1-ultra,1,8,
