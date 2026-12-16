@@ -112,6 +112,7 @@
 {"id":"flint-v1-1","name":"Flint 1.1","category":"llm","origin":"models-dev","provider":"recursive","released":"2026-12-02","open_weights":true,"license":"apache-2.0","context_k":262.144,"model_repo":"https://huggingface.co/RecursiveSI/flint-v1.1"}
 {"id":"fugu","name":"Fugu","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-06-15","open_weights":false,"context_k":1000}
 {"id":"fugu-max","name":"Fugu Max","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-09-11","open_weights":false,"context_k":1000}
+{"id":"fugu-max-v2","name":"Fugu Max v2","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-12-15","open_weights":false,"context_k":1000}
 {"id":"fugu-ultra","name":"Fugu Ultra","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-06-15","open_weights":false,"context_k":1000}
 {"id":"fugu-ultra-v2","name":"Fugu Ultra v2","category":"llm","origin":"models-dev","provider":"Sakana AI","released":"2026-09-11","open_weights":false,"context_k":1000}
 {"id":"gemini-2-0-flash","name":"Gemini 2.0 Flash","category":"llm","origin":"models-dev","provider":"Google","released":"2025-02-05","open_weights":false,"context_k":1048.576}
@@ -277,6 +278,7 @@
 {"id":"ising-calibration-1-5-31b","name":"Ising Calibration 1.5 31B","category":"llm","origin":"models-dev","provider":"Nvidia","released":"2026-07-20","open_weights":true,"license":"OpenMDW-1.1","context_k":262.144,"model_repo":"https://huggingface.co/nvidia/NVIDIA-Ising-Calibration-1.5-31B-BF16"}
 {"id":"jamba-large","name":"Jamba Large","category":"llm","origin":"models-dev","provider":"ai21","released":"2025-07-03","open_weights":true,"context_k":256,"model_repo":"https://huggingface.co/ai21labs/AI21-Jamba-Large-1.7"}
 {"id":"jamba-mini","name":"Jamba Mini","category":"llm","origin":"models-dev","provider":"ai21","released":"2026-01-08","open_weights":true,"context_k":256,"model_repo":"https://huggingface.co/ai21labs/AI21-Jamba2-Mini"}
+{"id":"juice-1","name":"Juice 1","category":"llm","origin":"models-dev","provider":"magicpath","released":"2026-12-04","open_weights":false,"context_k":32}
 {"id":"kimi-k2","name":"Kimi K2 0711","category":"llm","origin":"models-dev","provider":"Moonshot AI","released":"2025-07-11","open_weights":true,"license":"Modified MIT","context_k":131.072,"model_repo":"https://huggingface.co/moonshotai/Kimi-K2-Instruct"}
 {"id":"kimi-k2-0905","name":"Kimi K2 Instruct 0905","category":"llm","origin":"models-dev","provider":"Moonshot AI","released":"2025-09-05","open_weights":true,"license":"Modified MIT","context_k":262.144,"model_repo":"https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905"}
 {"id":"kimi-k2-5","name":"Kimi K2.5","category":"llm","origin":"models-dev","provider":"Moonshot AI","released":"2026-01-27","open_weights":true,"license":"Modified MIT","context_k":262.144,"model_repo":"https://huggingface.co/moonshotai/Kimi-K2.5"}
@@ -350,6 +352,7 @@
 {"id":"mai-code-1-flash","name":"MAI-Code-1-Flash","category":"llm","origin":"models-dev","provider":"microsoft","released":"2026-06-02","open_weights":false,"context_k":256}
 {"id":"mai-code-2","name":"MAI Code 2","category":"llm","origin":"models-dev","provider":"microsoft","released":"2026-11-17","open_weights":false,"context_k":1050}
 {"id":"mai-code-2-flash","name":"MAI Code 2 Flash","category":"llm","origin":"models-dev","provider":"microsoft","released":"2026-11-17","open_weights":false,"context_k":1050}
+{"id":"mai-thinking-1","name":"MAI-Thinking-1","category":"llm","origin":"models-dev","provider":"microsoft","released":"2026-08-12","open_weights":false,"context_k":256}
 {"id":"mercury-2","name":"Mercury 2","category":"llm","origin":"models-dev","provider":"Inception","released":"2026-02-24","open_weights":false,"context_k":128}
 {"id":"mercury-2-5","name":"Mercury 2.5","category":"llm","origin":"models-dev","provider":"Inception","released":"2026-09-08","open_weights":false,"context_k":260}
 {"id":"mercury-3","name":"Mercury 3","category":"llm","origin":"models-dev","provider":"Inception","released":"2026-10-16","open_weights":false,"context_k":1000}
@@ -594,6 +597,7 @@
 {"id":"seed-2-1-lite","name":"Seed 2.1 Lite","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-09-15","open_weights":false,"context_k":1048.576}
 {"id":"seed-2-1-pro","name":"Seed 2.1 Pro","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":1048.576}
 {"id":"seed-2-1-turbo","name":"Seed 2.1 Turbo","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":262.144}
+{"id":"seed-2-2-turbo","name":"Seed 2.2 Turbo","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-12-15","open_weights":false,"context_k":1048.576}
 {"id":"seed-character","name":"Seed Character","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":131.072}
 {"id":"seed-evolving","name":"Seed Evolving","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2026-06-23","open_weights":false,"context_k":1048.576}
 {"id":"seed-oss-36b-instruct","name":"Seed-OSS-36B-Instruct","category":"llm","origin":"models-dev","provider":"bytedance-seed","released":"2025-08-20","open_weights":true,"license":"apache-2.0","context_k":524.288,"model_repo":"https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct"}

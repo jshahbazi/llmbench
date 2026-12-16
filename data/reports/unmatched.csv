@@ -2,6 +2,7 @@ source,raw_name,unlisted_as,rows,scores,suggestions
 vals,amazon/ergo-1.0-2026-12-11,ergo-1-0-2026-12-11,15,199,amazon-ergo-1-0
 vals,mistralai/mistral-large-4-oss,mistral-large-4-oss,13,190,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 vals,fireworks/nemotron-lightning-3p5-30b-a3b,nemotron-lightning-3p5-30b-a3b,14,156,
+vals,openai/astra-for-law,astra-for-law,5,122,
 livebench,dracarys2-llama-3.1-70b-instruct,dracarys2-llama-3-1-70b-instruct,4,99,dracarys-llama-3-1-70b-instruct
 vals,fireworks/llama4-maverick-instruct-basic,llama4-maverick-instruct-basic,16,87,llama-4-maverick
 vals,mistralai/mistral-large-2512,mistral-large-2512,14,87,mistral-large-2402 mistral-large-2407 mistral-large-2
@@ -31,8 +32,10 @@ arena,WizardLM 13B,wizardlm-13b,2,42,wizardlm-13b-v1-2 wizardlm-70b wizardlm-7b
 arena,Gemini Pro,gemini-pro,2,40,gemini-exp-1114 gemini-exp-1121 gemini-exp-1206
 arena,OpenAssistant Pythia 12B,openassistant-pythia-12b,2,40,oasst-pythia-12b-sft-v8-7k-steps
 vals,cohere/command-r-plus,command-r-plus,5,40,command-r-plus-04-2024 command-r-plus-08-2024 command-r-03-2024
+livebench,mistral-large-4-0,mistral-large-4-0,4,36,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 vals,together/langston/nim/nvidia/llama-3.3-nemotron-super-49b-v1-42e84561,llama-3-3-nemotron-super-49b-v1-42e84561,6,35,llama-3-3-nemotron-super-49b-v1
 vals,together/langston/nim/nvidia/llama-3.3-nemotron-super-49b-v1-42e84561-thinking,llama-3-3-nemotron-super-49b-v1-42e84561-thinking,6,35,llama-3-3-nemotron-super-49b-v1
+vals,perplexity/hydra-1-flash,hydra-1-flash,2,33,
 bfcl,ToolACE-2-8B (FC),toolace-2-8b,1,31,toolace-8b
 livebench,elephant-alpha,elephant-alpha,1,31,
 livebench,gpt-5.3-instant,gpt-5-3-instant,1,31,gpt-5 gpt-5-1-instant gpt-5-5-instant
@@ -41,7 +44,6 @@ livebench,smaug-agentic,smaug-agentic,1,31,
 livebench,smaug-flash,smaug-flash,1,31,
 livebench,smaug-mini,smaug-mini,1,31,
 bfcl,Nanbeige3.5-Pro-Thinking (FC),nanbeige3-5-pro-thinking,1,29,
-livebench,mistral-large-4-0,mistral-large-4-0,3,27,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 livebench,smaug-nemotron-3.5-nvfp4,smaug-nemotron-3-5,3,27,
 livebench,grok-2,grok-2,1,25,grok-2-0813 grok-2-1212 grok-2-mini-0813
 livebench,grok-beta,grok,1,25,grok-0 grok-1 grok-2-0813
@@ -123,6 +125,7 @@ vals,decision/clef-flash,clef-flash,1,8,
 vals,decision/d1,d1,1,8,
 vals,decision/d1-ultra,d1-ultra,1,8,
 vals,decision/decider-v1.1-27b,decider-v1-1-27b,1,8,
+vals,decision/drex-max-v2,drex-max-v2,1,8,
 vals,decision/elephant-1,elephant-1,1,8,
 vals,decision/joey-1,joey-1,1,8,
 vals,decision/mammoth-1,mammoth-1,1,8,

@@ -1407,6 +1407,13 @@
   "headline": true
  },
  {
+  "id": "swe-atlas-qna",
+  "label": "SWE-Atlas-QnA",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "swe-bench-multilingual",
   "label": "SWE-Bench Multilingual",
   "direction": "higher",
@@ -1463,15 +1470,22 @@
   "headline": true
  },
  {
+  "id": "swe-fish/v2",
+  "label": "SWE-Fish 2.0",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "swe-marathon",
-  "label": "SWE Marathon",
+  "label": "SWE-Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE Marathon 1.1",
+  "label": "SWE-Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1498,6 +1512,13 @@
   "headline": true
  },
  {
+  "id": "tau3-banking",
+  "label": "Tau3-Banking",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "tau3-bench",
   "label": "tau3-bench",
   "direction": "higher",
@@ -1513,7 +1534,7 @@
  },
  {
   "id": "terminal-bench-science/v0.1",
-  "label": "Terminal-Bench-Science 0.1",
+  "label": "Terminal-Bench Science 0.1",
   "direction": "higher",
   "unit": "percent",
   "headline": true

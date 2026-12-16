@@ -4,3 +4,15 @@
 {"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|swe-sweep|968b6e12","model":"deepseek/deepseek-v4.1-flash-1214","metric":"swe-sweep","op":"add","to":13.1}
 {"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|osworld/v2.1|07c015af","model":"deepseek/deepseek-v4.1-flash-1214","metric":"osworld/v2.1","op":"add","to":83.3}
 {"t":"2026-12-15T14:06:33Z","key":"deepseek/deepseek-v4.1-flash-1214|thu-researchmath/private-65-problem|07c015af","model":"deepseek/deepseek-v4.1-flash-1214","metric":"thu-researchmath/private-65-problem","op":"add","to":65.7}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|terminal-bench/v4|73a037f9","model":"sakana/fugu-max-v2","metric":"terminal-bench/v4","op":"add","to":72.2}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|terminal-bench/v4|988c40d8","model":"sakana/fugu-max-v2","metric":"terminal-bench/v4","op":"add","to":67.7}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|deepswe|988c40d8","model":"sakana/fugu-max-v2","metric":"deepswe","op":"add","to":85}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|swe-atlas-qna|73a037f9","model":"sakana/fugu-max-v2","metric":"swe-atlas-qna","op":"add","to":76.9}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|swe-atlas-qna|988c40d8","model":"sakana/fugu-max-v2","metric":"swe-atlas-qna","op":"add","to":76.1}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|mmmu-pro|7150cb64","model":"sakana/fugu-max-v2","metric":"mmmu-pro","op":"add","to":89}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|swe-fish/v2|73a037f9","model":"sakana/fugu-max-v2","metric":"swe-fish/v2","op":"add","to":80.2}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|swe-fish/v2|988c40d8","model":"sakana/fugu-max-v2","metric":"swe-fish/v2","op":"add","to":76.7}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|automationbench|73a037f9","model":"sakana/fugu-max-v2","metric":"automationbench","op":"add","to":55.3}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|automationbench|988c40d8","model":"sakana/fugu-max-v2","metric":"automationbench","op":"add","to":53.2}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|tau3-banking|988c40d8","model":"sakana/fugu-max-v2","metric":"tau3-banking","op":"add","to":52.9}
+{"t":"2026-12-16T21:11:54Z","key":"sakana/fugu-max-v2|terminal-bench-science/v0.1|988c40d8","model":"sakana/fugu-max-v2","metric":"terminal-bench-science/v0.1","op":"add","to":69}

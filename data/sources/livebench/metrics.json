@@ -2935,7 +2935,7 @@
   "label": "LiveBench 2.0 (2026-11-06) Browser",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-browser",
   "tags": [
    "agents"
@@ -2946,7 +2946,7 @@
   "label": "LiveBench 2.0 (2026-11-06) Coding",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-coding",
   "tags": [
    "coding"
@@ -2966,7 +2966,7 @@
   "label": "LiveBench 2.0 (2026-11-06) Data Analysis",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-data_analysis"
  },
  {
@@ -2974,7 +2974,7 @@
   "label": "LiveBench 2.0 (2026-11-06) Design",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-design"
  },
  {
@@ -2982,7 +2982,7 @@
   "label": "LiveBench 2.0 (2026-11-06) Long Agentic",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-long_agentic",
   "tags": [
    "agents"
@@ -2993,7 +2993,7 @@
   "label": "LiveBench 2.0 (2026-11-06) overall",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-overall",
   "description": "The mean of the suite scores, weighted Long Agentic ×2, Coding ×1.5, Design ×1.5, computed as LiveBench's site does."
  },
@@ -3002,12 +3002,98 @@
   "label": "LiveBench 2.0 (2026-11-06) Reasoning",
   "direction": "higher",
   "unit": "percent",
-  "headline": true,
+  "headline": false,
   "family": "livebench-v2-reasoning"
  },
  {
   "id": "v2/2026-11-06/research",
   "label": "LiveBench 2.0 (2026-11-06) Research",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false,
+  "family": "livebench-v2-research",
+  "tags": [
+   "search"
+  ]
+ },
+ {
+  "id": "v2/2026-12-16/browser",
+  "label": "LiveBench 2.0 (2026-12-16) Browser",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-browser",
+  "tags": [
+   "agents"
+  ]
+ },
+ {
+  "id": "v2/2026-12-16/coding",
+  "label": "LiveBench 2.0 (2026-12-16) Coding",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-coding",
+  "tags": [
+   "coding"
+  ]
+ },
+ {
+  "id": "v2/2026-12-16/cost_per_task",
+  "label": "LiveBench 2.0 (2026-12-16) cost per task ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "family": "livebench-v2-cost",
+  "description": "Total cost over the total number of tasks across the suites, as LiveBench computes it. Its \"cost per successful task\" is this divided by Overall, times 100."
+ },
+ {
+  "id": "v2/2026-12-16/data_analysis",
+  "label": "LiveBench 2.0 (2026-12-16) Data Analysis",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-data_analysis"
+ },
+ {
+  "id": "v2/2026-12-16/design",
+  "label": "LiveBench 2.0 (2026-12-16) Design",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-design"
+ },
+ {
+  "id": "v2/2026-12-16/long_agentic",
+  "label": "LiveBench 2.0 (2026-12-16) Long Agentic",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-long_agentic",
+  "tags": [
+   "agents"
+  ]
+ },
+ {
+  "id": "v2/2026-12-16/overall",
+  "label": "LiveBench 2.0 (2026-12-16) overall",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-overall",
+  "description": "The mean of the suite scores, weighted Long Agentic ×2, Coding ×1.5, Design ×1.5, computed as LiveBench's site does."
+ },
+ {
+  "id": "v2/2026-12-16/reasoning",
+  "label": "LiveBench 2.0 (2026-12-16) Reasoning",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "family": "livebench-v2-reasoning"
+ },
+ {
+  "id": "v2/2026-12-16/research",
+  "label": "LiveBench 2.0 (2026-12-16) Research",
   "direction": "higher",
   "unit": "percent",
   "headline": true,

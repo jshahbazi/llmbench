@@ -1367,6 +1367,7 @@ epoch,GPT-6.1 Sol,gpt-6-1-sol,exact,
 epoch,GPT-6.1 Terra,gpt-6-1-terra,exact,
 epoch,GPT-6.2 Astra,gpt-6-2-astra,exact,
 epoch,GPT-6.2 Sol,gpt-6-2-sol,exact,
+epoch,GPT-6.3 Astra,gpt-6-3-astra,exact,
 epoch,Gemini 1.5 Flash (May 2024),gemini-1-5-flash-may-2024,unlisted,snapshot:May 2024
 epoch,Gemini 1.5 Flash (Sep 2024),gemini-1-5-flash-sep-2024,unlisted,snapshot:Sep 2024
 epoch,Gemini 1.5 Pro (May 2024),gemini-1-5-pro-may-2024,unlisted,snapshot:May 2024
@@ -1401,6 +1402,7 @@ epoch,Gemma 2B,gemma-2b-unlisted,unlisted,
 epoch,Gemma 3 27B,gemma-3-27b,exact,
 epoch,Gemma 4 26B A4B,gemma-4-26b-a4b,exact,
 epoch,Gemma 4 31B IT,gemma-4-31b,exact,
+epoch,Gemma 4 31B IT QAT,gemma-4-31b-it-qat,exact,
 epoch,Gemma 7B,gemma-7b-unlisted,unlisted,
 epoch,Grok 3,grok-3-beta,variant,
 epoch,Grok 4,grok-4-0709,variant,
@@ -1539,6 +1541,7 @@ epoch,Stable Beluga 2,stable-beluga-2,exact,
 epoch,StarCoder 2 15B,starcoder2-15b,exact,
 epoch,StarCoder 2 3B,starcoder2-3b,exact,
 epoch,StarCoder 2 7B,starcoder2-7b,exact,
+epoch,Tencent Hy4,hy4,maker,
 epoch,WizardLM-2-8x22B,wizardlm-2-8x22b,exact,
 epoch,XGen-7B,xgen-7b,exact,
 epoch,Yi 6B,yi-6b,exact,
@@ -1702,8 +1705,8 @@ epoch,gemma-3-1b-it,gemma-3-1b,exact,
 epoch,gemma-3-27b-it,gemma-3-27b,exact,
 epoch,gemma-3-4b-it,gemma-3-4b,exact,
 epoch,gemma-4-26b-a4b-it_minimal,gemma-4-26b-a4b,exact,
-epoch,gemma-4-31B-it-self-hosted,gemma-4-31b,variant,reasoning:thinking; other:self-hosted
-epoch,gemma-4-31b-it,gemma-4-31b,exact,
+epoch,gemma-4-31B-it-qat-w4a16-ct,gemma-4-31b-it-qat,variant,reasoning:thinking
+epoch,gemma-4-31B-it-self-hosted,gemma-4-31b,variant,reasoning:thinking
 epoch,gemma-4-31b-it_minimal,gemma-4-31b,exact,
 epoch,glm-4.7,glm-4-7,exact,
 epoch,glm-4.7-flash,glm-4-7-flash,exact,
@@ -3111,6 +3114,8 @@ matharena,DeepSeek-V4.1-Flash (max),deepseek-v4-1-flash,variant,effort:max
 matharena,DeepSeek-V4.1-Flash-1017 (low),deepseek-v4-1-flash-1017,variant,effort:low
 matharena,DeepSeek-V4.1-Flash-1017 (max),deepseek-v4-1-flash-1017,variant,effort:max
 matharena,"DeepSeek-V4.1-Flash-1017 (max, DSH)",deepseek-v4-1-flash-1017,variant,effort:max; other:DSH
+matharena,DeepSeek-V4.1-Flash-1214 (low),deepseek-v4-1-flash-1214,variant,effort:low
+matharena,DeepSeek-V4.1-Flash-1214 (max),deepseek-v4-1-flash-1214,variant,effort:max
 matharena,DeepSeek-v3.1 (Think),deepseek-v3-1,variant,reasoning:thinking
 matharena,DeepSeek-v3.2 (Think),deepseek-v3-2,variant,reasoning:thinking
 matharena,DeepSeek-v3.2-Exp (Think),deepseek-v3-2-exp,variant,reasoning:thinking
@@ -3201,7 +3206,6 @@ matharena,Kimi K2 Thinking,kimi-k2-thinking,exact,
 matharena,Kimi K2.5 (high),kimi-k2-5,variant,effort:high
 matharena,Kimi K2.6 (high),kimi-k2-6,variant,effort:high
 matharena,Kimi K3 (max),kimi-k3,variant,effort:max
-matharena,Kimi K3.1 Pro (Think),kimi-k3-1-pro,variant,reasoning:thinking
 matharena,Kimi K3.1 Pro (low),kimi-k3-1-pro,variant,effort:low
 matharena,Kimi K3.1 Pro (max),kimi-k3-1-pro,variant,effort:max
 matharena,Leanstral 1.5,leanstral-1-5,unlisted,
@@ -3596,6 +3600,7 @@ models-dev,openai/gpt-6-sol,gpt-6-sol,exact,
 models-dev,poolside/laguna-xs-2.1,laguna-xs-2-1,exact,
 models-dev,reflection/beam-1.0-501b-a23b,beam-1-0-501b-a23b,exact,
 models-dev,sakana/fugu,fugu,exact,
+models-dev,sakana/fugu-max-v2,fugu-max-v2,exact,
 models-dev,sakana/fugu-ultra,fugu-ultra,exact,
 models-dev,sakana/sakana-namazu,sakana-namazu,exact,
 models-dev,stepfun/step-3.7-flash,step-3-7-flash,exact,
@@ -4162,6 +4167,7 @@ terminal-bench,Beam 1.0,beam-1-0-501b-a23b,alias,
 terminal-bench,Copilot Fusion,copilot-fusion,unlisted,
 terminal-bench,DeepSeek V4 Pro 0813,deepseek-v4-pro,exact,
 terminal-bench,DeepSeek V4.1 Flash 1017,deepseek-v4-1-flash-1017,exact,
+terminal-bench,DeepSeek V4.1 Flash 1214,deepseek-v4-1-flash-1214,link,
 terminal-bench,Ember-1,ember-1,exact,
 terminal-bench,Fable 5,claude-fable-5,exact,
 terminal-bench,Fable 5.1,claude-fable-5-1,exact,
@@ -4373,6 +4379,7 @@ vals,decision/decider-v1.1-27b,decider-v1-1-27b,unlisted,
 vals,decision/decider-v1.2,decider-v1-2,unlisted,
 vals,decision/decider-v1.3,decider-v1-3,unlisted,
 vals,decision/drex-max,drex-max,unlisted,
+vals,decision/drex-max-v2,drex-max-v2,unlisted,
 vals,decision/drex-v1.5,drex-v1-5,unlisted,
 vals,decision/drex-v2.0,drex-v2-0,unlisted,
 vals,decision/elephant-1,elephant-1,unlisted,
@@ -4397,6 +4404,7 @@ vals,deepseek/deepseek-v4-pro,deepseek-v4-pro,variant,
 vals,deepseek/deepseek-v4-pro-0813,deepseek-v4-pro,exact,
 vals,deepseek/deepseek-v4.1-flash,deepseek-v4-1-flash,exact,
 vals,deepseek/deepseek-v4.1-flash-1017,deepseek-v4-1-flash-1017,exact,
+vals,deepseek/deepseek-v4.1-flash-1214,deepseek-v4-1-flash-1214,exact,
 vals,devin/swe-1-6-fast,swe-1-6-fast,unlisted,
 vals,elevenlabs/scribe_v2_realtime,scribe-v2-realtime,unlisted,
 vals,fireworks/deepseek-r1,deepseek-r1,exact,
@@ -4515,6 +4523,7 @@ vals,mistralai/mistral-small-2402,mistral-small-2402,exact,
 vals,mistralai/mistral-small-2503,mistral-small-3-1,alias,
 vals,mistralai/mistral-small-2603,mistral-small-2603,unlisted,snapshot:2603
 vals,nvidia/nemotron-3-ultra-550b-a55b,nemotron-3-ultra-550b-a55b,exact,
+vals,openai/astra-for-law,astra-for-law,unlisted,
 vals,openai/gpt-3.5-turbo,gpt-3-5-turbo,unlisted,
 vals,openai/gpt-4-turbo,gpt-4-turbo-2024-04-09,variant,
 vals,openai/gpt-4.1-2025-04-14,gpt-4-1,variant,snapshot:2025-04-14
@@ -4571,6 +4580,7 @@ vals,openai/o1-preview-2024-09-12,o1-preview,variant,snapshot:2024-09-12
 vals,openai/o3-2025-04-16,o3,variant,snapshot:2025-04-16
 vals,openai/o3-mini-2025-01-31,o3-mini,variant,snapshot:2025-01-31
 vals,openai/o4-mini-2025-04-16,o4-mini,variant,snapshot:2025-04-16
+vals,perplexity/hydra-1-flash,hydra-1-flash,unlisted,
 vals,poolside/laguna-m.1,laguna-m-1,exact,
 vals,poolside/laguna-xs.2,laguna-xs-2,exact,
 vals,reflection/Beam-1.0,beam-1-0,exact,
@@ -4762,6 +4772,7 @@ whatmodel,apertus-1-5-8b,apertus-1-5-8b,exact,
 whatmodel,apertus-70b-instruct-2509,apertus-70b-instruct-2509,exact,
 whatmodel,apertus-8b-instruct-2509,apertus-8b-instruct-2509,exact,
 whatmodel,apriel-1-6-15b-thinker,apriel-1-6-15b-thinker,exact,
+whatmodel,apriel-agent-26b-a4b-preview,apriel-agent-26b-a4b-preview,exact,
 whatmodel,arch-agent-1-5b,arch-agent-1-5b,exact,
 whatmodel,arch-agent-32b,arch-agent-32b,exact,
 whatmodel,arch-agent-3b,arch-agent-3b,exact,
@@ -5580,6 +5591,8 @@ whatmodel,mmed-llama-3-8b,mmed-llama-3-8b,exact,
 whatmodel,molmo-2-8b,molmo-2-8b,exact,
 whatmodel,molmo-72b,molmo-72b,exact,
 whatmodel,molmo-7b-d,molmo-7b-d,exact,
+whatmodel,molmo3-4b,molmo3-4b,exact,
+whatmodel,molmo3-8b,molmo3-8b,exact,
 whatmodel,mpt-30b-chat,mpt-30b-chat,exact,
 whatmodel,mpt-7b,mpt-7b,exact,
 whatmodel,mpt-7b-chat,mpt-7b-chat,exact,
