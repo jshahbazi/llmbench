@@ -117,6 +117,23 @@ vals,decision/jev-1.14,jev-1-14,2,11,
 vals,decision/qwen-decision-model,qwen-decision-model,2,11,
 vals,anthropic/claude-opus-5-5-range,claude-opus-5-5-range,2,10,claude-opus-5-5 claude-opus-5 claude
 vals,openai/gpt-daybreak-blue,gpt-daybreak-blue,2,10,
+vals,alibaba/qwen-audio-3.1-tts-plus,qwen-audio-3-1-tts-plus,1,9,
+vals,assemblyai/assemblyai-tts-1,assemblyai-tts-1,1,9,
+vals,bland/btts-3,btts-3,1,9,
+vals,cartesia/sonic-3.6,sonic-3-6,1,9,
+vals,deepgram/aura-2-thalia-en,aura-2-thalia-en,1,9,
+vals,elevenlabs/eleven_v4,eleven-v4,1,9,
+vals,elevenlabs/eleven_v4_turbo,eleven-v4-turbo,1,9,
+vals,google/gemini-3.8-flash-lite-tts,gemini-3-8-flash-lite-tts,1,9,gemini-3-8-flash gemini-exp-1114 gemini-exp-1121
+vals,google/gemini-3.8-flash-tts,gemini-3-8-flash-tts,1,9,gemini-3-8-flash gemini-exp-1114 gemini-exp-1121
+vals,google/gemini-4-live,gemini-4-live,1,9,gemini-exp-1114 gemini-exp-1121 gemini-exp-1206
+vals,inworld/inworld-tts-2,inworld-tts-2,1,9,
+vals,minimax/speech-2.8-hd,speech-2-8-hd,1,9,
+vals,minimax/speech-2.8-turbo,speech-2-8-turbo,1,9,
+vals,mistral/voxtral-mini-tts-3-0,voxtral-mini-tts-3-0,1,9,voxtral-mini
+vals,openai/gpt-realtime-2.1,gpt-realtime-2-1,1,9,gpt-realtime
+vals,speechify/simba-3.5,simba-3-5,1,9,
+vals,xai/grok-tts,grok-tts,1,9,
 vals,anthropic/claude-opus-5-5-medium-claude-code,claude-opus-5-5-medium-claude-code,1,8,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-opus-5-5-medium-opencode,claude-opus-5-5-medium-opencode,1,8,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-opus-5-5-medium-pi,claude-opus-5-5-medium-pi,1,8,claude-opus-5-5 claude-opus-5 claude
@@ -131,12 +148,14 @@ vals,decision/joey-1,joey-1,1,8,
 vals,decision/mammoth-1,mammoth-1,1,8,
 vals,decision/microsoft-decision-1,microsoft-decision-1,1,8,
 vals,decision/microsoft-decision-1.1,microsoft-decision-1-1,1,8,
+vals,decision/nemotron-3.5-decision-8b,nemotron-3-5-decision-8b,1,8,
 vals,decision/solar-decide,solar-decide,1,8,
 vals,decision/solar-decide-flash,solar-decide-flash,1,8,
 vals,decision/tev1-4b-experimental,tev1-4b,1,8,
 vals,google/gemini-4-neon-medium-antigravity,gemini-4-neon-medium-antigravity,1,8,gemini-4-neon gemini-exp-1114 gemini-exp-1121
 vals,google/gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,1,8,gemini-4-neon gemini-exp-1114 gemini-exp-1121
 vals,google/gemini-4-neon-medium-pi,gemini-4-neon-medium-pi,1,8,gemini-4-neon gemini-exp-1114 gemini-exp-1121
+vals,microsoft/MAI-Voice-2.1,mai-voice-2-1,1,8,
 vals,openai/gpt-6.2-sol-medium-codex,gpt-6-2-sol-medium-codex,1,8,gpt-6-2-sol
 vals,openai/gpt-6.2-sol-medium-opencode,gpt-6-2-sol-medium-opencode,1,8,gpt-6-2-sol
 vals,openai/gpt-6.2-sol-medium-pi,gpt-6-2-sol-medium-pi,1,8,gpt-6-2-sol

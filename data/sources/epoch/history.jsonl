@@ -1663,3 +1663,4 @@
 {"t":"2026-12-16T21:11:54Z","key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","metric":"eci","op":"change","from":"57.1","to":"57.09"}
 {"t":"2026-12-16T21:11:54Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"50.76","to":"50.63"}
 {"t":"2026-12-16T21:11:54Z","key":"simpleqa_verified|gemma-4-31b-it","model":"gemma-4-31b-it","metric":"simpleqa_verified","op":"remove","from":"0.104"}
+{"t":"2026-12-17T22:13:15Z","key":"spireclimb|gpt-6.3-astra_max","model":"gpt-6.3-astra_max","metric":"spireclimb","op":"add","to":"0.6616666666666666"}

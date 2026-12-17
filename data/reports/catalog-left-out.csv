@@ -120,6 +120,8 @@ epoch-models,magistral-small-1-1,Magistral Small 1.1,Mistral AI,2025-07,magistra
 epoch-models,metamath-7b-mistral-finetune,MetaMath 7B (Mistral finetune),University of Cambridge,2024-05,metamath-7b-llama-finetune metamath-70b
 epoch-models,ministral-3b,Ministral 3B,Mistral AI,2024-10,ministral-3b-2410 ministral-8b-2410 ministral-3-3b
 epoch-models,ministral-8b,Ministral 8B,Mistral AI,2024-10,ministral-8b-2410 ministral-3b-2410 ministral-3-8b
+epoch-models,mistral-5-flash-preview,Mistral 5 Flash Preview,Mistral AI,2026-12,mistral-5-flash
+epoch-models,mistral-5-nano-preview,Mistral 5 Nano Preview,Mistral AI,2026-12,mistral-5-nano
 epoch-models,mistral-large,Mistral Large,Mistral AI,2024-02,mistral-large-2402 mistral-large-2407 mistral-large-2
 epoch-models,mistral-medium,Mistral Medium,Mistral AI,2023-12,mistral-medium-2312 mistral-medium-2505 mistral-medium-3-1
 epoch-models,mistral-medium-3,Mistral Medium 3,Mistral AI,2025-05,mistral-medium-2505 mistral-medium-2312 mistral-medium-3-1
@@ -151,6 +153,7 @@ epoch-models,solar-pro,Solar Pro,Upstage,2024-09,solar-pro-preview solar-pro-4 s
 epoch-models,sonar-reasoning,Sonar Reasoning,Perplexity,2025-01,sonar-reasoning-pro sonar
 epoch-models,tencent-hy3,Tencent Hy3,Tencent,2026-07,
 epoch-models,tencent-hy3-preview,Tencent Hy3 preview,Tencent,2026-04,
+epoch-models,tencent-hy4,Tencent Hy4,Tencent,2026-11,
 epoch-models,tencent-hy4-preview,Tencent Hy4 preview,Tencent,2026-08,
 epoch-models,tf-lm-discourse-lstm-wt2,TF-LM-discourse LSTM (WT2),ESAT - PSI,2018-05,tf-lm-discourse-lstm-ptb
 epoch-models,tinyllama-1-1b-3t-token-checkpoint,TinyLlama-1.1B (3T token checkpoint),Singapore University of Technology & Design,2023-10,tinyllama-1-1b-1t-token-checkpoint tinyllama-1-1b-chat-v1-0

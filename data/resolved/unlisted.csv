@@ -13,17 +13,20 @@ anubis-70b-v1-1,anubis-70b-v1.1,kagi,4
 appmap-navie-v2,AppMap Navie v2,swe-bench,2
 arcee-trinity-large-thinking,Arcee Trinity Large Thinking,nyt-connections lechmazur-generalization lechmazur-sycophancy,5
 artemis-agent-v1-2024-11-20,Artemis Agent v1 (2024-11-20),swe-bench,1
+assemblyai-tts-1,assemblyai-tts-1,vals,9
 astra-for-law,astra-for-law,vals,122
 atlassian-rovo-dev-2025-06-05,Atlassian Rovo Dev (2025-06-05),swe-bench,1
 atlassian-rovo-dev-2025-09-02,Atlassian Rovo Dev (2025-09-02),swe-bench,1
 augment-agent-v0,Augment Agent v0,swe-bench,1
 augment-agent-v1,Augment Agent v1,swe-bench,1
+aura-2-thalia-en,aura-2-thalia-en,vals,9
 aurora-alpha,aurora-alpha,creative-writing-longform,3
 azerogpt,azerogpt,livebench mmlu-pro,65
 bert-nebulon-alpha,bert-nebulon-alpha,creative-writing-longform,3
 bison-1,bison-1,vals,11
 blackbox-ai-agent,Blackbox AI Agent,swe-bench,2
 bracket-sh,Bracket.sh,swe-bench,1
+btts-3,btts-3,vals,9
 bytedance-marscode-agent,Bytedance MarsCode Agent,swe-bench,2
 chat-bison-32k-002,chat-bison-32k@002,llm-chess,3
 chatgpt-4o-latest-2025-01-29,chatgpt-4o-latest (2025-01-29),creative-writing-v3,4
@@ -133,6 +136,8 @@ drex-v2-0,drex-v2.0,vals,11
 echo-ego-v2-14b,ECHO_Ego_v2_14B,mmlu-pro,15
 elephant-1,elephant-1,vals,8
 elephant-alpha,elephant-alpha,livebench,31
+eleven-v4,eleven_v4,vals,9
+eleven-v4-turbo,eleven_v4_turbo,vals,9
 emergent-e1,Emergent E1,swe-bench,2
 ergo-1-0-2026-12-11,ergo-1.0 (2026-12-11),vals,199
 ernie-4-5-21b-a3b-base,ERNIE-4.5-21B-A3B-Base,mmlu-pro,1
@@ -161,7 +166,10 @@ gemini-2-5-pro-03-25,Gemini 2.5 Pro (03-25),simplebench,1
 gemini-3-5-flash-exa,gemini-3.5-flash-exa,vals,5
 gemini-3-5-flash-medium,gemini-3.5-flash-medium,llm-chess,4
 gemini-3-6-flash-medium,gemini-3.6-flash-medium,llm-chess,4
+gemini-3-8-flash-lite-tts,gemini-3.8-flash-lite-tts,vals,9
 gemini-3-8-flash-medium,gemini-3.8-flash-medium,llm-chess,4
+gemini-3-8-flash-tts,gemini-3.8-flash-tts,vals,9
+gemini-4-live,gemini-4-live,vals,9
 gemini-4-neon-medium-antigravity,gemini-4-neon-medium-antigravity,vals,8
 gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,vals,8
 gemini-4-neon-medium-pi,gemini-4-neon-medium-pi,vals,8
@@ -233,6 +241,7 @@ gpt-o3-mini,GPT-o3-mini,mmlu-pro,1
 gpt-oss-120b-medium,gpt-oss-120b-medium,llm-chess,4
 gpt-oss-20b-medium,gpt-oss-20b-medium,llm-chess,4
 gpt-oss-20b-rl,gpt-oss-20b-rl,terminal-bench,1
+gpt-realtime-2-1,gpt-realtime-2.1,vals,9
 granite-3-0-2b-base,Granite-3.0-2B-Base,mmlu-pro,15
 granite-3-0-8b-base,Granite-3.0-8B-Base,mmlu-pro,15
 granite-3-1-1b-a400m-base,Granite-3.1-1B-A400M-Base,mmlu-pro,15
@@ -255,6 +264,7 @@ grok-4-20-reasoning-0304,Grok 4.20 Reasoning (0304),nyt-connections,1
 grok-4-5-exa,grok-4.5-exa,vals,5
 grok-4-fast-non-reasoning,grok-4-fast-non-reasoning,vectara-hhem vals llm-chess,83
 grok-4-heavy-web-app,grok-4-heavy-web-app,epoch,1
+grok-tts,grok-tts,vals,9
 grok-voice-transcribe-1-0,grok-voice-transcribe-1.0,vals,5
 grok-voice-transcribe-2-0,grok-voice-transcribe-2.0,vals,5
 groundhog-1,groundhog-1,vals,11
@@ -282,6 +292,7 @@ internlm-7b,internlm-7b,epoch,1
 internmath-20b-plus,InternMath-20B-Plus,mmlu-pro,15
 internmath-7b-plus,InternMath-7B-Plus,mmlu-pro,15
 inworld-stt-1,inworld-stt-1,vals,5
+inworld-tts-2,inworld-tts-2,vals,9
 isoform,Isoform,swe-bench,2
 jamba-large-1-6,jamba-large-1.6,vals,68
 jamba-mini-1-6,jamba-mini-1.6,vals,68
@@ -323,6 +334,7 @@ magistral-medium,magistral-medium,kagi,4
 magistral-medium-latest,magistral-medium-latest,models-dev,1
 magistral-small,magistral-small,kagi llm-chess,7
 magnum-72b-v1,magnum-72b-v1,mmlu-pro,15
+mai-voice-2-1,MAI-Voice-2.1,vals,8
 mammoth-1,mammoth-1,vals,8
 mammoth2-7b-plus,MAmmoTH2-7B-Plus,mmlu-pro,15
 mammoth2-8b-plus,MAmmoTH2-8B-Plus,mmlu-pro,15
@@ -357,6 +369,7 @@ muse-voice-transcribe,muse_voice_transcribe,vals,5
 muse-wonder-1-0,Muse Wonder 1.0,nyt-connections lechmazur-debate,2
 nanbeige3-5-pro-thinking,Nanbeige3.5-Pro Thinking,bfcl,29
 nebius-ai-qwen-2-5-72b-generator-plus-llama-3-1-70b-critic,Nebius AI Qwen 2.5 72B Generator + LLama 3.1 70B Critic,swe-bench,1
+nemotron-3-5-decision-8b,nemotron-3.5-decision-8b,vals,8
 nemotron-3-nano,nemotron-3-nano,llm-chess,4
 nemotron-3-nano-30b-a3b-base,Nemotron-3-Nano-30B-A3B-Base,mmlu-pro,1
 nemotron-4-15b,Nemotron-4 15B,epoch,1
@@ -411,6 +424,7 @@ qwen-3-235b-a22b-25-07-think,Qwen 3 235B A22B 25-07 Think,confabulations,3
 qwen-3-5-397b,qwen-3-5-397b,kagi,4
 qwen-3-coder,qwen-3-coder,kagi,4
 qwen-3-max-thinking,Qwen 3 Max Thinking,nyt-connections elimination-game step-game mmlu-pro,5
+qwen-audio-3-1-tts-plus,qwen-audio-3.1-tts-plus,vals,9
 qwen-decision-model,qwen-decision-model,vals,11
 qwen-max,qwen-max,llm-chess,4
 qwen-plus,qwen-plus,llm-chess,4
@@ -456,6 +470,7 @@ silent-evmax,Silent EVMax,step-game,1
 silent-greedy,Silent Greedy,step-game,1
 silent-random,Silent Random,step-game,1
 silent-ucb,Silent UCB,step-game,1
+simba-3-5,simba-3.5,vals,9
 skythought-t1,SkyThought-T1,mmlu-pro,1
 smaug-agentic,smaug-agentic,livebench,31
 smaug-flash,smaug-flash,livebench,31
@@ -468,8 +483,11 @@ solar-decide,solar-decide,vals,8
 solar-decide-flash,solar-decide-flash,vals,8
 solver-2024-09-12,Solver (2024-09-12),swe-bench,2
 solver-2024-10-28,Solver (2024-10-28),swe-bench,1
+sonic-3-6,sonic-3.6,vals,9
 sonoma-sky-alpha,sonoma-sky-alpha,creative-writing-longform,3
 space-bunny-alpha,space-bunny-alpha,creative-writing-v3,4
+speech-2-8-hd,speech-2.8-hd,vals,9
+speech-2-8-turbo,speech-2.8-turbo,vals,9
 spotlight,spotlight,kagi,4
 staring-7b,Staring-7B,mmlu-pro,15
 supercoder2-0,SuperCoder2.0,swe-bench,1
@@ -500,6 +518,7 @@ vicuna-33b,Vicuna 33B,arena,54
 vicuna-7b,Vicuna 7B,arena,42
 virtuoso-large,virtuoso-large,kagi,4
 voxtral-mini-transcribe-realtime-2602,voxtral-mini-transcribe-realtime (2602),vals,5
+voxtral-mini-tts-3-0,voxtral-mini-tts-3-0,vals,9
 warp,Warp,swe-bench,2
 warp-plus-claude-haiku-4-5-20251001-plus-claude-sonnet-4-5-20250929-plus-gpt-5-nano,Warp + claude-haiku-4-5-20251001 + claude-sonnet-4-5-20250929 + gpt-5-nano,terminal-bench,1
 warp-plus-claude-haiku-4-5-20251001-plus-gemini-3-pro-preview-plus-gpt-5-nano,Warp + claude-haiku-4-5-20251001 + gemini-3-pro-preview + gpt-5-nano,terminal-bench,1

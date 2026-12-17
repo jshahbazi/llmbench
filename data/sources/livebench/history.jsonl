@@ -409,3 +409,12 @@
 {"t":"2026-12-16T21:11:54Z","key":"v2/2026-12-16/qwen4-max","model":"qwen4-max","metric":"v2/2026-12-16/design","op":"add","to":79.4,"rev":"static/js/main.66801f8e.js?v=1797453622"}
 {"t":"2026-12-16T21:11:54Z","key":"v2/2026-12-16/qwen4-max","model":"qwen4-max","metric":"v2/2026-12-16/overall","op":"add","to":69.328,"rev":"static/js/main.66801f8e.js?v=1797453622"}
 {"t":"2026-12-16T21:11:54Z","key":"v2/2026-12-16/qwen4-max","model":"qwen4-max","metric":"v2/2026-12-16/cost_per_task","op":"add","to":0.5181,"rev":"static/js/main.66801f8e.js?v=1797453622"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/long_agentic","op":"add","to":46.3,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/reasoning","op":"add","to":91.6,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/coding","op":"add","to":66.3,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/browser","op":"add","to":69.6,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/data_analysis","op":"add","to":81.6,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/research","op":"add","to":76.5,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/design","op":"add","to":78.9,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/overall","op":"add","to":69.967,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}
+{"t":"2026-12-17T22:13:15Z","key":"v2/2026-12-16/mistral-5-flash","model":"mistral-5-flash","metric":"v2/2026-12-16/cost_per_task","op":"add","to":0.1381,"rev":"static/js/main.eb3ebebb.js?v=1797544145"}

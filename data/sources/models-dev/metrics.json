@@ -760,7 +760,7 @@
   "label": "Humanity's Last Exam (full)",
   "direction": "higher",
   "unit": "percent",
-  "headline": false
+  "headline": true
  },
  {
   "id": "humanitys-last-exam/full-text-plus-mm",
@@ -774,7 +774,7 @@
   "label": "Humanity's Last Exam (full), with tools",
   "direction": "higher",
   "unit": "percent",
-  "headline": false
+  "headline": true
  },
  {
   "id": "humanitys-last-exam/text-only",
@@ -784,11 +784,18 @@
   "headline": true
  },
  {
+  "id": "humanitys-last-exam/text-only-2-158-questions",
+  "label": "Humanity's Last Exam (text-only (2,158 questions))",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "humanitys-last-exam/text-only/with-tools",
   "label": "Humanity's Last Exam (text-only), with tools",
   "direction": "higher",
   "unit": "percent",
-  "headline": false
+  "headline": true
  },
  {
   "id": "humanitys-last-exam/with-tools",
@@ -1009,7 +1016,7 @@
  },
  {
   "id": "mls-bench-lite",
-  "label": "MLS-Bench-Lite",
+  "label": "MLS Bench Lite",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1435,6 +1442,13 @@
   "headline": true
  },
  {
+  "id": "swe-bench-pro/731-tasks",
+  "label": "SWE-Bench Pro (731 tasks)",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "swe-bench-pro/public",
   "label": "SWE-Bench Pro (public)",
   "direction": "higher",
@@ -1478,14 +1492,14 @@
  },
  {
   "id": "swe-marathon",
-  "label": "SWE-Marathon",
+  "label": "SWE Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE-Marathon 1.1",
+  "label": "SWE Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1554,6 +1568,13 @@
   "headline": true
  },
  {
+  "id": "terminal-bench/v2.1/89-tasks",
+  "label": "Terminal-Bench 2.1 (89 tasks)",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "terminal-bench/v3",
   "label": "Terminal-Bench 3.0",
   "direction": "higher",
@@ -1570,6 +1591,13 @@
  {
   "id": "terminal-bench/v4.1",
   "label": "Terminal-Bench 4.1",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true
+ },
+ {
+  "id": "terminal-bench/v4/12-machine-learning-tasks",
+  "label": "Terminal-Bench 4.0 (12 machine learning tasks)",
   "direction": "higher",
   "unit": "percent",
   "headline": false
