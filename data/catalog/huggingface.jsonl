@@ -126,6 +126,7 @@
 {"id":"rnj-1-instruct","name":"Rnj-1 Instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/EssentialAI/rnj-1-instruct","params_b":8.31,"license":"apache-2.0"}
 {"id":"sarvam-105b","name":"Sarvam 105B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/sarvamai/sarvam-105b","params_b":106.03,"license":"apache-2.0"}
 {"id":"skyfall-36b-v2","name":"Skyfall 36B V2","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/TheDrummer/Skyfall-36B-v2","params_b":36.91,"license":"other"}
+{"id":"smaug-flash","name":"Smaug Flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/abacusai/Smaug-Flash","license":"mit"}
 {"id":"snorkel-mistral-pairrm-dpo","name":"Snorkel-Mistral-PairRM-DPO","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/snorkelai/Snorkel-Mistral-PairRM-DPO","license":"apache-2.0"}
 {"id":"speechless-code-mistral-7b-v1-0","name":"speechless-code-mistral-7b-v1.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/uukuguy/speechless-code-mistral-7b-v1.0","license":"apache-2.0"}
 {"id":"speechless-codellama-34b-v2-0","name":"speechless-codellama-34b-v2.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/uukuguy/speechless-codellama-34b-v2.0","license":"llama2"}
@@ -144,9 +145,11 @@
 {"id":"vicuna-13b-v1-3","name":"Vicuna 13B v1.3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-13b-v1.3"}
 {"id":"vicuna-7b-v1-3","name":"Vicuna 7B v1.3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-7b-v1.3"}
 {"id":"vicuna-7b-v1-5-16k","name":"Vicuna 7B v1.5 16K","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-7b-v1.5-16k","license":"llama2"}
+{"id":"visionpsy2-850m","name":"VisionPsy2-850M","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/qvac/VisionPsy2-850M","params_b":0.85,"license":"apache-2.0"}
 {"id":"voxtral-mini-3b-2507","name":"Voxtral Mini 3B 2507","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/mistralai/Voxtral-Mini-3B-2507","params_b":4.68,"license":"apache-2.0"}
 {"id":"voxtral-small-24b-2507","name":"Voxtral Small 24B 2507","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/mistralai/Voxtral-Small-24B-2507","params_b":24.26,"license":"apache-2.0"}
 {"id":"wavecoder-ultra-6-7b","name":"WaveCoder-Ultra-6.7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/microsoft/wavecoder-ultra-6.7b","license":"mit"}
 {"id":"whiterabbitneo-33b-v1","name":"WhiteRabbitNeo-33B-v1","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/WhiteRabbitNeo/WhiteRabbitNeo-33B-v1","license":"deepseek"}
+{"id":"whittle-9b","name":"Whittle 9B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/literal-labs/whittle-9b","license":"literal-labs-non-production-1.0"}
 {"id":"wizardcoder-15b-v1-0","name":"WizardCoder-15B-V1.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/WizardLMTeam/WizardCoder-15B-V1.0","license":"bigscience-openrail-m"}
 {"id":"xwincoder-34b","name":"XwinCoder-34B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/Xwin-LM/XwinCoder-34B","license":"llama2"}

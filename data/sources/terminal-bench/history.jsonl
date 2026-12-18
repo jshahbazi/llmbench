@@ -38,3 +38,4 @@
 {"t":"2026-12-12T09:43:52Z","key":"4.1/4dea6dbd-2b7a-4805-844d-819d0b86187e","model":"GPT-6.3 Astra","metric":"4.1/cost_per_trial","op":"add","to":5.0092,"rev":"2026-12-12T05:30:27.410125+00:00"}
 {"t":"2026-12-16T21:11:54Z","key":"4.1/fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1","model":"DeepSeek V4.1 Flash 1214","metric":"4.1/accuracy","op":"add","to":56.97,"rev":"2026-12-16T20:17:25.271926+00:00"}
 {"t":"2026-12-16T21:11:54Z","key":"4.1/fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1","model":"DeepSeek V4.1 Flash 1214","metric":"4.1/cost_per_trial","op":"add","to":0.1659,"rev":"2026-12-16T20:17:25.271926+00:00"}
+{"t":"2026-12-18T22:08:51Z","key":"4.1/fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1","model":"DeepSeek V4.1 Flash 1214","metric":"4.1/cost_per_trial","op":"change","from":0.1659,"to":0.2082,"rev":"2026-12-18T21:36:53.955708+00:00"}

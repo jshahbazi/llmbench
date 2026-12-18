@@ -33,6 +33,7 @@ models-dev,qwen3-8-max,Qwen3.8 Max,Alibaba,2026-08-03,qwen3-8-2-4t-a95b qwen3-8-
 models-dev,qwen3-8-max-preview,Qwen3.8 Max Preview,Alibaba,2026-07-19,qwen3-8-2-4t-a95b qwen3-8-max-0902 qwen3-8-max-prime
 models-dev,qwen3-max,Qwen3 Max,Alibaba,2025-09-23,qwen3-max-2025-09-23 qwen3-max-2026-01-23 qwen3-max-preview
 models-dev,seed-2-1-pro,Seed 2.1 Pro,bytedance-seed,2026-06-23,seed-2-1-pro-preview seed-2-0-pro
+models-dev,seed-character-251128,Seed Character 251128,bytedance-seed,2026-04,seed-character
 models-dev,step-3-5-flash-2603,Step 3.5 Flash 2603,StepFun (China),2026-04-02,step-3-5-flash step-3 step-3-7-flash
 models-dev,step-5,Step 5,StepFun (China),2026-12-01,step-5-preview step-2 step-3
 epoch-models,amazon-ergo,Amazon Ergo,Amazon,2026-12,amazon-ergo-1-0
@@ -120,8 +121,6 @@ epoch-models,magistral-small-1-1,Magistral Small 1.1,Mistral AI,2025-07,magistra
 epoch-models,metamath-7b-mistral-finetune,MetaMath 7B (Mistral finetune),University of Cambridge,2024-05,metamath-7b-llama-finetune metamath-70b
 epoch-models,ministral-3b,Ministral 3B,Mistral AI,2024-10,ministral-3b-2410 ministral-8b-2410 ministral-3-3b
 epoch-models,ministral-8b,Ministral 8B,Mistral AI,2024-10,ministral-8b-2410 ministral-3b-2410 ministral-3-8b
-epoch-models,mistral-5-flash-preview,Mistral 5 Flash Preview,Mistral AI,2026-12,mistral-5-flash
-epoch-models,mistral-5-nano-preview,Mistral 5 Nano Preview,Mistral AI,2026-12,mistral-5-nano
 epoch-models,mistral-large,Mistral Large,Mistral AI,2024-02,mistral-large-2402 mistral-large-2407 mistral-large-2
 epoch-models,mistral-medium,Mistral Medium,Mistral AI,2023-12,mistral-medium-2312 mistral-medium-2505 mistral-medium-3-1
 epoch-models,mistral-medium-3,Mistral Medium 3,Mistral AI,2025-05,mistral-medium-2505 mistral-medium-2312 mistral-medium-3-1

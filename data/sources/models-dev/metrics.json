@@ -175,6 +175,13 @@
   "headline": true
  },
  {
+  "id": "automationbench/v1.5",
+  "label": "AutomationBench 1.5",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "babyvision",
   "label": "BabyVision",
   "direction": "higher",
@@ -281,7 +288,7 @@
  },
  {
   "id": "claw-eval",
-  "label": "Claw-Eval",
+  "label": "Claw-eval",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -312,6 +319,13 @@
   "label": "CMT Benchmark",
   "direction": "higher",
   "unit": "percent",
+  "headline": false
+ },
+ {
+  "id": "code-arena-webdev/elo",
+  "label": "Code Arena: WebDev Elo",
+  "direction": "higher",
+  "unit": "elo",
   "headline": false
  },
  {

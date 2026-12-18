@@ -41,7 +41,6 @@ livebench,elephant-alpha,elephant-alpha,1,31,
 livebench,gpt-5.3-instant,gpt-5-3-instant,1,31,gpt-5 gpt-5-1-instant gpt-5-5-instant
 livebench,ox-alpha-max,ox-alpha-max,1,31,
 livebench,smaug-agentic,smaug-agentic,1,31,
-livebench,smaug-flash,smaug-flash,1,31,
 livebench,smaug-mini,smaug-mini,1,31,
 bfcl,Nanbeige3.5-Pro-Thinking (FC),nanbeige3-5-pro-thinking,1,29,
 livebench,smaug-nemotron-3.5-nvfp4,smaug-nemotron-3-5,3,27,

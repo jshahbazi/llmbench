@@ -142,3 +142,5 @@
 {"t":"2026-12-17T22:13:15Z","key":"microsoft/mai-code-2-flash|terminal-bench/v2.1|87e2e62b","model":"microsoft/mai-code-2-flash","metric":"terminal-bench/v2.1","op":"add","to":78.3}
 {"t":"2026-12-17T22:13:15Z","key":"microsoft/mai-code-2|deepswe/v1.1|87e2e62b","model":"microsoft/mai-code-2","metric":"deepswe/v1.1","op":"add","to":73.2}
 {"t":"2026-12-17T22:13:15Z","key":"microsoft/mai-code-2|terminal-bench/v2.1|87e2e62b","model":"microsoft/mai-code-2","metric":"terminal-bench/v2.1","op":"add","to":84.6}
+{"t":"2026-12-18T22:08:51Z","key":"google/gemini-helium|automationbench/v1.5|e452b383","model":"google/gemini-helium","metric":"automationbench/v1.5","op":"add","to":52}
+{"t":"2026-12-18T22:08:51Z","key":"google/gemini-helium|code-arena-webdev/elo|e452b383","model":"google/gemini-helium","metric":"code-arena-webdev/elo","op":"add","to":1755}

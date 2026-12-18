@@ -473,7 +473,6 @@ silent-ucb,Silent UCB,step-game,1
 simba-3-5,simba-3.5,vals,9
 skythought-t1,SkyThought-T1,mmlu-pro,1
 smaug-agentic,smaug-agentic,livebench,31
-smaug-flash,smaug-flash,livebench,31
 smaug-mini,smaug-mini,livebench,31
 smaug-nemotron-3-5,smaug-nemotron-3.5,livebench,27
 smaug-qwen2-72b-instruct,smaug-qwen2-72b-instruct,livebench,49
