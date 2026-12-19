@@ -163,6 +163,7 @@ arena,"DeepSeek-V4-Pro (High, 20260813)",deepseek-v4-pro,variant,effort:high
 arena,DeepSeek-V4-Pro Preview (High),deepseek-v4-pro-preview,variant,effort:high
 arena,DeepSeek-V4.1-Flash-20260910 (Max),deepseek-v4-1-flash,variant,effort:max; snapshot:20260910
 arena,DeepSeek-V4.1-Flash-20261017 (Max),deepseek-v4-1-flash-1017,variant,effort:max
+arena,DeepSeek-V4.1-Flash-20261214 (Max),deepseek-v4-1-flash-1214,variant,effort:max
 arena,Devstral 2,devstral-2,exact,
 arena,Devstral Medium (2507),devstral-medium-2507,exact,
 arena,Diffbot-Small-XL,diffbot-small-xl,exact,
@@ -256,6 +257,7 @@ arena,GPT-6.1 Sol (Max),gpt-6-1-sol,variant,effort:max
 arena,GPT-6.1 Terra (Max),gpt-6-1-terra,variant,effort:max
 arena,GPT-6.2 Astra (Max),gpt-6-2-astra,variant,effort:max
 arena,GPT-6.2 Sol (Max),gpt-6-2-sol,variant,effort:max
+arena,GPT-6.3 Astra (Max),gpt-6-3-astra,variant,effort:max
 arena,GPT4All 13B Snoozy,gpt4all-13b-snoozy,exact,
 arena,Gemini 1.5 Flash (001),gemini-1-5-flash-001,exact,
 arena,Gemini 1.5 Flash (002),gemini-1-5-flash-002,exact,
@@ -286,11 +288,10 @@ arena,Gemini 3.7 Flash (High),gemini-3-7-flash,variant,effort:high
 arena,Gemini 3.8 Flash (High),gemini-3-8-flash,variant,effort:high
 arena,Gemini 4 Argon (High),gemini-4-argon,variant,effort:high
 arena,Gemini 4 Carbon (High),gemini-4-carbon,variant,effort:high
-arena,Gemini 4 Hydrogen (High),gemini-4-hydrogen,variant,effort:high
 arena,Gemini 4 Hydrogen (xHigh),gemini-4-hydrogen,variant,effort:xhigh
-arena,Gemini 4 Neon (High),gemini-4-neon,variant,effort:high
 arena,Gemini 4 Neon (xHigh),gemini-4-neon,variant,effort:xhigh
 arena,Gemini Advanced (0514),gemini-advanced-0514,unlisted,snapshot:0514
+arena,Gemini Helium (xHigh),gemini-helium,variant,effort:xhigh
 arena,Gemini Pro,gemini-pro,unlisted,
 arena,Gemini Pro (Dev API),gemini-pro,unlisted,other:Dev API
 arena,Gemma 1.1 2B IT,gemma-1-1-2b,exact,
@@ -352,6 +353,7 @@ arena,Hunyuan Vision 1.5 Thinking,hunyuan-vision-1-5-thinking,exact,
 arena,Hy3,hy3,exact,
 arena,Hy3 preview,hy3-preview,exact,
 arena,Hy4,hy4,exact,
+arena,Hy4 Flash,hy4-flash,exact,
 arena,Hy4 preview,hy4-preview,exact,
 arena,INTELLECT-3,intellect-3,exact,
 arena,Inkling,inkling,exact,
@@ -406,6 +408,7 @@ arena,Llama 4 Maverick 17B 128E Instruct,llama-4-maverick,exact,
 arena,Llama 4 Scout 17B 16E Instruct,llama-4-scout,exact,
 arena,LongCat-Flash-Chat,longcat-flash-chat,exact,
 arena,LongCat-Flash-Chat Exp (2602),longcat-flash-chat-2602-exp,variant,
+arena,MAI-Code-2.1,mai-code-2-1,unlisted,
 arena,MPT 30B Chat,mpt-30b-chat,exact,
 arena,MPT 7B Chat,mpt-7b-chat,exact,
 arena,Magistral Medium (2506),magistral-medium-2506,exact,
@@ -448,7 +451,7 @@ arena,Mixtral 8x7B Instruct v0.1,mixtral-8x7b-instruct-v0-1,exact,
 arena,Molmo 2 8B,molmo-2-8b,exact,
 arena,Molmo 72B (0924),molmo-72b,exact,
 arena,Molmo 7B-D (0924),molmo-7b-d,exact,
-arena,Muse Ember (Max),muse-ember,variant,effort:max
+arena,Muse Ember 1.0 (Max),muse-ember-1-0,unlisted,effort:max
 arena,Muse Ember 1.1 (Max),muse-ember-1-1,variant,effort:max
 arena,Muse Glimmer,muse-glimmer,exact,
 arena,Muse Spark,muse-spark,exact,
@@ -546,6 +549,7 @@ arena,Reka Flash 21B (20240226),reka-flash-21b-20240226,exact,
 arena,"Reka Flash 21B (Online, 20240226)",reka-flash-21b-20240226,variant,search:search
 arena,Ring-flash-2.0,ring-flash-2-0,exact,
 arena,SOLAR 10.7B Instruct v1.0,solar-10-7b-instruct,exact,
+arena,Seed-2.2-turbo,seed-2-2-turbo,exact,
 arena,Seed2.1 Pro Preview,seed-2-1-pro-preview,exact,
 arena,SmolLM2 1.7B Instruct,smollm2-1-7b,exact,
 arena,Snowflake Arctic Instruct,snowflake-arctic-instruct,exact,

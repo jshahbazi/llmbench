@@ -334,6 +334,7 @@ magistral-medium,magistral-medium,kagi,4
 magistral-medium-latest,magistral-medium-latest,models-dev,1
 magistral-small,magistral-small,kagi llm-chess,7
 magnum-72b-v1,magnum-72b-v1,mmlu-pro,15
+mai-code-2-1,MAI-Code-2.1,arena,4
 mai-voice-2-1,MAI-Voice-2.1,vals,8
 mammoth-1,mammoth-1,vals,8
 mammoth2-7b-plus,MAmmoTH2-7B-Plus,mmlu-pro,15
@@ -364,6 +365,7 @@ mistral-small-2603,mistral-small (2603),vectara-hhem vals,18
 mistral-small-3-2-24b-it,mistral-small-3.2-24b-it,kagi,4
 mistral-small-base,Mistral-Small-base,mmlu-pro,1
 mistral-small-creative,mistral-small-creative,creative-writing-v3 creative-writing-longform,7
+muse-ember-1-0,Muse Ember 1.0,arena,56
 muse-ember-max,muse-ember-max,llm-chess,4
 muse-voice-transcribe,muse_voice_transcribe,vals,5
 muse-wonder-1-0,Muse Wonder 1.0,nyt-connections lechmazur-debate,2
