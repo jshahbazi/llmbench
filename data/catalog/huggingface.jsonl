@@ -1,5 +1,6 @@
 {"id":"acegpt-13b-chat","name":"AceGPT-13B-chat","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FreedomIntelligence/AceGPT-13B-chat","license":"apache-2.0"}
 {"id":"acegpt-7b-chat","name":"AceGPT-7B-chat","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FreedomIntelligence/AceGPT-7B-chat","license":"apache-2.0"}
+{"id":"affine-i-9b","name":"Affine-I-9B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/affine-sn120/Affine-I-9B","params_b":9.41,"license":"mit"}
 {"id":"aion-rp-llama-3-1-8b","name":"Aion-RP 1.0 (8B)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/aion-labs/Aion-RP-Llama-3.1-8B","params_b":8.03,"license":"llama3.1"}
 {"id":"ajibawa-code-13b","name":"Code-13B (ajibawa-2023)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/ajibawa-2023/Code-13B","license":"cc-by-nc-nd-4.0"}
 {"id":"ajibawa-code-33b","name":"Code-33B (ajibawa-2023)","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/ajibawa-2023/Code-33B","license":"cc-by-nc-nd-4.0"}
@@ -81,6 +82,7 @@
 {"id":"magnum-v4-72b","name":"Magnum v4 72B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/anthracite-org/magnum-v4-72b","params_b":72.71,"license":"apache-2.0"}
 {"id":"mimo-v2-5-pro-ultraspeed","name":"MiMo-V2.5-Pro-UltraSpeed","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro-FP4-DFlash","license":"mit"}
 {"id":"mimo-v2-6-flash-mopd","name":"MiMo-V2.6-Flash-MOPD","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD","license":"mit"}
+{"id":"mimo-v2-6-pro-mopd","name":"MiMo-V2.6-Pro-MOPD","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD","license":"mit"}
 {"id":"mineru2-5-2509-1-2b","name":"MinerU2.5 2509 1.2B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/opendatalab/MinerU2.5-2509-1.2B","params_b":1.16,"license":"agpl-3.0"}
 {"id":"minicpm-v-4-7-1b","name":"MiniCPM-V 4.7 1B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openbmb/MiniCPM-V-4.7-1B","params_b":1.55,"license":"apache-2.0"}
 {"id":"minicpm-v-4-7-35b-a3b","name":"MiniCPM-V 4.7 35B-A3B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B","params_b":35.21,"license":"apache-2.0"}
@@ -112,7 +114,9 @@
 {"id":"ornith-1-0-397b","name":"Ornith 1.0 397B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/deepreinforce-ai/Ornith-1.0-397B","params_b":396.8,"license":"mit"}
 {"id":"ornith-1-0-9b","name":"Ornith 1.0 9B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/deepreinforce-ai/Ornith-1.0-9B","license":"mit"}
 {"id":"ornith-1-5-122b","name":"Ornith 1.5 122B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/ornith-ai/Ornith-1.5-122B","params_b":125.09,"license":"mit"}
+{"id":"ovisocr3","name":"OvisOCR3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/ATH-MaaS/OvisOCR3","params_b":0.85,"license":"apache-2.0"}
 {"id":"paddleocr-vl","name":"PaddleOCR VL","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/PaddlePaddle/PaddleOCR-VL","params_b":0.96,"license":"apache-2.0"}
+{"id":"paddleocr-vl-1-6","name":"PaddleOCR VL 1.6","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6","params_b":0.96,"license":"apache-2.0"}
 {"id":"phi-4-multimodal-instruct","name":"Phi-4-multimodal-instruct","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/microsoft/Phi-4-multimodal-instruct","params_b":5.57,"license":"mit"}
 {"id":"phonellm-mini-alpha-2","name":"PhoneLLM Mini Alpha 2","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/pipecat-ai/phonellm-mini-alpha-2","params_b":31.58,"license":"bsd-2-clause"}
 {"id":"platolm-7b","name":"PlatoLM-7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/FreedomIntelligence/PlatoLM-7B","license":"apache-2.0"}
@@ -152,4 +156,5 @@
 {"id":"whiterabbitneo-33b-v1","name":"WhiteRabbitNeo-33B-v1","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/WhiteRabbitNeo/WhiteRabbitNeo-33B-v1","license":"deepseek"}
 {"id":"whittle-9b","name":"Whittle 9B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/literal-labs/whittle-9b","license":"literal-labs-non-production-1.0"}
 {"id":"wizardcoder-15b-v1-0","name":"WizardCoder-15B-V1.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/WizardLMTeam/WizardCoder-15B-V1.0","license":"bigscience-openrail-m"}
+{"id":"xiaomi-ocr-0","name":"Xiaomi-OCR-0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/xiaomi-research/Xiaomi-OCR-0","params_b":0.87,"license":"apache-2.0"}
 {"id":"xwincoder-34b","name":"XwinCoder-34B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/Xwin-LM/XwinCoder-34B","license":"llama2"}

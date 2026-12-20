@@ -1009,6 +1009,8 @@
 {"id":"muse-ember","name":"Muse Ember","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-11","open_weights":false}
 {"id":"muse-ember-1-1","name":"Muse Ember 1.1","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-12","open_weights":false}
 {"id":"muse-glimmer","name":"Muse Glimmer","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-08","open_weights":true,"params_b":30}
+{"id":"muse-glimmer-1-5","name":"Muse Glimmer 1.5","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-12","open_weights":true}
+{"id":"muse-glimmer-1-5-int4","name":"Muse Glimmer 1.5 INT4","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-12","open_weights":true}
 {"id":"muse-spark","name":"Muse Spark","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-04","open_weights":false}
 {"id":"muse-spark-1-1","name":"Muse Spark 1.1","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-07","open_weights":false}
 {"id":"muse-spark-1-2","name":"Muse Spark 1.2","category":"llm","origin":"epoch-models","provider":"Meta AI","released":"2026-08","open_weights":false}

@@ -75,6 +75,7 @@
 {"key":"Gemini 3.8 Flash","model":"Gemini 3.8 Flash","date":"2026-09-03","scores":{"score":"82.4%"},"extra":{"organization":"Google"}}
 {"key":"Gemini 4 Argon","model":"Gemini 4 Argon","date":"2026-11-10","scores":{"score":"91.7%"},"extra":{"organization":"Google"}}
 {"key":"Gemini 4 Carbon","model":"Gemini 4 Carbon","date":"2026-11-10","scores":{"score":"92.6%"},"extra":{"organization":"Google"}}
+{"key":"Gemini 4 Helium","model":"Gemini 4 Helium","date":"2026-12-19","scores":{"score":"92.6%"},"extra":{"organization":"Google"}}
 {"key":"Gemini 4 Hydrogen","model":"Gemini 4 Hydrogen","date":"2026-11-19","scores":{"score":"91.7%"},"extra":{"organization":"Google"}}
 {"key":"Gemini 4 Neon","model":"Gemini 4 Neon","date":"2026-11-19","scores":{"score":"94.4%"},"extra":{"organization":"Google"}}
 {"key":"Gemini-exp-1206","model":"Gemini-exp-1206","scores":{"score":"31.1%"},"extra":{"organization":"Google"}}

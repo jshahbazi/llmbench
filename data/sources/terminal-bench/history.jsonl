@@ -39,3 +39,6 @@
 {"t":"2026-12-16T21:11:54Z","key":"4.1/fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1","model":"DeepSeek V4.1 Flash 1214","metric":"4.1/accuracy","op":"add","to":56.97,"rev":"2026-12-16T20:17:25.271926+00:00"}
 {"t":"2026-12-16T21:11:54Z","key":"4.1/fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1","model":"DeepSeek V4.1 Flash 1214","metric":"4.1/cost_per_trial","op":"add","to":0.1659,"rev":"2026-12-16T20:17:25.271926+00:00"}
 {"t":"2026-12-18T22:08:51Z","key":"4.1/fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1","model":"DeepSeek V4.1 Flash 1214","metric":"4.1/cost_per_trial","op":"change","from":0.1659,"to":0.2082,"rev":"2026-12-18T21:36:53.955708+00:00"}
+{"t":"2026-12-20T05:14:44Z","key":"4.1/bf341a06-fbfb-495e-a5d4-2e7e68b67336","model":"Gemini Helium","metric":"4.1/accuracy","op":"add","to":60.61,"rev":"2026-12-20T03:08:35.83879+00:00"}
+{"t":"2026-12-20T05:14:44Z","key":"4.1/bf341a06-fbfb-495e-a5d4-2e7e68b67336","model":"Gemini Helium","metric":"4.1/cost_per_trial","op":"add","to":2.2485,"rev":"2026-12-20T03:08:35.83879+00:00"}
+{"t":"2026-12-20T05:14:44Z","key":"4.1/ac65d0af-9fd7-411a-8781-168f88c3e372","model":"Muse Spark 1.3","metric":"4.1/cost_per_trial","op":"add","to":6.0827,"rev":"2026-12-20T03:08:35.83879+00:00"}

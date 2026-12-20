@@ -1935,3 +1935,4 @@
 {"t":"2026-12-18T22:08:51Z","key":"eci|RedPajama-INCITE-7B-Base","model":"RedPajama-INCITE-7B-Base","metric":"eci","op":"change","from":"59.22","to":"58.72"}
 {"t":"2026-12-18T22:08:51Z","key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","metric":"eci","op":"change","from":"57.09","to":"56.64"}
 {"t":"2026-12-18T22:08:51Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"50.63","to":"49.95"}
+{"t":"2026-12-20T05:14:44Z","key":"mirrorcode|hy4-fp8-modal_high","model":"hy4-fp8-modal_high","metric":"mirrorcode","op":"add","to":"0.4666666666666667"}

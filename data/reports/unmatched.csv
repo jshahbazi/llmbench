@@ -36,7 +36,6 @@ vals,cohere/command-r-plus,command-r-plus,5,40,command-r-plus-04-2024 command-r-
 livebench,mistral-large-4-0,mistral-large-4-0,4,36,mistral-large-4 mistral-large-4-2610 mistral-large-2402
 vals,together/langston/nim/nvidia/llama-3.3-nemotron-super-49b-v1-42e84561,llama-3-3-nemotron-super-49b-v1-42e84561,6,35,llama-3-3-nemotron-super-49b-v1
 vals,together/langston/nim/nvidia/llama-3.3-nemotron-super-49b-v1-42e84561-thinking,llama-3-3-nemotron-super-49b-v1-42e84561-thinking,6,35,llama-3-3-nemotron-super-49b-v1
-vals,perplexity/hydra-1-flash,hydra-1-flash,2,33,
 bfcl,ToolACE-2-8B (FC),toolace-2-8b,1,31,toolace-8b
 livebench,elephant-alpha,elephant-alpha,1,31,
 livebench,gpt-5.3-instant,gpt-5-3-instant,1,31,gpt-5 gpt-5-1-instant gpt-5-5-instant
@@ -514,6 +513,7 @@ simplebench,GPT-5.6 Sol Pro (xhigh),gpt-5-6-sol-pro,1,1,gpt-5-6-sol gpt-5
 simplebench,GPT-6 Astra Pro,gpt-6-astra-pro,1,1,gpt-6-astra
 simplebench,GPT-6.2 Astra Pro,gpt-6-2-astra-pro,1,1,gpt-6-2-astra
 simplebench,Gemini 2.5 Pro (03-25),gemini-2-5-pro-03-25,1,1,gemini-2-5-pro gemini-2-5-pro-exp-03-25 gemini-2-5-pro-preview-03-25
+simplebench,Gemini 4 Helium,gemini-4-helium,1,1,gemini-exp-1114 gemini-exp-1121 gemini-exp-1206
 simplebench,Grok 2,grok-2,1,1,grok-2-0813 grok-2-1212 grok-2-mini-0813
 simplebench,Ox Alpha,ox-alpha,1,1,
 step-game,Claude 3.7 Sonnet Thinking 16K,claude-3-7-sonnet-thinking-16k,1,1,claude-3-7-sonnet-20250219 claude

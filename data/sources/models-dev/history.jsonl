@@ -144,3 +144,14 @@
 {"t":"2026-12-17T22:13:15Z","key":"microsoft/mai-code-2|terminal-bench/v2.1|87e2e62b","model":"microsoft/mai-code-2","metric":"terminal-bench/v2.1","op":"add","to":84.6}
 {"t":"2026-12-18T22:08:51Z","key":"google/gemini-helium|automationbench/v1.5|e452b383","model":"google/gemini-helium","metric":"automationbench/v1.5","op":"add","to":52}
 {"t":"2026-12-18T22:08:51Z","key":"google/gemini-helium|code-arena-webdev/elo|e452b383","model":"google/gemini-helium","metric":"code-arena-webdev/elo","op":"add","to":1755}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|gdp-pdf|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"gdp-pdf","op":"add","to":26.8}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|automationbench|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"automationbench","op":"add","to":65}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|terminal-bench-science/v0.1|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"terminal-bench-science/v0.1","op":"add","to":18.1}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|agents-last-exam/v1.1|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"agents-last-exam/v1.1","op":"add","to":39.7}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|deepsearchqa|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"deepsearchqa","op":"add","to":90.7}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|deepswe/v1.1|54e81129","model":"meta/muse-glimmer-1.5","metric":"deepswe/v1.1","op":"add","to":74.1}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|terminal-bench/v4.1|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"terminal-bench/v4.1","op":"add","to":34.9}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|osworld/v2.1|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"osworld/v2.1","op":"add","to":32.1}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|video-mme/v2|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"video-mme/v2","op":"add","to":66}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|mmmu-pro|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"mmmu-pro","op":"add","to":80}
+{"t":"2026-12-20T05:14:44Z","key":"meta/muse-glimmer-1.5|hle-diamond|c4d54b27","model":"meta/muse-glimmer-1.5","metric":"hle-diamond","op":"add","to":24.7}

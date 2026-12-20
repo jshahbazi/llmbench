@@ -2013,6 +2013,15 @@
   "description": "GPQA with tool-integrated reasoning as labelled 'w/ Tools' by the source. The source labels only 'GPQA'; Diamond identity is not inferred. Separate from all no-tool GPQA ids."
  },
  {
+  "id": "graphwalks-bfs-256k-1m",
+  "label": "GraphWalks BFS, 256K–1M tokens (F1)",
+  "direction": "higher",
+  "unit": "fraction",
+  "category": "llm",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf",
+  "description": "GraphWalks breadth-first-search problems with context lengths between 256K and 1M tokens (the 200 such problems), reporting BFS F1, as defined in Google's Gemini Helium evaluation-methodology PDF. Not the OpenAI GraphWalks <128K or >128K splits."
+ },
+ {
   "id": "gsm-plus",
   "label": "GSM-Plus",
   "direction": "higher",
@@ -5695,6 +5704,15 @@
   ]
  },
  {
+  "id": "terminal-bench-science-0-1",
+  "label": "Terminal-Bench Science 0.1 (average reward)",
+  "direction": "higher",
+  "unit": "fraction",
+  "category": "llm",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf",
+  "description": "Terminal-Bench Science version 0.1, average reward per task; harness and attempts per note. Distinct from Terminal-Bench 4.x."
+ },
+ {
   "id": "terminalbench-hard-gemma4",
   "label": "Terminal-Bench Hard",
   "direction": "higher",
@@ -6023,6 +6041,15 @@
   "category": "llm",
   "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5",
   "description": "Video-Holmes complex video reasoning accuracy."
+ },
+ {
+  "id": "videomme-v2-av-group",
+  "label": "Video-MME v2 (video and audio, group score, no tools)",
+  "direction": "higher",
+  "unit": "fraction",
+  "category": "llm",
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_model_evaluation.pdf",
+  "description": "Video-MME v2 group score without tools, with the video's audio track as input (per Google's Gemini Helium evaluation-methodology PDF). Distinct from videomme-v2-with-sub (subtitles in the prompt, no audio) and from frames-only runs."
  },
  {
   "id": "videomme-v2-with-sub",

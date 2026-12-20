@@ -36,7 +36,7 @@
  },
  {
   "id": "agents-last-exam/v1.1",
-  "label": "Agents' Last Exam 1.1",
+  "label": "Agent's Last Exam 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -288,7 +288,7 @@
  },
  {
   "id": "claw-eval",
-  "label": "Claw-eval",
+  "label": "Claw-Eval",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -718,7 +718,7 @@
   "label": "HLE-Diamond",
   "direction": "higher",
   "unit": "percent",
-  "headline": false
+  "headline": true
  },
  {
   "id": "hle-verified/1811-verified-and-revised-items",
@@ -1051,7 +1051,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU Pro",
+  "label": "MMMU-Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1506,7 +1506,7 @@
  },
  {
   "id": "swe-marathon",
-  "label": "SWE Marathon",
+  "label": "SWE-Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true

@@ -169,6 +169,7 @@ gemini-3-6-flash-medium,gemini-3.6-flash-medium,llm-chess,4
 gemini-3-8-flash-lite-tts,gemini-3.8-flash-lite-tts,vals,9
 gemini-3-8-flash-medium,gemini-3.8-flash-medium,llm-chess,4
 gemini-3-8-flash-tts,gemini-3.8-flash-tts,vals,9
+gemini-4-helium,Gemini 4 Helium,simplebench,1
 gemini-4-live,gemini-4-live,vals,9
 gemini-4-neon-medium-antigravity,gemini-4-neon-medium-antigravity,vals,8
 gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,vals,8
@@ -281,7 +282,6 @@ hunter-alpha,hunter-alpha,creative-writing-v3 creative-writing-longform,7
 hunyuan-a13b,Hunyuan-A13B,mmlu-pro,1
 hunyuan-turbos-20250313,hunyuan-turbos (20250313),livebench,74
 hunyuanturbos,HunyuanTurboS,mmlu-pro,1
-hydra-1-flash,hydra-1-flash,vals,33
 ibm-ai-agent-swe-1-0,IBM AI Agent SWE-1.0,swe-bench,1
 ibm-research-agent-101,IBM Research Agent-101,swe-bench,1
 ink-2,ink-2,vals,4

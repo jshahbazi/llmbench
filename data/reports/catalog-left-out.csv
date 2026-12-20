@@ -1,6 +1,7 @@
 source,model_id,name,provider,released,catalogue_models_like_it
 models-dev,claude-opus-4-0,Claude Opus 4 (latest),Anthropic,2025-05-22,claude-opus-4-20250514 claude-opus-4-1-20250805 claude-opus-4-5
 models-dev,claude-sonnet-4-0,Claude Sonnet 4 (latest),Anthropic,2025-05-22,claude-sonnet-4-20250514 claude-sonnet-4-5 claude-sonnet-4-6
+models-dev,coze-2-2-turbo,Coze 2.2 Turbo,bytedance-seed,2026-12-16,coze-2-2-turbo-261215
 models-dev,gemini-2-0-flash,Gemini 2.0 Flash,Google,2025-02-05,gemini-2-0-flash-001 gemini-2-0-flash-exp gemini-2-0-flash-lite-001
 models-dev,gemini-2-0-flash-lite,Gemini 2.0 Flash-Lite,Google,2025-02-25,gemini-2-0-flash-lite-001 gemini-2-0-flash-lite-preview-02-05 gemini-2-0-flash-001
 models-dev,gemini-3-1-flash-lite-preview,Gemini 3.1 Flash Lite Preview,Google,2026-03-03,gemini-3-1-flash-lite gemini-exp-1114 gemini-exp-1121
@@ -61,7 +62,7 @@ epoch-models,doubao-seed-2-0-lite,Doubao Seed 2.0 Lite,ByteDance,2026-02,doubao-
 epoch-models,doubao-seed-2-0-lite-apr-2026,Doubao Seed 2.0 Lite (Apr 2026),ByteDance,2026-04,doubao-seed-2-0-lite-260428 dou-bao
 epoch-models,doubao-seed-2-0-pro,Doubao-Seed-2.0 Pro,ByteDance,2026-02,doubao-seed-2-0-pro-260215 dou-bao doubao-seed-2-1-pro-260628
 epoch-models,doubao-seed-2-1-pro,Doubao Seed 2.1 Pro,ByteDance,2026-06,doubao-seed-2-1-pro-260628 dou-bao doubao-seed-2-0-pro-260215
-epoch-models,doubao-seed-2-1-turbo,Doubao Seed 2.1 Turbo,ByteDance,2026-06,doubao-seed-2-1-turbo-260628 dou-bao
+epoch-models,doubao-seed-2-1-turbo,Doubao Seed 2.1 Turbo,ByteDance,2026-06,doubao-seed-2-1-turbo-260628 dou-bao doubao-seed-2-2-turbo-261215
 epoch-models,doubao-seed-evolving-nov-2026,Doubao Seed Evolving (Nov 2026),ByteDance,2026-06,doubao-seed-evolving dou-bao
 epoch-models,ensemble-awd-lstm-doc-fin-5-wt2,(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2),NTT Communication Science Laboratories,2018-08,ensemble-awd-lstm-doc-fin-5-ptb
 epoch-models,ernie-4-5-vl-424b-a47b-4-5,ERNIE-4.5-VL-424B-A47B (文心大模型4.5),Baidu,2025-03,ernie-4-5-vl-424b-a47b
@@ -124,6 +125,7 @@ epoch-models,ministral-8b,Ministral 8B,Mistral AI,2024-10,ministral-8b-2410 mini
 epoch-models,mistral-large,Mistral Large,Mistral AI,2024-02,mistral-large-2402 mistral-large-2407 mistral-large-2
 epoch-models,mistral-medium,Mistral Medium,Mistral AI,2023-12,mistral-medium-2312 mistral-medium-2505 mistral-medium-3-1
 epoch-models,mistral-medium-3,Mistral Medium 3,Mistral AI,2025-05,mistral-medium-2505 mistral-medium-2312 mistral-medium-3-1
+epoch-models,muse-glimmer-1-5-int4,Muse Glimmer 1.5 INT4,Meta AI,2026-12,muse-glimmer-1-5 muse-glimmer muse-glimmer-1-5-30b
 epoch-models,nplm-brown,NPLM (Brown),University of Montreal / Université de Montréal,2003-03,nplm-ap-news
 epoch-models,o1,o1,OpenAI,2024-12,
 epoch-models,openthaigpt-v1-0-0-7b,OpenThaiGPT v1.0.0 (7B),Mahidol University,2024-04,openthaigpt-v1-0-0-13b
