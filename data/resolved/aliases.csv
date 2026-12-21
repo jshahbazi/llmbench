@@ -1486,6 +1486,9 @@ epoch,Muse Spark 1.2,muse-spark-1-2,exact,
 epoch,Muse Spark 1.3,muse-spark-1-3,exact,
 epoch,Muse Spark Open,muse-spark-open,exact,
 epoch,Muse Wonder,muse-wonder,exact,
+epoch,Muse-Glimmer-1.5-30B-GGUF_xhigh,muse-glimmer-1-5-30b,variant,effort:xhigh; quant:GGUF
+epoch,Muse-Glimmer-1.5-30B_high,muse-glimmer-1-5-30b,variant,effort:high
+epoch,Muse-Glimmer-1.5-30B_xhigh,muse-glimmer-1-5-30b,variant,effort:xhigh
 epoch,Muse-Spark-Open-816B-A42B_xhigh,muse-spark-open,variant,effort:xhigh
 epoch,Nemotron 3 Ultra,nemotron-3-ultra-550b-a55b,alias,
 epoch,Nemotron-4 15B,nemotron-4-15b,unlisted,
@@ -2891,6 +2894,8 @@ llm-chess,deepseek-r1-distill-qwen-14b@q8_0,deepseek-r1-distill-qwen-14b,variant
 llm-chess,deepseek-r1-distill-qwen-32b@q4_k_m|isol_temp06,deepseek-r1-distill-qwen-32b-q4-k-m-isol-temp06,unlisted,
 llm-chess,deepseek-v3,deepseek-v3,exact,
 llm-chess,deepseek-v3-0324,deepseek-v3-0324,exact,
+llm-chess,deepseek-v4.1-flash-1017-high,deepseek-v4-1-flash-1017,variant,effort:high
+llm-chess,deepseek-v4.1-flash-1214-high,deepseek-v4-1-flash-1214,variant,effort:high
 llm-chess,deepseek-v4.1-flash-2026-09-10-high,deepseek-v4-1-flash,variant,effort:high; snapshot:2026-09-10
 llm-chess,gemini-1.5-flash-001,gemini-1-5-flash-001,exact,
 llm-chess,gemini-1.5-pro-preview,gemini-1-5-pro,unlisted,stage:preview
@@ -3036,6 +3041,8 @@ llm-chess,minimax-m2,minimax-m2,exact,
 llm-chess,minimax.minimax-m2.1,minimax-m2-1,maker,
 llm-chess,minimax.minimax-m2.5,minimax-m2-5,maker,
 llm-chess,ministral-8b-instruct,ministral-8b-2410,variant,
+llm-chess,mistral-5-flash-high,mistral-5-flash,variant,effort:high
+llm-chess,mistral-5-nano-high,mistral-5-nano,variant,effort:high
 llm-chess,mistral-nemo-12b-instruct,mistral-nemo-12b-instruct,unlisted,
 llm-chess,mistral-small-24b-instruct@q4_k_m,mistral-small-3,variant,quant:Q4_K_M
 llm-chess,mistral-small-instruct,mistral-small-2409,variant,
@@ -4546,6 +4553,7 @@ vals,kimi/kimi-k3.1-pro,kimi-k3-1-pro,exact,
 vals,logicalintelligence/alephprover,alephprover,unlisted,
 vals,meta/muse-ember,muse-ember,exact,
 vals,meta/muse-ember-1-1,muse-ember-1-1,exact,
+vals,meta/muse-glimmer-1.5-30b,muse-glimmer-1-5-30b,exact,
 vals,meta/muse-spark-1.1,muse-spark-1-1,exact,
 vals,meta/muse-spark-open,muse-spark-open,exact,
 vals,meta/muse-wonder,muse-wonder,exact,
@@ -5411,6 +5419,7 @@ whatmodel,inkling-2-mini,inkling-2-mini,exact,
 whatmodel,inkling-2-small,inkling-2-small,exact,
 whatmodel,inkling-small,inkling-small,exact,
 whatmodel,intellect-3,intellect-3,exact,
+whatmodel,intellect-4,intellect-4,exact,
 whatmodel,internlm2-5-1-8b-chat,internlm2-5-1-8b-chat,exact,
 whatmodel,internlm2-5-20b-chat,internlm2-5-20b-chat,exact,
 whatmodel,internlm2-5-7b-chat,internlm2-5-7b-chat,exact,

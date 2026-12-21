@@ -1936,3 +1936,17 @@
 {"t":"2026-12-18T22:08:51Z","key":"eci|Dolly 2.0-12b","model":"Dolly 2.0-12b","metric":"eci","op":"change","from":"57.09","to":"56.64"}
 {"t":"2026-12-18T22:08:51Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"50.63","to":"49.95"}
 {"t":"2026-12-20T05:14:44Z","key":"mirrorcode|hy4-fp8-modal_high","model":"hy4-fp8-modal_high","metric":"mirrorcode","op":"add","to":"0.4666666666666667"}
+{"t":"2026-12-21T05:51:35Z","key":"gpqa_diamond|Muse-Glimmer-1.5-30B-GGUF_xhigh","model":"Muse-Glimmer-1.5-30B-GGUF_xhigh","metric":"gpqa_diamond","op":"add","to":"0.8901515151515151"}
+{"t":"2026-12-21T05:51:35Z","key":"gpqa_diamond|Muse-Glimmer-1.5-30B_xhigh","model":"Muse-Glimmer-1.5-30B_xhigh","metric":"gpqa_diamond","op":"add","to":"0.9027777777777778"}
+{"t":"2026-12-21T05:51:35Z","key":"frontiermath_tiers_1_3_v2|Muse-Glimmer-1.5-30B-GGUF_xhigh","model":"Muse-Glimmer-1.5-30B-GGUF_xhigh","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.6877192982456141"}
+{"t":"2026-12-21T05:51:35Z","key":"frontiermath_tiers_1_3_v2|Muse-Glimmer-1.5-30B_xhigh","model":"Muse-Glimmer-1.5-30B_xhigh","metric":"frontiermath_tiers_1_3_v2","op":"add","to":"0.7473684210526316"}
+{"t":"2026-12-21T05:51:35Z","key":"frontiermath_tier_4_v2|Muse-Glimmer-1.5-30B-GGUF_xhigh","model":"Muse-Glimmer-1.5-30B-GGUF_xhigh","metric":"frontiermath_tier_4_v2","op":"add","to":"0.43902439024390244"}
+{"t":"2026-12-21T05:51:35Z","key":"frontiermath_tier_4_v2|Muse-Glimmer-1.5-30B_xhigh","model":"Muse-Glimmer-1.5-30B_xhigh","metric":"frontiermath_tier_4_v2","op":"add","to":"0.4878048780487805"}
+{"t":"2026-12-21T05:51:35Z","key":"otis_mock_aime_2024_2025|Muse-Glimmer-1.5-30B-GGUF_xhigh","model":"Muse-Glimmer-1.5-30B-GGUF_xhigh","metric":"otis_mock_aime_2024_2025","op":"add","to":"0.9916666666666667"}
+{"t":"2026-12-21T05:51:35Z","key":"otis_mock_aime_2024_2025|Muse-Glimmer-1.5-30B_xhigh","model":"Muse-Glimmer-1.5-30B_xhigh","metric":"otis_mock_aime_2024_2025","op":"add","to":"0.9944444444444445"}
+{"t":"2026-12-21T05:51:35Z","key":"simpleqa_verified|Muse-Glimmer-1.5-30B-GGUF_xhigh","model":"Muse-Glimmer-1.5-30B-GGUF_xhigh","metric":"simpleqa_verified","op":"add","to":"0.118"}
+{"t":"2026-12-21T05:51:35Z","key":"simpleqa_verified|Muse-Glimmer-1.5-30B_xhigh","model":"Muse-Glimmer-1.5-30B_xhigh","metric":"simpleqa_verified","op":"add","to":"0.125"}
+{"t":"2026-12-21T05:51:35Z","key":"chess_puzzles|Muse-Glimmer-1.5-30B_high","model":"Muse-Glimmer-1.5-30B_high","metric":"chess_puzzles","op":"add","to":"0.35"}
+{"t":"2026-12-21T05:51:35Z","key":"mystery_game_puzzles|Muse-Glimmer-1.5-30B_high","model":"Muse-Glimmer-1.5-30B_high","metric":"mystery_game_puzzles","op":"add","to":"0.19"}
+{"t":"2026-12-21T05:51:35Z","key":"mystery_game_puzzles|Muse-Glimmer-1.5-30B_xhigh","model":"Muse-Glimmer-1.5-30B_xhigh","metric":"mystery_game_puzzles","op":"add","to":"0.17"}
+{"t":"2026-12-21T05:51:35Z","key":"furniture_assembly|Muse-Glimmer-1.5-30B-GGUF_xhigh","model":"Muse-Glimmer-1.5-30B-GGUF_xhigh","metric":"furniture_assembly","op":"add","to":"0.325"}

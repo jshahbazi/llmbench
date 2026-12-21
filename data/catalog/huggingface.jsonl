@@ -80,6 +80,7 @@
 {"id":"macaron-v1-tall","name":"Macaron V1 Tall","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/mindlab-research/Macaron-V1-Tall","params_b":35.95,"license":"mit"}
 {"id":"macaron-v1-venti","name":"Macaron V1 Venti","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/mindlab-research/Macaron-V1-Venti","params_b":753.33,"license":"mit"}
 {"id":"magnum-v4-72b","name":"Magnum v4 72B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/anthracite-org/magnum-v4-72b","params_b":72.71,"license":"apache-2.0"}
+{"id":"mechvl-4b-rl","name":"MechVL 4B RL","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaofengAlg/MechVL-4B-RL","params_b":4.83,"license":"apache-2.0"}
 {"id":"mimo-v2-5-pro-ultraspeed","name":"MiMo-V2.5-Pro-UltraSpeed","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro-FP4-DFlash","license":"mit"}
 {"id":"mimo-v2-6-flash-mopd","name":"MiMo-V2.6-Flash-MOPD","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD","license":"mit"}
 {"id":"mimo-v2-6-pro-mopd","name":"MiMo-V2.6-Pro-MOPD","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD","license":"mit"}
