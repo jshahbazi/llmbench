@@ -62,6 +62,7 @@ claude-opus-5-5-medium-opencode,claude-opus-5-5-medium-opencode,vals,8
 claude-opus-5-5-medium-pi,claude-opus-5-5-medium-pi,vals,8
 claude-opus-5-5-parallel-advanced,claude-opus-5-5-parallel-advanced,vals,5
 claude-opus-5-5-parallel-fast,claude-opus-5-5-parallel-fast,vals,5
+claude-opus-5-5-perplexity-fast,claude-opus-5-5-perplexity-fast,vals,5
 claude-opus-5-5-range,claude-opus-5-5-range,vals,10
 claude-opus-5-adaptive-thinking,claude-opus-5_adaptive Thinking,llm-chess,4
 claude-sonnet-4-5-thinking-16000,claude-sonnet-4-5_thinking_16000,llm-chess,4
@@ -174,6 +175,7 @@ gemini-4-live,gemini-4-live,vals,9
 gemini-4-neon-medium-antigravity,gemini-4-neon-medium-antigravity,vals,8
 gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,vals,8
 gemini-4-neon-medium-pi,gemini-4-neon-medium-pi,vals,8
+gemini-4-neon-xhigh-perplexity-fast,gemini-4-neon-xhigh-perplexity-fast,vals,5
 gemini-advanced-0514,Gemini Advanced (0514),arena,56
 gemini-decision-1,gemini-decision-1,vals,11
 gemini-deep-think-3,Gemini Deep Think 3,matharena,2

@@ -115,11 +115,13 @@
 {"id":"claude-opus-4-8","name":"Claude Opus 4.8","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-05","open_weights":false,"context_k":1000}
 {"id":"claude-opus-5","name":"Claude Opus 5","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-07","open_weights":false,"context_k":1000}
 {"id":"claude-opus-5-5","name":"Claude Opus 5.5","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-09","open_weights":false,"context_k":1000}
+{"id":"claude-opus-5-6","name":"Claude Opus 5.6","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-12","open_weights":false,"license":"proprietary","context_k":1000}
 {"id":"claude-sonnet-4-20250514","name":"Claude Sonnet 4","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2025-05","open_weights":false,"license":"proprietary"}
 {"id":"claude-sonnet-4-5","name":"Claude Sonnet 4.5","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2025-09","open_weights":false,"context_k":200}
 {"id":"claude-sonnet-4-6","name":"Claude Sonnet 4.6","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-02","open_weights":false,"context_k":1000}
 {"id":"claude-sonnet-5","name":"Claude Sonnet 5","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-06","open_weights":false,"context_k":1000}
 {"id":"claude-sonnet-5-5","name":"Claude Sonnet 5.5","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-09","open_weights":false,"license":"proprietary","context_k":1000}
+{"id":"claude-sonnet-5-6","name":"Claude Sonnet 5.6","category":"llm","origin":"whatmodel","provider":"Anthropic","released":"2026-12","open_weights":false,"license":"proprietary","context_k":1000}
 {"id":"coalm-405b","name":"CoALM-405B","category":"llm","origin":"whatmodel","provider":"UIUC ConvAI & Oumi (CoALM)","released":"2025-02","open_weights":true,"license":"cc-by-nc-4.0","params_b":405.85,"active_b":405.85,"model_repo":"https://huggingface.co/uiuc-convai/CoALM-405B"}
 {"id":"coalm-70b","name":"CoALM-70B","category":"llm","origin":"whatmodel","provider":"UIUC ConvAI & Oumi (CoALM)","released":"2025-02","open_weights":true,"license":"cc-by-nc-4.0","params_b":70.55,"active_b":70.55,"model_repo":"https://huggingface.co/uiuc-convai/CoALM-70B"}
 {"id":"coalm-8b","name":"CoALM-8B","category":"llm","origin":"whatmodel","provider":"UIUC ConvAI & Oumi (CoALM)","released":"2025-02","open_weights":true,"license":"cc-by-nc-4.0","params_b":8.03,"active_b":8.03,"model_repo":"https://huggingface.co/uiuc-convai/CoALM-8B"}
@@ -477,11 +479,13 @@
 {"id":"gpt-6-1-sol","name":"GPT-6.1 Sol","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-09","open_weights":false,"license":"proprietary","context_k":1050}
 {"id":"gpt-6-1-terra","name":"GPT-6.1 Terra","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-10","open_weights":false}
 {"id":"gpt-6-2-astra","name":"GPT-6.2 Astra","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-11","open_weights":false,"license":"proprietary","context_k":1050}
+{"id":"gpt-6-2-cyber","name":"GPT-6.2 Cyber (limited preview)","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-12","open_weights":false,"license":"proprietary","context_k":1050}
 {"id":"gpt-6-2-sol","name":"GPT-6.2 Sol","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-11","open_weights":false,"license":"proprietary","context_k":1050}
 {"id":"gpt-6-3-astra","name":"GPT-6.3 Astra","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-12","open_weights":false,"license":"proprietary","context_k":1050}
 {"id":"gpt-6-astra","name":"GPT-6 Astra","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-09","open_weights":false,"context_k":1050}
 {"id":"gpt-6-luna","name":"GPT-6 Luna","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-09","open_weights":false,"context_k":1050}
 {"id":"gpt-6-sol","name":"GPT-6 Sol","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-09","open_weights":false,"context_k":1050}
+{"id":"gpt-ada","name":"GPT-Ada (limited preview)","category":"llm","origin":"whatmodel","provider":"OpenAI","released":"2026-12","open_weights":false,"license":"proprietary"}
 {"id":"gpt-j-6b","name":"GPT-J 6B","category":"llm","origin":"whatmodel","provider":"EleutherAI","released":"2021-06","open_weights":true,"license":"apache-2.0","params_b":6.05,"active_b":6.05,"context_k":2.048,"model_repo":"https://huggingface.co/EleutherAI/gpt-j-6b"}
 {"id":"gpt-neo-1-3b","name":"GPT-Neo 1.3B","category":"llm","origin":"whatmodel","provider":"EleutherAI","released":"2021-03","open_weights":true,"license":"mit","params_b":1.3,"active_b":1.3,"context_k":2.048,"model_repo":"https://huggingface.co/EleutherAI/gpt-neo-1.3B"}
 {"id":"gpt-neo-125m","name":"GPT-Neo 125M","category":"llm","origin":"whatmodel","provider":"EleutherAI","released":"2021-03","open_weights":true,"license":"mit","params_b":0.125,"active_b":0.125,"context_k":2.048,"model_repo":"https://huggingface.co/EleutherAI/gpt-neo-125m"}

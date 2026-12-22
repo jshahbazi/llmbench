@@ -165,12 +165,14 @@ tau2-bench,RAFT-30B-A3B,raft-30b-a3b,1,5,
 vals,anthropic/claude-fable-5-exa,claude-fable-5-exa,1,5,claude-fable-5 claude
 vals,anthropic/claude-opus-5-5-parallel-advanced,claude-opus-5-5-parallel-advanced,1,5,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-opus-5-5-parallel-fast,claude-opus-5-5-parallel-fast,1,5,claude-opus-5-5 claude-opus-5 claude
+vals,anthropic/claude-opus-5-5-perplexity-fast,claude-opus-5-5-perplexity-fast,1,5,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-sonnet-5-range,claude-sonnet-5-range,1,5,claude-sonnet-5 claude
 vals,assemblyai/universal-3-5-pro,universal-3-5-pro,1,5,
 vals,deepgram/flux-general-en,flux-general-en,1,5,
 vals,deepgram/nova-3-streaming,nova-3-streaming,1,5,
 vals,elevenlabs/scribe_v2_realtime,scribe-v2-realtime,1,5,
 vals,google/gemini-3.5-flash-exa,gemini-3-5-flash-exa,1,5,gemini-3-5-flash gemini-exp-1114 gemini-exp-1121
+vals,google/gemini-4-neon-xhigh-perplexity-fast,gemini-4-neon-xhigh-perplexity-fast,1,5,gemini-4-neon gemini-exp-1114 gemini-exp-1121
 vals,google_cloud/chirp_3,chirp-3,1,5,
 vals,grok/grok-2-vision-1212,grok-2-vision-1212,2,5,grok-2-0813 grok-2-1212
 vals,grok/grok-4.5-exa,grok-4-5-exa,1,5,grok-4-5 grok-4-0709

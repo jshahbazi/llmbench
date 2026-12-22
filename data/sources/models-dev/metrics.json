@@ -7,6 +7,13 @@
   "headline": true
  },
  {
+  "id": "agent-last-exam",
+  "label": "Agent Last Exam",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "agentic-if-index/meta-internal",
   "label": "Agentic IF Index (Meta internal)",
   "direction": "higher",
@@ -36,7 +43,7 @@
  },
  {
   "id": "agents-last-exam/v1.1",
-  "label": "Agent's Last Exam 1.1",
+  "label": "Agents' Last Exam 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -79,6 +86,13 @@
  {
   "id": "apex-agents",
   "label": "APEX-Agents",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true
+ },
+ {
+  "id": "apex-agents-pro/public-tasks",
+  "label": "APEX-Agents Pro (public tasks)",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -196,8 +210,22 @@
   "headline": true
  },
  {
+  "id": "benchcad/v2.1",
+  "label": "BenchCAD 2.1",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "benchcad/with-tools",
   "label": "BenchCAD, with tools",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
+  "id": "biomystery",
+  "label": "BioMystery",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -232,7 +260,7 @@
  },
  {
   "id": "chartography/with-tools",
-  "label": "Chartography, with tools",
+  "label": "ChartoGraphy, with tools",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -645,10 +673,17 @@
  },
  {
   "id": "gdp-pdf",
-  "label": "GDP.pdf",
+  "label": "GDP.PDF",
   "direction": "higher",
   "unit": "percent",
   "headline": true
+ },
+ {
+  "id": "gdp-pdf-aa/v1.1",
+  "label": "GDP.pdf - AA 1.1",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
  },
  {
   "id": "gdpval",
@@ -764,7 +799,7 @@
  },
  {
   "id": "humanitys-last-exam",
-  "label": "Humanity’s Last Exam",
+  "label": "Humanity's Last Exam",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1051,7 +1086,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU-Pro",
+  "label": "MMMU Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1104,6 +1139,13 @@
   "direction": "higher",
   "unit": "percent",
   "headline": true
+ },
+ {
+  "id": "officeqa-pro/v2",
+  "label": "OfficeQA Pro 2.0",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
  },
  {
   "id": "olmocr-bench",
@@ -1218,6 +1260,13 @@
   "headline": false
  },
  {
+  "id": "owe-bench/cpu-only",
+  "label": "OWE Bench (CPU Only)",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "paperbench",
   "label": "PaperBench",
   "direction": "higher",
@@ -1232,6 +1281,13 @@
   "headline": false
  },
  {
+  "id": "perceptionbench",
+  "label": "PerceptionBench",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "perceptionbench/with-tools",
   "label": "PerceptionBench, with tools",
   "direction": "higher",
@@ -1241,6 +1297,13 @@
  {
   "id": "phybench",
   "label": "PHYBench",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
+  "id": "physical-engineerings-last-exam/29-question-dev",
+  "label": "Physical-Engineering's Last Exam (29-question dev)",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1506,7 +1569,7 @@
  },
  {
   "id": "swe-marathon",
-  "label": "SWE-Marathon",
+  "label": "SWE Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1514,6 +1577,13 @@
  {
   "id": "swe-marathon/v1.1",
   "label": "SWE-Marathon 1.1",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
+  "id": "swe-marathon/v1.2",
+  "label": "SWE-marathon 1.2",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -1530,7 +1600,7 @@
   "label": "SWE-sweep",
   "direction": "higher",
   "unit": "percent",
-  "headline": false
+  "headline": true
  },
  {
   "id": "tau2-bench-telecom",
@@ -1743,11 +1813,18 @@
   "headline": false
  },
  {
+  "id": "zerobench/main",
+  "label": "ZeroBench (main)",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": false
+ },
+ {
   "id": "zerobench/main/with-tools",
   "label": "ZeroBench (main), with tools",
   "direction": "higher",
   "unit": "percent",
-  "headline": false
+  "headline": true
  },
  {
   "id": "zerobench/with-tools",

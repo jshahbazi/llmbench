@@ -17,8 +17,10 @@
 {"key":"Claude Opus 4.8","model":"Claude Opus 4.8","date":"2026-05-29","scores":{"score":"64.8%"},"extra":{"organization":"Anthropic"}}
 {"key":"Claude Opus 5","model":"Claude Opus 5","date":"2026-07-24","scores":{"score":"80.6%"},"extra":{"organization":"Anthropic"}}
 {"key":"Claude Opus 5.5","model":"Claude Opus 5.5","date":"2026-09-24","scores":{"score":"88.4%"},"extra":{"organization":"Anthropic"}}
+{"key":"Claude Opus 5.6","model":"Claude Opus 5.6","date":"2026-12-21","scores":{"score":"93.1%"},"extra":{"organization":"Anthropic"}}
 {"key":"Claude Sonnet 5","model":"Claude Sonnet 5","date":"2026-07-09","scores":{"score":"60.6%"},"extra":{"organization":"Anthropic"}}
 {"key":"Claude Sonnet 5.5","model":"Claude Sonnet 5.5","date":"2026-10-01","scores":{"score":"75.9%"},"extra":{"organization":"Anthropic"}}
+{"key":"Claude Sonnet 5.6","model":"Claude Sonnet 5.6","date":"2026-12-21","scores":{"score":"88.9%"},"extra":{"organization":"Anthropic"}}
 {"key":"Command R+","model":"Command R+","scores":{"score":"17.4%"},"extra":{"organization":"Cohere"}}
 {"key":"DeepSeek 3.2 Speciale","model":"DeepSeek 3.2 Speciale","date":"2025-12-12","scores":{"score":"52.6%"},"extra":{"organization":"DeepSeek"}}
 {"key":"DeepSeek R1","model":"DeepSeek R1","scores":{"score":"30.9%"},"extra":{"organization":"DeepSeek"}}

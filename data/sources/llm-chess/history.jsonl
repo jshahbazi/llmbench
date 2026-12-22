@@ -83,3 +83,11 @@
 {"t":"2026-12-21T05:51:35Z","key":"o4-mini-high","model":"o4-mini-high","metric":"price_per_1000_moves","op":"change","from":"25.794226995073892","to":"25.794226995073885","rev":"1a55d2b5c682e5fd49768fae9b5313ab12781b15"}
 {"t":"2026-12-21T05:51:35Z","key":"o3-low","model":"o3-low","metric":"price_per_1000_moves","op":"change","from":"80.90531221343876","to":"80.90531221343875","rev":"1a55d2b5c682e5fd49768fae9b5313ab12781b15"}
 {"t":"2026-12-21T05:51:35Z","key":"claude-opus-4-7-high","model":"claude-opus-4-7-high","metric":"price_per_1000_moves","op":"change","from":"41.032353333333326","to":"41.03235333333334","rev":"1a55d2b5c682e5fd49768fae9b5313ab12781b15"}
+{"t":"2026-12-22T14:17:24Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"elo","op":"add","to":"1178.042","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"win_loss","op":"add","to":"0.867","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"mistakes_per_1000moves","op":"add","to":"27.943","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"price_per_1000_moves","op":"add","to":"23.33880333333333","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"elo","op":"change","from":"1284.020","to":"1272.595","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"win_loss","op":"change","from":"0.53","to":"0.443","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"mistakes_per_1000moves","op":"change","from":"12.305","to":"14.36","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"price_per_1000_moves","op":"change","from":"17.623799090909092","to":"17.90778773584906","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
