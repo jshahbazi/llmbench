@@ -35,6 +35,7 @@
 {"id":"gemma-2-9b-it-wpo-hb","name":"gemma-2-9b-it-WPO-HB","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/wzhouad/gemma-2-9b-it-WPO-HB","params_b":9.24}
 {"id":"gemma-sea-lion-v4-27b-it","name":"Gemma-SEA-LION-v4-27B-IT","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B-IT","params_b":27.43,"license":"mit"}
 {"id":"glm-4-6v-flash","name":"GLM-4.6V-Flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/zai-org/GLM-4.6V-Flash","params_b":10.29,"license":"mit"}
+{"id":"glm-5-4","name":"GLM-5.4","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/zai-org/GLM-5.4","params_b":753.99,"license":"other"}
 {"id":"gpt-oss-safeguard-120b","name":"GPT OSS Safeguard 120B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openai/gpt-oss-safeguard-120b","license":"apache-2.0"}
 {"id":"gpt-oss-safeguard-20b","name":"GPT OSS Safeguard 20B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/openai/gpt-oss-safeguard-20b","license":"apache-2.0"}
 {"id":"hermes-4-405b","name":"Hermes 4 405B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/NousResearch/Hermes-4-405B","params_b":405.85,"license":"llama3"}

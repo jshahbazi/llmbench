@@ -91,3 +91,15 @@
 {"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"win_loss","op":"change","from":"0.53","to":"0.443","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
 {"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"mistakes_per_1000moves","op":"change","from":"12.305","to":"14.36","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
 {"t":"2026-12-22T14:17:24Z","key":"deepseek-v4.1-flash-1017-high","model":"deepseek-v4.1-flash-1017-high","metric":"price_per_1000_moves","op":"change","from":"17.623799090909092","to":"17.90778773584906","rev":"d40ec8bd39cc8dd919d0f5bd5078f4a6ff5fb2df"}
+{"t":"2026-12-23T23:11:14Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"elo","op":"change","from":"1178.042","to":"1198.325","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"win_loss","op":"change","from":"0.867","to":"0.723","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"mistakes_per_1000moves","op":"change","from":"27.943","to":"24.835","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"muse-glimmer-1.5-high","model":"muse-glimmer-1.5-high","metric":"price_per_1000_moves","op":"change","from":"23.33880333333333","to":"22.37799893617021","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"deepseek-v4.1-flash-1214-max","model":"deepseek-v4.1-flash-1214-max","metric":"elo","op":"add","to":"1552.115","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"deepseek-v4.1-flash-1214-max","model":"deepseek-v4.1-flash-1214-max","metric":"win_loss","op":"add","to":"0.421","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"deepseek-v4.1-flash-1214-max","model":"deepseek-v4.1-flash-1214-max","metric":"mistakes_per_1000moves","op":"add","to":"31.328","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"deepseek-v4.1-flash-1214-max","model":"deepseek-v4.1-flash-1214-max","metric":"price_per_1000_moves","op":"add","to":"31.13114578947369","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"elo","op":"add","to":"1929.718","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"win_loss","op":"add","to":"0.542","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"mistakes_per_1000moves","op":"add","to":"0.602","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"price_per_1000_moves","op":"add","to":"16.080349444444444","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}

@@ -263,6 +263,7 @@ llm-chess,cursor_cli_composer_1,cursor-cli-composer-1,1,4,
 llm-chess,cursor_cli_composer_1.5,cursor-cli-composer-1-5,1,4,
 llm-chess,cursor_cli_composer_2,cursor-cli-composer-2,1,4,
 llm-chess,deepseek-V3.2_non-reasoning,deepseek-v3-2-non-reasoning,1,4,deepseek-v3-2 deepseek-v3-2-exp deepseek-v3
+llm-chess,deepseek-v4.1-flash-1214-max,deepseek-v4-1-flash-1214-max,1,4,deepseek-v4-1-flash-1214 deepseek-v4-1-flash deepseek-v4-1-flash-1017
 llm-chess,gemini-1.5-pro-preview,gemini-1-5-pro,1,4,gemini-1-5-pro-001 gemini-1-5-pro-002 gemini-1-5-pro-exp-0801
 llm-chess,gemini-3.5-flash-medium,gemini-3-5-flash-medium,1,4,gemini-3-5-flash gemini-exp-1114 gemini-exp-1121
 llm-chess,gemini-3.6-flash-medium,gemini-3-6-flash-medium,1,4,gemini-3-6-flash gemini-exp-1114 gemini-exp-1121

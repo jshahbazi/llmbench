@@ -454,3 +454,12 @@
 {"t":"2026-12-22T14:17:24Z","key":"v2/2026-12-16/claude-sonnet-5.6","model":"claude-sonnet-5.6","metric":"v2/2026-12-16/design","op":"add","to":84.9,"rev":"static/js/main.b846557d.js?v=1797925258"}
 {"t":"2026-12-22T14:17:24Z","key":"v2/2026-12-16/claude-sonnet-5.6","model":"claude-sonnet-5.6","metric":"v2/2026-12-16/overall","op":"add","to":82.778,"rev":"static/js/main.b846557d.js?v=1797925258"}
 {"t":"2026-12-22T14:17:24Z","key":"v2/2026-12-16/claude-sonnet-5.6","model":"claude-sonnet-5.6","metric":"v2/2026-12-16/cost_per_task","op":"add","to":2.6231,"rev":"static/js/main.b846557d.js?v=1797925258"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/long_agentic","op":"add","to":37,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/reasoning","op":"add","to":86.9,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/coding","op":"add","to":55.6,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/browser","op":"add","to":48.4,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/data_analysis","op":"add","to":77.2,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/research","op":"add","to":81.3,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/design","op":"add","to":66.3,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/overall","op":"add","to":61.183,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/cost_per_task","op":"add","to":0.1625,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
