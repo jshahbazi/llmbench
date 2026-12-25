@@ -43,7 +43,7 @@
  },
  {
   "id": "agents-last-exam/v1.1",
-  "label": "Agent's Last Exam 1.1",
+  "label": "Agents' Last Exam 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -673,7 +673,7 @@
  },
  {
   "id": "gdp-pdf",
-  "label": "GDP.pdf",
+  "label": "GDP.PDF",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1569,7 +1569,7 @@
  },
  {
   "id": "swe-marathon",
-  "label": "SWE-Marathon",
+  "label": "SWE Marathon",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1632,7 +1632,7 @@
  },
  {
   "id": "terminal-bench-science/v0.1",
-  "label": "Terminal-Bench-Science 0.1",
+  "label": "Terminal-Bench Science 0.1",
   "direction": "higher",
   "unit": "percent",
   "headline": true
