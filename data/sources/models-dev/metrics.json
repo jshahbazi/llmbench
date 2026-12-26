@@ -316,7 +316,7 @@
  },
  {
   "id": "claw-eval",
-  "label": "Claw-Eval",
+  "label": "Claw-eval",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1086,7 +1086,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU-Pro",
+  "label": "MMMU Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true

@@ -119,6 +119,8 @@ arena,Claude Opus 5 (Max),claude-opus-5,variant,effort:max
 arena,Claude Opus 5.5 (High),claude-opus-5-5,variant,effort:high
 arena,Claude Opus 5.5 (Max),claude-opus-5-5,variant,effort:max
 arena,Claude Opus 5.5 (Medium),claude-opus-5-5,variant,effort:medium
+arena,Claude Opus 5.6 (High),claude-opus-5-6,variant,effort:high
+arena,Claude Opus 5.6 (Medium),claude-opus-5-6,variant,effort:medium
 arena,Claude Sonnet 4 (20250514),claude-sonnet-4-20250514,exact,
 arena,"Claude Sonnet 4 (Thinking 32K, 20250514)",claude-sonnet-4-20250514,variant,other:Thinking 32K
 arena,Claude Sonnet 4.5 (20250929),claude-sonnet-4-5,variant,snapshot:20250929
@@ -130,6 +132,7 @@ arena,Claude Sonnet 5 (High),claude-sonnet-5,variant,effort:high
 arena,Claude Sonnet 5 (Search),claude-sonnet-5,variant,search:search
 arena,Claude Sonnet 5.5 (High),claude-sonnet-5-5,variant,effort:high
 arena,Claude Sonnet 5.5 (xHigh),claude-sonnet-5-5,variant,effort:xhigh
+arena,Claude Sonnet 5.6 (Medium),claude-sonnet-5-6,variant,effort:medium
 arena,Code Llama 34B Instruct,codellama-34b-instruct,exact,
 arena,Code Llama 70B Instruct,codellama-70b-instruct,exact,
 arena,CogVLM2 Llama3 Chat 19B,cogvlm2-llama3-chat-19b,exact,
@@ -161,7 +164,6 @@ arena,DeepSeek-V4-Flash Preview (High),deepseek-v4-flash-preview,variant,effort:
 arena,DeepSeek-V4-Pro,deepseek-v4-pro,variant,
 arena,"DeepSeek-V4-Pro (High, 20260813)",deepseek-v4-pro,variant,effort:high
 arena,DeepSeek-V4-Pro Preview (High),deepseek-v4-pro-preview,variant,effort:high
-arena,DeepSeek-V4.1-Flash-20260910 (Max),deepseek-v4-1-flash,variant,effort:max; snapshot:20260910
 arena,DeepSeek-V4.1-Flash-20261017 (Max),deepseek-v4-1-flash-1017,variant,effort:max
 arena,DeepSeek-V4.1-Flash-20261214 (Max),deepseek-v4-1-flash-1214,variant,effort:max
 arena,Devstral 2,devstral-2,exact,
@@ -375,6 +377,7 @@ arena,Kimi K2.6,kimi-k2-6,exact,
 arena,Kimi K2.7 Code,kimi-k2-7-code,exact,
 arena,Kimi K3 (Max),kimi-k3,variant,effort:max
 arena,Kimi K3.1 Pro (Max),kimi-k3-1-pro,variant,effort:max
+arena,Kimi K3.2 Flash (Max),kimi-k3-2-flash,variant,effort:max
 arena,Koala 13B,koala-13b,exact,
 arena,LLaMA 13B,llama-13b,exact,
 arena,LLaVA 1.6 34B,llava-1-6-34b,unlisted,
@@ -432,6 +435,8 @@ arena,MiniMax-M3,minimax-m3,exact,
 arena,MiniMax-M3.1-Flash,minimax-m3-1-flash,exact,
 arena,MiniMax-M4,minimax-m4,exact,
 arena,Ministral 8B (2410),ministral-8b-2410,exact,
+arena,Mistral 5 Flash (max),mistral-5-flash,variant,effort:max
+arena,Mistral 5 Nano (max),mistral-5-nano,variant,effort:max
 arena,Mistral 7B Instruct,mistral-7b-instruct,unlisted,
 arena,Mistral 7B Instruct v0.2,mistral-7b-instruct-v0-2,exact,
 arena,Mistral Large (2402),mistral-large-2402,exact,

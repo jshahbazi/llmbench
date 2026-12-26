@@ -12,6 +12,7 @@ livebench,hunyuan-turbos-20250313,hunyuan-turbos-20250313,3,74,hunyuan-turbos-20
 livebench,learnlm-1.5-pro-experimental,learnlm-1-5-pro,3,74,
 livebench,phi-3-small-128k-instruct,phi-3-small-128k-instruct,3,74,phi-3-small-8k-instruct
 vals,alibaba/qwen3-max,qwen3-max,12,74,qwen3-max-2025-09-23 qwen3-max-2026-01-23 qwen3-max-preview
+arena,Muse Ember 1.0 (Max),muse-ember-1-0,4,71,muse-ember muse-ember-1-1
 vals,ai21labs/jamba-large-1.6,jamba-large-1-6,10,68,jamba jamba-large-1-7
 vals,ai21labs/jamba-mini-1.6,jamba-mini-1-6,10,68,jamba jamba-mini-1-7
 vals,grok/grok-3-mini-fast-high-reasoning,grok-3-mini-fast-high-reasoning,10,68,grok-3-mini-beta grok-3-beta grok-3-preview-02-24
@@ -19,7 +20,6 @@ vals,grok/grok-3-mini-fast-low-reasoning,grok-3-mini-fast-low-reasoning,10,68,gr
 arena,Kimi K2 Thinking Turbo,kimi-k2-thinking-turbo,3,62,kimi-k2-thinking kimi-k2 kimi-k2-0905
 arena,Grok 4.20 Beta 1,grok-4-20-beta-1,3,59,grok-4-20 grok-4-0709
 arena,Gemini Advanced (0514),gemini-advanced-0514,2,56,gemini-exp-1114 gemini-exp-1121 gemini-exp-1206
-arena,Muse Ember 1.0 (Max),muse-ember-1-0,3,56,muse-ember muse-ember-1-1
 arena,Gemini Pro (Dev API),gemini-pro,2,54,gemini-exp-1114 gemini-exp-1121 gemini-exp-1206
 arena,Vicuna 13B,vicuna-13b,2,54,vicuna-13b-v0 vicuna-13b-v1-1 vicuna-13b-v1-3
 arena,Vicuna 33B,vicuna-33b,2,54,vicuna-33b-v1-3
