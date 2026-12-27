@@ -63,6 +63,7 @@
 {"id":"ling-3-0-flash-vl","name":"Ling 3.0 Flash VL","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.0-flash-VL","params_b":124.85,"license":"mit"}
 {"id":"ling-3-0-tiny","name":"Ling 3.0 Tiny","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.0-tiny","params_b":7.89,"license":"mit"}
 {"id":"ling-3-2-air","name":"Ling 3.2 Air","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.2-air","params_b":127.92,"license":"mit"}
+{"id":"ling-3-3-flash","name":"Ling 3.3 Flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/Ling-3.3-flash","params_b":564.47,"license":"mit"}
 {"id":"lingsante-3-1-air-vl","name":"LingSante 3.1 Air VL","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/inclusionAI/LingSante-3.1-air-VL","params_b":124.85,"license":"mit"}
 {"id":"llama-3-1-nemotron-safety-guard-8b-v3","name":"Llama 3.1 Nemotron Safety Guard 8B v3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3","params_b":8.03,"license":"nvidia-open-model-license"}
 {"id":"llama-3-8b-instruct-skillmix","name":"Llama-3-8B-Instruct-SkillMix","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/PrincetonPLI/Llama-3-8B-Instruct-SkillMix","license":"llama3"}

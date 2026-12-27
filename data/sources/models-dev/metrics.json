@@ -43,7 +43,7 @@
  },
  {
   "id": "agents-last-exam/v1.1",
-  "label": "Agents' Last Exam 1.1",
+  "label": "Agent's Last Exam 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
@@ -253,14 +253,14 @@
  },
  {
   "id": "chartography",
-  "label": "Chartography",
+  "label": "ChartoGraphy",
   "direction": "higher",
   "unit": "percent",
   "headline": true
  },
  {
   "id": "chartography/with-tools",
-  "label": "Chartography, with tools",
+  "label": "ChartoGraphy, with tools",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -316,7 +316,7 @@
  },
  {
   "id": "claw-eval",
-  "label": "Claw-eval",
+  "label": "Claw-Eval",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -673,7 +673,7 @@
  },
  {
   "id": "gdp-pdf",
-  "label": "GDP.PDF",
+  "label": "GDP.pdf",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1065,7 +1065,7 @@
  },
  {
   "id": "mls-bench-lite",
-  "label": "MLS-Bench-Lite",
+  "label": "MLS Bench Lite",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1086,7 +1086,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU Pro",
+  "label": "MMMU-Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1576,7 +1576,7 @@
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE-Marathon 1.1",
+  "label": "SWE Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false
