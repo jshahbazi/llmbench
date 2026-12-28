@@ -822,3 +822,14 @@
 {"t":"2026-12-22T14:17:24Z","key":"smallmath--level_6/mistral/mistral_5_flash_low","model":"Mistral 5 Flash Preview (low)","metric":"smallmath--level_6/cost","op":"add","to":0.0145,"rev":"matharena:1797930940000000000:59"}
 {"t":"2026-12-22T14:17:24Z","key":"smallmath--level_6/mistral/mistral_5_nano_low","model":"Mistral 5 Nano Preview (low)","metric":"smallmath--level_6/accuracy","op":"add","to":78,"rev":"matharena:1797930940000000000:59"}
 {"t":"2026-12-22T14:17:24Z","key":"smallmath--level_6/mistral/mistral_5_nano_low","model":"Mistral 5 Nano Preview (low)","metric":"smallmath--level_6/cost","op":"add","to":0.0099,"rev":"matharena:1797930940000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"leanlean--oct26/opus-56-max","model":"Claude-Opus-5.6 (max)","metric":"leanlean--oct26/score","op":"add","to":49.66,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"leanlean--oct26/opus-56-max","model":"Claude-Opus-5.6 (max)","metric":"leanlean--oct26/cost","op":"add","to":91.01,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--april/gemini/gemini-35-flash","model":"Gemini 3.5 Flash (high)","metric":"arxiv--april/accuracy","op":"change","from":52.5,"to":53.33,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--april/deepseek/deepseek_v41_flash","model":"DeepSeek-V4.1-Flash (max)","metric":"arxiv--april/accuracy","op":"change","from":45,"to":48.33,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--april/qwen/qwen3.6_35b","model":"Qwen3.6-35B","metric":"arxiv--april/accuracy","op":"change","from":33.75,"to":34.38,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--may/openai/gpt-6-sol","model":"GPT-6 Sol (max)","metric":"arxiv--may/accuracy","op":"change","from":90,"to":92.5,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--may/qwen/qwen3.6_35b","model":"Qwen3.6-35B","metric":"arxiv--may/accuracy","op":"change","from":37.5,"to":38.12,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--june/openai/gpt-56-sol","model":"GPT-5.6-Sol (max)","metric":"arxiv--june/accuracy","op":"change","from":88.54,"to":89.58,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--june/anthropic/opus_48_max","model":"Claude-Opus-4.8 (max)","metric":"arxiv--june/accuracy","op":"change","from":69.97,"to":72.05,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--june/deepseek/deepseek_v41_flash","model":"DeepSeek-V4.1-Flash (max)","metric":"arxiv--june/accuracy","op":"change","from":57.64,"to":59.72,"rev":"matharena:1798475461000000000:59"}
+{"t":"2026-12-28T22:38:31Z","key":"arxiv--june/deepseek/deepseek_v4_flash","model":"DeepSeek-v4-Flash (max)","metric":"arxiv--june/accuracy","op":"change","from":43.75,"to":44.44,"rev":"matharena:1798475461000000000:59"}

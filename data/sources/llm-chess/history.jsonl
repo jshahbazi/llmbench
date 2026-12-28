@@ -103,3 +103,11 @@
 {"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"win_loss","op":"add","to":"0.542","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
 {"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"mistakes_per_1000moves","op":"add","to":"0.602","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
 {"t":"2026-12-23T23:11:14Z","key":"gpt-6.3-astra-high","model":"gpt-6.3-astra-high","metric":"price_per_1000_moves","op":"add","to":"16.080349444444444","rev":"901bb54753b39bcacc18c0526d10c961c71c5834"}
+{"t":"2026-12-28T22:38:31Z","key":"glm-5.4-high","model":"glm-5.4-high","metric":"elo","op":"add","to":"-286.394","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"glm-5.4-high","model":"glm-5.4-high","metric":"win_loss","op":"add","to":"0.083","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"glm-5.4-high","model":"glm-5.4-high","metric":"mistakes_per_1000moves","op":"add","to":"306.966","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"glm-5.4-high","model":"glm-5.4-high","metric":"price_per_1000_moves","op":"add","to":"7.16607","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"kimi-k3.2-flash-high","model":"kimi-k3.2-flash-high","metric":"elo","op":"add","to":"230.014","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"kimi-k3.2-flash-high","model":"kimi-k3.2-flash-high","metric":"win_loss","op":"add","to":"0.351","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"kimi-k3.2-flash-high","model":"kimi-k3.2-flash-high","metric":"mistakes_per_1000moves","op":"add","to":"15.932","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}
+{"t":"2026-12-28T22:38:31Z","key":"kimi-k3.2-flash-high","model":"kimi-k3.2-flash-high","metric":"price_per_1000_moves","op":"add","to":"0.6301331914893616","rev":"26531c2d55fa765c7f7fa1ee3a446942e835fd6d"}

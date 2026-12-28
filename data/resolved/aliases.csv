@@ -1346,7 +1346,6 @@ epoch,GLM-5.2,glm-5-2,exact,
 epoch,GLM-5.3,glm-5-3,exact,
 epoch,GLM-5.3-Flash,glm-5-3-flash,exact,
 epoch,GLM-5.4,glm-5-4,exact,
-epoch,GPT-3.5 Turbo (Jan 2024),gpt-3-5-turbo-0125,variant,
 epoch,GPT-3.5 Turbo (Jun 2023),gpt-3-5-turbo-0613,variant,
 epoch,GPT-3.5 Turbo (Nov 2023),gpt-3-5-turbo-1106,variant,
 epoch,GPT-4 (Jun 2023),gpt-4-0613,variant,
@@ -2968,6 +2967,7 @@ llm-chess,gemma2-9b-it,gemma-2-9b,exact,
 llm-chess,glm-4.7-flash@q4,glm-4-7-flash,variant,quant:Q4
 llm-chess,glm-5.3-flash-high,glm-5-3-flash,variant,effort:high
 llm-chess,glm-5.3-high,glm-5-3,variant,effort:high
+llm-chess,glm-5.4-high,glm-5-4,variant,effort:high
 llm-chess,google_gemma-3-12b-it@iq4_xs,google-gemma-3-12b-it-iq4-xs,unlisted,
 llm-chess,google_gemma-3-12b-it@q8_0,gemma-3-12b,maker,quant:Q8_0
 llm-chess,google_gemma-3-27b-it@iq4_xs,google-gemma-3-27b-it-iq4-xs,unlisted,
@@ -3065,6 +3065,7 @@ llm-chess,internlm3-8b-instruct,internlm3-8b-instruct,exact,
 llm-chess,k2-think@iq4_xs,k2-think-iq4-xs,unlisted,
 llm-chess,kimi-k2-instruct,kimi-k2,exact,
 llm-chess,kimi-k2.5,kimi-k2-5,exact,
+llm-chess,kimi-k3.2-flash-high,kimi-k3-2-flash,variant,effort:high
 llm-chess,llama-2-7b-chat,llama-2-7b-chat,exact,
 llm-chess,llama-3-70b-instruct-awq,llama-3-70b,variant,quant:AWQ
 llm-chess,llama-3.1-tulu-3-8b@q8_0,llama-3-1-tulu-3-8b,variant,quant:Q8_0
