@@ -6,7 +6,7 @@ models-dev,gemini-2-0-flash,Gemini 2.0 Flash,Google,2025-02-05,gemini-2-0-flash-
 models-dev,gemini-2-0-flash-lite,Gemini 2.0 Flash-Lite,Google,2025-02-25,gemini-2-0-flash-lite-001 gemini-2-0-flash-lite-preview-02-05 gemini-2-0-flash-001
 models-dev,gemini-3-1-flash-lite-preview,Gemini 3.1 Flash Lite Preview,Google,2026-03-03,gemini-3-1-flash-lite gemini-exp-1114 gemini-exp-1121
 models-dev,gpt-3-5-turbo,GPT-3.5-turbo,OpenAI,2023-03-01,gpt-3-5-turbo-0125 gpt-3-5-turbo-0301 gpt-3-5-turbo-0613
-models-dev,gpt-4,GPT-4,OpenAI,2023-11-06,gpt-4-0314 gpt-4-0613 gpt-4o-2024-05-13
+models-dev,gpt-4,GPT-4,OpenAI,2023-03-14,gpt-4-0314 gpt-4-0613 gpt-4o-2024-05-13
 models-dev,gpt-4-turbo,GPT-4 Turbo,OpenAI,2023-11-06,gpt-4-0125-preview gpt-4-1106-preview gpt-4-turbo-2024-04-09
 models-dev,gpt-4o,GPT-4o,OpenAI,2024-05-13,gpt-4o-2024-05-13 gpt-4o-2024-08-06 gpt-4o-2024-11-20
 models-dev,gpt-4o-mini,GPT-4o mini,OpenAI,2024-07-18,gpt-4o-mini-2024-07-18 gpt-4o-2024-05-13 gpt-4o-2024-08-06

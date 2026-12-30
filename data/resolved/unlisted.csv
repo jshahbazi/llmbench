@@ -23,7 +23,7 @@ aura-2-thalia-en,aura-2-thalia-en,vals,9
 aurora-alpha,aurora-alpha,creative-writing-longform,3
 azerogpt,azerogpt,livebench mmlu-pro,65
 bert-nebulon-alpha,bert-nebulon-alpha,creative-writing-longform,3
-bison-1,bison-1,vals,11
+bison-1,bison-1,vals,14
 blackbox-ai-agent,Blackbox AI Agent,swe-bench,2
 bracket-sh,Bracket.sh,swe-bench,1
 btts-3,btts-3,vals,9
@@ -34,7 +34,7 @@ chatgpt-4o-latest-2025-02-15,chatgpt-4o-latest (2025-02-15),aider-polyglot,3
 chatgpt-4o-latest-2025-03-29,chatgpt-4o-latest (2025-03-29),aider-polyglot,3
 chatgpt-4o-latest-2025-04-25,chatgpt-4o-latest (2025-04-25),eqbench3,2
 chirp-3,chirp_3,vals,5
-classify-1,classify-1,vals,11
+classify-1,classify-1,vals,14
 claude-3-5-sonnet,Claude 3.5 Sonnet,epoch matharena creative-writing-longform llm-chess,12
 claude-3-5-sonnet-v2,claude-3-5-sonnet-v2,llm-chess,4
 claude-3-7-sonnet-thinking-10000,claude-3-7-sonnet_thinking_10000,llm-chess,4
@@ -74,10 +74,10 @@ claude-sonnet-4-6-thinking-32k,Claude Sonnet 4.6 Thinking 32K,nyt-connections,1
 claude-sonnet-4-thinking-16000,claude-sonnet-4_thinking_16000,llm-chess,4
 claude-sonnet-4-thinking-16k,Claude Sonnet 4 Thinking 16K,elimination-game step-game confabulations,6
 claude-sonnet-5-range,claude-sonnet-5-range,vals,5
-clef,clef,vals,11
-clef-2,clef-2,vals,8
+clef,clef,vals,14
+clef-2,clef-2,vals,11
 clef-flash,clef-flash,vals,8
-clef-omni,clef-omni,vals,11
+clef-omni,clef-omni,vals,14
 codart-ai,Codart AI,swe-bench,1
 codefuse-aais,CodeFuse-AAIS,swe-bench,1
 codefuse-cgm,CodeFuse-CGM,swe-bench,1
@@ -100,17 +100,18 @@ cursor-cli-composer-1-5,cursor_cli_composer_1.5,llm-chess,4
 cursor-cli-composer-2,cursor_cli_composer_2,llm-chess,4
 cypher-alpha,cypher-alpha,creative-writing-v3,4
 d1,d1,vals,8
-d1-2,d1.2,vals,11
+d1-2,d1.2,vals,14
 d1-2-ultra,d1.2-ultra,vals,11
-d1-3-ultra,d1.3-ultra,vals,11
+d1-3,d1.3,vals,8
+d1-3-ultra,d1.3-ultra,vals,14
 d1-ultra,d1-ultra,vals,8
 darkest-muse-v1,Darkest-muse-v1,creative-writing-v3,4
 dars-agent,DARS Agent,swe-bench,1
-decider-flash-v1-2,decider-flash-v1.2,vals,11
-decider-flash-v1-3,decider-flash-v1.3,vals,11
+decider-flash-v1-2,decider-flash-v1.2,vals,14
+decider-flash-v1-3,decider-flash-v1.3,vals,14
 decider-v1-1-27b,decider-v1.1-27b,vals,8
-decider-v1-2,decider-v1.2,vals,11
-decider-v1-3,decider-v1.3,vals,11
+decider-v1-2,decider-v1.2,vals,14
+decider-v1-3,decider-v1.3,vals,14
 deepseek-chat,deepseek-chat,epoch,2
 deepseek-chat-v2-5,DeepSeek Chat V2.5,aider-polyglot mmlu-pro,18
 deepseek-chat-v3,DeepSeek Chat V3,aider-polyglot kagi,7
@@ -132,7 +133,7 @@ distyl-buttonagent,Distyl ButtonAgent,tau2-bench,4
 dracarys-72b-instruct,dracarys-72b-instruct,livebench,49
 dracarys2-llama-3-1-70b-instruct,dracarys2-llama-3.1-70b-instruct,livebench,99
 drex-max,drex-max,vals,11
-drex-max-v2,drex-max-v2,vals,8
+drex-max-v2,drex-max-v2,vals,11
 drex-v1-5,drex-v1.5,vals,11
 drex-v2-0,drex-v2.0,vals,11
 echo-ego-v2-14b,ECHO_Ego_v2_14B,mmlu-pro,15
@@ -178,7 +179,8 @@ gemini-4-neon-medium-opencode,gemini-4-neon-medium-opencode,vals,8
 gemini-4-neon-medium-pi,gemini-4-neon-medium-pi,vals,8
 gemini-4-neon-xhigh-perplexity-fast,gemini-4-neon-xhigh-perplexity-fast,vals,5
 gemini-advanced-0514,Gemini Advanced (0514),arena,56
-gemini-decision-1,gemini-decision-1,vals,11
+gemini-decision-1,gemini-decision-1,vals,14
+gemini-decision-2,gemini-decision-2,vals,8
 gemini-deep-think-3,Gemini Deep Think 3,matharena,2
 gemini-flash-2-0,gemini-flash 2.0,kagi,4
 gemini-imo-deep-think,Gemini IMO Deep Think,matharena,1
@@ -271,10 +273,11 @@ grok-4-heavy-web-app,grok-4-heavy-web-app,epoch,1
 grok-tts,grok-tts,vals,9
 grok-voice-transcribe-1-0,grok-voice-transcribe-1.0,vals,5
 grok-voice-transcribe-2-0,grok-voice-transcribe-2.0,vals,5
-groundhog-1,groundhog-1,vals,11
+groundhog-1,groundhog-1,vals,14
 gru-2024-08-11,Gru (2024-08-11),swe-bench,1
 gru-2024-08-24,Gru (2024-08-24),swe-bench,1
 gru-2024-12-08,Gru (2024-12-08),swe-bench,2
+guardian-1-decider,guardian-1-decider,vals,8
 healer-alpha,healer-alpha,creative-writing-longform,3
 hemmingway-1,Hemmingway-1,creative-writing-v3 creative-writing-longform,7
 higgs-llama-3-70b,Higgs-Llama-3-70B,mmlu-pro,15
@@ -299,8 +302,9 @@ inworld-tts-2,inworld-tts-2,vals,9
 isoform,Isoform,swe-bench,2
 jamba-large-1-6,jamba-large-1.6,vals,68
 jamba-mini-1-6,jamba-mini-1.6,vals,68
-jev-1-13-0,jev-1.13.0,vals,11
-jev-1-14,jev-1.14,vals,11
+jev-1-13-0,jev-1.13.0,vals,14
+jev-1-14,jev-1.14,vals,14
+jev-1-16,jev-1.16,vals,8
 joey-1,joey-1,vals,8
 joycode-plus-claude-4-sonnet-plus-gpt-4-1,JoyCode + Claude 4 Sonnet + GPT-4.1,swe-bench,1
 junie-cli-plus-claude-opus-4-6-plus-gemini-3-flash-preview-plus-gemini-3-1-pro-preview-plus-gpt-5-3-codex,Junie CLI + claude-opus-4-6 + gemini-3-flash-preview + gemini-3.1-pro-preview + gpt-5.3-codex,terminal-bench,1
@@ -374,7 +378,7 @@ muse-voice-transcribe,muse_voice_transcribe,vals,5
 muse-wonder-1-0,Muse Wonder 1.0,nyt-connections lechmazur-debate,2
 nanbeige3-5-pro-thinking,Nanbeige3.5-Pro Thinking,bfcl,29
 nebius-ai-qwen-2-5-72b-generator-plus-llama-3-1-70b-critic,Nebius AI Qwen 2.5 72B Generator + LLama 3.1 70B Critic,swe-bench,1
-nemotron-3-5-decision-8b,nemotron-3.5-decision-8b,vals,8
+nemotron-3-5-decision-8b,nemotron-3.5-decision-8b,vals,11
 nemotron-3-nano,nemotron-3-nano,llm-chess,4
 nemotron-3-nano-30b-a3b-base,Nemotron-3-Nano-30B-A3B-Base,mmlu-pro,1
 nemotron-4-15b,Nemotron-4 15B,epoch,1
@@ -430,7 +434,7 @@ qwen-3-5-397b,qwen-3-5-397b,kagi,4
 qwen-3-coder,qwen-3-coder,kagi,4
 qwen-3-max-thinking,Qwen 3 Max Thinking,nyt-connections elimination-game step-game mmlu-pro,5
 qwen-audio-3-1-tts-plus,qwen-audio-3.1-tts-plus,vals,9
-qwen-decision-model,qwen-decision-model,vals,11
+qwen-decision-model,qwen-decision-model,vals,14
 qwen-max,qwen-max,llm-chess,4
 qwen-plus,qwen-plus,llm-chess,4
 qwen-plus-2025-04-28,qwen-plus (2025-04-28),epoch,1
@@ -457,10 +461,12 @@ rag-plus-swe-llama-13b,RAG + SWE-Llama 13B,swe-bench,3
 refact-ai-agent,Refact.ai Agent,swe-bench,2
 refact-ai-agent-plus-claude-4-sonnet-plus-o4-mini,Refact.ai Agent + Claude 4 Sonnet + o4-mini,swe-bench,1
 reflection-llama-3-1-70b,Reflection-Llama-3.1-70B,mmlu-pro,15
+reflex,reflex,vals,8
 reka-3,Reka 3,mmlu-pro,1
 resonant-1,resonant-1,vals,5
 ring-mini-2-0,ring-mini-2.0,llm-chess,3
 rrd2-5-9b,RRD2.5-9B,mmlu-pro,15
+sage2,sage2,vals,8
 salesforce-ai-research-sage,Salesforce AI Research SAGE,swe-bench,3
 scribe-v2-realtime,scribe_v2_realtime,vals,5
 seed-thinking-v1-5,Seed-Thinking-v1.5,mmlu-pro,1

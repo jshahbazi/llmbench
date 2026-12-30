@@ -761,6 +761,7 @@
 {"id":"kimi-k2-thinking","name":"Kimi K2 Thinking","category":"llm","origin":"epoch-models","provider":"Moonshot","released":"2025-11","open_weights":true,"params_b":1000}
 {"id":"kimi-k3","name":"Kimi K3","category":"llm","origin":"epoch-models","provider":"Moonshot","released":"2026-07","open_weights":true,"params_b":2800}
 {"id":"kimi-k3-1-pro","name":"Kimi K3.1 Pro","category":"llm","origin":"epoch-models","provider":"Moonshot","released":"2026-10","open_weights":true,"params_b":2800}
+{"id":"kimi-k3-2-flash","name":"Kimi K3.2 Flash","category":"llm","origin":"epoch-models","provider":"Moonshot","released":"2026-12","open_weights":false}
 {"id":"kimi-linear","name":"Kimi Linear","category":"llm","origin":"epoch-models","provider":"Moonshot","released":"2025-10","open_weights":true,"params_b":48}
 {"id":"kimi-vl","name":"Kimi-VL","category":"llm","origin":"epoch-models","provider":"Moonshot","released":"2025-06","params_b":16}
 {"id":"kn-lm","name":"KN-LM","category":"llm","origin":"epoch-models","provider":"Google","released":"2007-06","params_b":21}

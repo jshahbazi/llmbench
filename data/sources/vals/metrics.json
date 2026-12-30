@@ -4524,8 +4524,45 @@
   "description": "Can AI help people navigate SNAP benefits?. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
  },
  {
-  "id": "rctbench/cost_per_test",
+  "id": "rctbench-v1/cost_per_test",
   "label": "RollerCoasterTycoonBench cost per test ($)",
+  "direction": "lower",
+  "unit": "USD",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/rctbench-v1",
+  "description": "Average cost of one test, in US dollars, as Vals measured it."
+ },
+ {
+  "id": "rctbench-v1/latency",
+  "label": "RollerCoasterTycoonBench time per test (s)",
+  "direction": "lower",
+  "unit": "seconds",
+  "headline": false,
+  "tags": [
+   "agents"
+  ],
+  "url": "https://www.vals.ai/benchmarks/rctbench-v1",
+  "description": "Average time to complete one test, in seconds, as Vals measured it."
+ },
+ {
+  "id": "rctbench-v1/overall",
+  "label": "RollerCoasterTycoonBench",
+  "direction": "higher",
+  "unit": "percent",
+  "headline": true,
+  "tags": [
+   "agents"
+  ],
+  "family": "vals-rctbench",
+  "url": "https://www.vals.ai/benchmarks/rctbench-v1",
+  "description": "Can a decision model run a theme park? Each model manages a RollerCoaster Tycoon 2 park for three in-game years. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
+ },
+ {
+  "id": "rctbench/cost_per_test",
+  "label": "RollerCoasterTycoonBench v1.1 cost per test ($)",
   "direction": "lower",
   "unit": "USD",
   "headline": false,
@@ -4537,7 +4574,7 @@
  },
  {
   "id": "rctbench/latency",
-  "label": "RollerCoasterTycoonBench time per test (s)",
+  "label": "RollerCoasterTycoonBench v1.1 time per test (s)",
   "direction": "lower",
   "unit": "seconds",
   "headline": false,
@@ -4549,7 +4586,7 @@
  },
  {
   "id": "rctbench/overall",
-  "label": "RollerCoasterTycoonBench",
+  "label": "RollerCoasterTycoonBench v1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": true,
@@ -4558,7 +4595,7 @@
   ],
   "family": "vals-rctbench",
   "url": "https://www.vals.ai/benchmarks/rctbench",
-  "description": "Can a decision model run a theme park? Each model manages a RollerCoaster Tycoon 2 park for three in-game years. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
+  "description": "Decision models run Forest Frontiers for three in-game years, approving or cancelling each park change. Run by Vals AI. The interval is ±1.96 standard errors as Vals reports them."
  },
  {
   "id": "sage/cost_per_test",

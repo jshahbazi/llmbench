@@ -463,3 +463,12 @@
 {"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/design","op":"add","to":66.3,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
 {"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/overall","op":"add","to":61.183,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
 {"t":"2026-12-23T23:11:14Z","key":"v2/2026-12-16/muse-glimmer-1.5","model":"muse-glimmer-1.5","metric":"v2/2026-12-16/cost_per_task","op":"add","to":0.1625,"rev":"static/js/main.0fbe8384.js?v=1797972770"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/long_agentic","op":"add","to":38.7,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/reasoning","op":"add","to":90.1,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/coding","op":"add","to":71.8,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/browser","op":"add","to":72.1,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/data_analysis","op":"add","to":80.2,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/research","op":"add","to":92.6,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/design","op":"add","to":75.2,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/overall","op":"add","to":70.322,"rev":"static/js/main.588c6e20.js?v=1798604896"}
+{"t":"2026-12-30T06:45:03Z","key":"v2/2026-12-16/kimi-k3.2-flash","model":"kimi-k3.2-flash","metric":"v2/2026-12-16/cost_per_task","op":"add","to":0.18,"rev":"static/js/main.588c6e20.js?v=1798604896"}
