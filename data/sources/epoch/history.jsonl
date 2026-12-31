@@ -3082,3 +3082,5 @@
 {"t":"2026-12-30T06:45:03Z","key":"eci|Qwen-1_8B","model":"Qwen-1_8B","metric":"eci","op":"change","from":"53.65","to":"52.81"}
 {"t":"2026-12-30T06:45:03Z","key":"eci|Cerebras-GPT-13B","model":"Cerebras-GPT-13B","metric":"eci","op":"change","from":"49.51","to":"48.52"}
 {"t":"2026-12-30T06:45:03Z","key":"eci|Gemini 2.5 Flash (Sep 2025)","model":"Gemini 2.5 Flash (Sep 2025)","metric":"eci","op":"remove","from":"141.91"}
+{"t":"2026-12-31T06:43:15Z","key":"spireclimb|claude-opus-5-6_max","model":"claude-opus-5-6_max","metric":"spireclimb","op":"add","to":"0.32833333333333337"}
+{"t":"2026-12-31T06:43:15Z","key":"spireclimb|claude-fable-5-2_max","model":"claude-fable-5-2_max","metric":"spireclimb","op":"change","from":"0.16166666666666668","to":"0.175"}

@@ -253,14 +253,14 @@
  },
  {
   "id": "chartography",
-  "label": "ChartoGraphy",
+  "label": "Chartography",
   "direction": "higher",
   "unit": "percent",
   "headline": true
  },
  {
   "id": "chartography/with-tools",
-  "label": "ChartoGraphy, with tools",
+  "label": "Chartography, with tools",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -673,7 +673,7 @@
  },
  {
   "id": "gdp-pdf",
-  "label": "GDP.pdf",
+  "label": "GDP.PDF",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1086,7 +1086,7 @@
  },
  {
   "id": "mmmu-pro",
-  "label": "MMMU Pro",
+  "label": "MMMU-Pro",
   "direction": "higher",
   "unit": "percent",
   "headline": true
@@ -1576,7 +1576,7 @@
  },
  {
   "id": "swe-marathon/v1.1",
-  "label": "SWE Marathon 1.1",
+  "label": "SWE-Marathon 1.1",
   "direction": "higher",
   "unit": "percent",
   "headline": false

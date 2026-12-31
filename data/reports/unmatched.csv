@@ -94,6 +94,7 @@ mmlu-pro,SmolLM-360M,smollm-360m,1,15,smollm2-360m
 mmlu-pro,Staring-7B,staring-7b,1,15,
 mmlu-pro,azerogpt,azerogpt,1,15,
 mmlu-pro,magnum-72b-v1,magnum-72b-v1,1,15,
+tau2-bench,EH1.0 v4.1Flash,eh1-0-v4-1flash,3,15,
 vals,mistralai/mistral-small-2603,mistral-small-2603,3,15,mistral-small-2402 mistral-small-2409 mistral-small-3
 vals,decision/bison-1,bison-1,3,14,
 vals,decision/classify-1,classify-1,3,14,
@@ -167,7 +168,9 @@ vals,openai/gpt-6.2-sol-medium-pi,gpt-6-2-sol-medium-pi,1,8,gpt-6-2-sol
 vals,cohere/command-r,command-r,1,7,command-r-03-2024 command-r-08-2024 command-r7b-12-2024
 vals,google/gemini-1.0-pro-002,gemini-1-0-pro-002,1,7,gemini-1-0-pro-001 gemini-exp-1114 gemini-exp-1121
 swe-bench,Qwen 2.5,qwen-2-5,5,5,qwen-max-2025-01-25 qwen2-5-3b qwen2-5-7b
+tau2-bench,EH1.0,eh1-0,1,5,
 tau2-bench,RAFT-30B-A3B,raft-30b-a3b,1,5,
+tau2-bench,rapidchat,rapidchat,1,5,
 vals,anthropic/claude-fable-5-exa,claude-fable-5-exa,1,5,claude-fable-5 claude
 vals,anthropic/claude-opus-5-5-parallel-advanced,claude-opus-5-5-parallel-advanced,1,5,claude-opus-5-5 claude-opus-5 claude
 vals,anthropic/claude-opus-5-5-parallel-fast,claude-opus-5-5-parallel-fast,1,5,claude-opus-5-5 claude-opus-5 claude
@@ -365,7 +368,6 @@ llm-chess,qwen3-14b@iq4_xs-thinking,qwen3-14b-iq4-xs-thinking,1,3,qwen3-14b
 llm-chess,ring-mini-2.0@q8_0,ring-mini-2-0,1,3,
 swe-bench,Amazon Q Developer Agent (v20240430-dev),amazon-q-developer-agent,3,3,amazon-q-developer
 swe-bench,Amazon Q Developer Agent (v20240719-dev),amazon-q-developer-agent,3,3,amazon-q-developer
-swe-bench,Honeycomb,honeycomb,3,3,
 swe-bench,RAG + ChatGPT 3.5,rag-plus-chatgpt-3-5,3,3,
 swe-bench,RAG + SWE-Llama 13B,rag-plus-swe-llama-13b,3,3,
 swe-bench,SWE-Llama,swe-llama,3,3,
@@ -421,9 +423,7 @@ swe-bench,Amazon Q Developer Agent (v20250405-dev),amazon-q-developer-agent,2,2,
 swe-bench,AppMap Navie v2,appmap-navie-v2,2,2,
 swe-bench,Blackbox AI Agent,blackbox-ai-agent,2,2,
 swe-bench,Bytedance MarsCode Agent,bytedance-marscode-agent,2,2,
-swe-bench,Globant Code Fixer Agent,globant-code-fixer-agent,2,2,
 swe-bench,Gru(2024-12-08),gru-2024-12-08,2,2,grus
-swe-bench,Isoform,isoform,2,2,
 swe-bench,MCTS-Refine-7B,mcts-refine-7b,2,2,
 swe-bench,Nemotron-CORTEXA,nemotron-cortexa,2,2,
 swe-bench,OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022),openhands-plus-codeact-v2-1-claude-3-5-sonnet-20241022,2,2,
@@ -554,16 +554,13 @@ swe-bench,ACoder,acoder,1,1,codex
 swe-bench,AIGCode Infant-Coder(2024-08-30),aigcode-infant-coder-2024-08-30,1,1,
 swe-bench,Aider + GPT 4o & Claude 3 Opus,aider-plus-gpt-4o-claude-3-opus,1,1,
 swe-bench,Alibaba Lingma Agent,alibaba-lingma-agent,1,1,
-swe-bench,Artemis Agent v1 (2024-11-20),artemis-agent-v1-2024-11-20,1,1,
 swe-bench,Atlassian Rovo Dev (2025-06-05),atlassian-rovo-dev-2025-06-05,1,1,
 swe-bench,Atlassian Rovo Dev (2025-09-02),atlassian-rovo-dev-2025-09-02,1,1,
 swe-bench,Augment Agent v0,augment-agent-v0,1,1,
 swe-bench,Augment Agent v1,augment-agent-v1,1,1,
-swe-bench,Bracket.sh,bracket-sh,1,1,
 swe-bench,Codart AI,codart-ai,1,1,
 swe-bench,CodeFuse-AAIS,codefuse-aais,1,1,
 swe-bench,CodeFuse-CGM,codefuse-cgm,1,1,
-swe-bench,CodeStory Aide + Mixed Models,codestory-aide-plus-mixed-models,1,1,
 swe-bench,Codev,codev,1,1,codex codex-1
 swe-bench,Composio SWE-Kit (2024-10-25),composio-swe-kit-2024-10-25,1,1,
 swe-bench,Composio SWE-Kit (2024-10-30),composio-swe-kit-2024-10-30,1,1,
@@ -575,11 +572,14 @@ swe-bench,ExpeRepair-v1.0,experepair-v1-0,1,1,
 swe-bench,ExpeRepair-v1.0 + Claude 4 Sonnet,experepair-v1-0-plus-claude-4-sonnet,1,1,
 swe-bench,FrogBoss-32B-2510,frogboss-32b-2510,1,1,
 swe-bench,FrogMini-14B-2510,frogmini-14b-2510,1,1,
+swe-bench,Globant Code Fixer Agent,globant-code-fixer-agent,1,1,
 swe-bench,Google Jules + Gemini 2.0 Flash (v20241212-experimental),google-jules-plus-gemini-2-0-flash-v20241212-experimental,1,1,
 swe-bench,Gru(2024-08-11),gru-2024-08-11,1,1,grus
 swe-bench,Gru(2024-08-24),gru-2024-08-24,1,1,grus
+swe-bench,Honeycomb,honeycomb,1,1,
 swe-bench,IBM AI Agent SWE-1.0 (with open LLMs),ibm-ai-agent-swe-1-0,1,1,
 swe-bench,IBM Research Agent-101,ibm-research-agent-101,1,1,
+swe-bench,Isoform,isoform,1,1,
 swe-bench,JoyCode + Claude 4 Sonnet + GPT-4.1,joycode-plus-claude-4-sonnet-plus-gpt-4-1,1,1,
 swe-bench,Lingma Agent + Lingma SWE-GPT 72b (v0918),lingma-agent-plus-lingma-swe-gpt-72b-v0918,1,1,
 swe-bench,Lingma Agent + Lingma SWE-GPT 72b (v0925),lingma-agent-plus-lingma-swe-gpt-72b-v0925,1,1,
@@ -589,6 +589,7 @@ swe-bench,Llama3-SWE-RL-70B,llama3-swe-rl-70b,1,1,
 swe-bench,Nebius AI Qwen 2.5 72B Generator + LLama 3.1 70B Critic,nebius-ai-qwen-2-5-72b-generator-plus-llama-3-1-70b-critic,1,1,
 swe-bench,OpenHands,openhands,1,1,openhands-lm-32b-v0-1
 swe-bench,OpenHands + 4x Scaled (2024-02-03),openhands-plus-4x-scaled-2024-02-03,1,1,
+swe-bench,OpenHands + Claude Opus 4.5,openhands-plus-claude-opus-4-5,1,1,
 swe-bench,PatchPilot + Co-PatcheR,patchpilot-plus-co-patcher,1,1,
 swe-bench,Qodo Command,qodo-command,1,1,
 swe-bench,Refact.ai Agent + Claude 4 Sonnet + o4-mini,refact-ai-agent-plus-claude-4-sonnet-plus-o4-mini,1,1,
@@ -614,8 +615,6 @@ swe-bench,mistralai/Devstral-Small-2505,devstral-small-2505,1,1,devstral-small-2
 swe-bench,nFactorial (2024-10-01),nfactorial-2024-10-01,1,1,
 swe-bench,nFactorial (2024-10-07),nfactorial-2024-10-07,1,1,
 swe-bench,nFactorial (2024-10-30),nfactorial-2024-10-30,1,1,
-swe-bench,nFactorial (2024-11-05),nfactorial-2024-11-05,1,1,
-swe-bench,ugaiforge,ugaiforge,1,1,
 terminal-bench,Abacus AI Desktop + claude-haiku-4-5 + gemini-3-pro-preview,abacus-ai-desktop-plus-claude-haiku-4-5-plus-gemini-3-pro-preview,1,1,
 terminal-bench,Junie CLI + claude-opus-4-6 + gemini-3-flash-preview + gemini-3.1-pro-preview + gpt-5.3-codex,junie-cli-plus-claude-opus-4-6-plus-gemini-3-flash-preview-plus-gemini-3-1-pro-preview-plus-gpt-5-3-codex,1,1,
 terminal-bench,LemonHarness + gemini-3.1-pro-preview + gpt-3.5-codex,lemonharness-plus-gemini-3-1-pro-preview-plus-gpt-3-5-codex,1,1,

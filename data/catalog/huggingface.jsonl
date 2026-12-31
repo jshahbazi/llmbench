@@ -135,6 +135,7 @@
 {"id":"skyfall-36b-v2","name":"Skyfall 36B V2","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/TheDrummer/Skyfall-36B-v2","params_b":36.91,"license":"other"}
 {"id":"smaug-flash","name":"Smaug Flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/abacusai/Smaug-Flash","license":"mit"}
 {"id":"snorkel-mistral-pairrm-dpo","name":"Snorkel-Mistral-PairRM-DPO","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/snorkelai/Snorkel-Mistral-PairRM-DPO","license":"apache-2.0"}
+{"id":"sov-omni-1-mini","name":"SOV-Omni-1-Mini","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini","params_b":31.39,"license":"apache-2.0"}
 {"id":"speechless-code-mistral-7b-v1-0","name":"speechless-code-mistral-7b-v1.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/uukuguy/speechless-code-mistral-7b-v1.0","license":"apache-2.0"}
 {"id":"speechless-codellama-34b-v2-0","name":"speechless-codellama-34b-v2.0","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/uukuguy/speechless-codellama-34b-v2.0","license":"llama2"}
 {"id":"speechless-coder-ds-6-7b","name":"speechless-coder-ds-6.7b","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/uukuguy/speechless-coder-ds-6.7b","license":"apache-2.0"}
@@ -149,6 +150,7 @@
 {"id":"trinity-nano-preview","name":"Trinity Nano Preview","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/arcee-ai/Trinity-Nano-Preview","params_b":6.12,"license":"openmdw-1.1"}
 {"id":"trurl-2-13b-academic","name":"Trurl 2 13B Academic","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/Voicelab/trurl-2-13b-academic"}
 {"id":"ui-tars-1-5-7b","name":"UI-TARS 1.5 7B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B","params_b":8.29,"license":"apache-2.0"}
+{"id":"ultramarine-1-5-flash","name":"Ultramarine 1.5 Flash","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/paperinstruments/Ultramarine-1.5-Flash-LoRA","license":"apache-2.0"}
 {"id":"unslopnemo-12b","name":"UnslopNemo 12B","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/TheDrummer/UnslopNemo-12B-v4.1","params_b":12.25}
 {"id":"vicuna-13b-v1-3","name":"Vicuna 13B v1.3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-13b-v1.3"}
 {"id":"vicuna-7b-v1-3","name":"Vicuna 7B v1.3","category":"llm","origin":"huggingface","model_repo":"https://huggingface.co/lmsys/vicuna-7b-v1.3"}

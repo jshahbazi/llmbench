@@ -12,7 +12,6 @@ amazon-web-search-agent,Amazon-Web-Search-Agent,arena,1
 anubis-70b-v1-1,anubis-70b-v1.1,kagi,4
 appmap-navie-v2,AppMap Navie v2,swe-bench,2
 arcee-trinity-large-thinking,Arcee Trinity Large Thinking,nyt-connections lechmazur-generalization lechmazur-sycophancy,5
-artemis-agent-v1-2024-11-20,Artemis Agent v1 (2024-11-20),swe-bench,1
 assemblyai-tts-1,assemblyai-tts-1,vals,9
 astra-for-law,astra-for-law,vals,122
 atlassian-rovo-dev-2025-06-05,Atlassian Rovo Dev (2025-06-05),swe-bench,1
@@ -25,7 +24,6 @@ azerogpt,azerogpt,livebench mmlu-pro,65
 bert-nebulon-alpha,bert-nebulon-alpha,creative-writing-longform,3
 bison-1,bison-1,vals,14
 blackbox-ai-agent,Blackbox AI Agent,swe-bench,2
-bracket-sh,Bracket.sh,swe-bench,1
 btts-3,btts-3,vals,9
 bytedance-marscode-agent,Bytedance MarsCode Agent,swe-bench,2
 chat-bison-32k-002,chat-bison-32k@002,llm-chess,3
@@ -81,7 +79,6 @@ clef-omni,clef-omni,vals,14
 codart-ai,Codart AI,swe-bench,1
 codefuse-aais,CodeFuse-AAIS,swe-bench,1
 codefuse-cgm,CodeFuse-CGM,swe-bench,1
-codestory-aide-plus-mixed-models,CodeStory Aide + Mixed Models,swe-bench,1
 codev,Codev,swe-bench,1
 cogito-v2-preview-deepseek-671b,cogito-v2-preview-deepseek-671b,kagi,4
 cogito-v2-preview-llama-4-scout,cogito-v2-preview-llama-4-scout,kagi,4
@@ -137,6 +134,8 @@ drex-max-v2,drex-max-v2,vals,11
 drex-v1-5,drex-v1.5,vals,11
 drex-v2-0,drex-v2.0,vals,11
 echo-ego-v2-14b,ECHO_Ego_v2_14B,mmlu-pro,15
+eh1-0,EH1.0,tau2-bench,5
+eh1-0-v4-1flash,EH1.0 v4.1Flash,tau2-bench,15
 elephant-1,elephant-1,vals,8
 elephant-alpha,elephant-alpha,livebench,31
 eleven-v4,eleven_v4,vals,9
@@ -200,7 +199,7 @@ general-reasoner-7b,General-Reasoner-7B,mmlu-pro,1
 glm-4-6-exacto,glm-4.6:exacto,kagi,4
 glm-4-9b,GLM-4-9B,mmlu-pro,15
 glm-legal,glm-legal,vals,79
-globant-code-fixer-agent,Globant Code Fixer Agent,swe-bench,2
+globant-code-fixer-agent,Globant Code Fixer Agent,swe-bench,1
 goedel-prover-v3,Goedel-Prover-V3,matharena,2
 google-gemma-3-12b-it-iq4-xs,google_gemma-3-12b-it@iq4_xs,llm-chess,3
 google-gemma-3-27b-it-iq4-xs,google_gemma-3-27b-it@iq4_xs,llm-chess,3
@@ -281,7 +280,7 @@ guardian-1-decider,guardian-1-decider,vals,8
 healer-alpha,healer-alpha,creative-writing-longform,3
 hemmingway-1,Hemmingway-1,creative-writing-v3 creative-writing-longform,7
 higgs-llama-3-70b,Higgs-Llama-3-70B,mmlu-pro,15
-honeycomb,Honeycomb,swe-bench,3
+honeycomb,Honeycomb,swe-bench,1
 horizon,horizon,creative-writing-v3,4
 horizon-alpha,horizon-alpha,eqbench3 creative-writing-v3 creative-writing-longform,9
 hunter-alpha,hunter-alpha,creative-writing-v3 creative-writing-longform,7
@@ -299,7 +298,7 @@ internmath-20b-plus,InternMath-20B-Plus,mmlu-pro,15
 internmath-7b-plus,InternMath-7B-Plus,mmlu-pro,15
 inworld-stt-1,inworld-stt-1,vals,5
 inworld-tts-2,inworld-tts-2,vals,9
-isoform,Isoform,swe-bench,2
+isoform,Isoform,swe-bench,1
 jamba-large-1-6,jamba-large-1.6,vals,68
 jamba-mini-1-6,jamba-mini-1.6,vals,68
 jev-1-13-0,jev-1.13.0,vals,14
@@ -391,7 +390,6 @@ neo-7b-instruct,Neo-7B-Instruct,mmlu-pro,15
 nfactorial-2024-10-01,nFactorial (2024-10-01),swe-bench,1
 nfactorial-2024-10-07,nFactorial (2024-10-07),swe-bench,1
 nfactorial-2024-10-30,nFactorial (2024-10-30),swe-bench,1
-nfactorial-2024-11-05,nFactorial (2024-11-05),swe-bench,1
 non-deepseek-r1-t03-mini41-t10-mini41-t03,non-deepseek-r1-t03_mini41-t10_mini41-t03,llm-chess,4
 non-gemini-25pro-t03-mini41-t00-mini41-t03,non-gemini-25pro-t03_mini41-t00_mini41-t03,llm-chess,4
 nova-3-streaming,nova-3-streaming,vals,5
@@ -407,6 +405,7 @@ openassistant-pythia-12b,OpenAssistant Pythia 12B,arena,40
 openchat-3-5-8b,OpenChat-3.5-8B,mmlu-pro,15
 openhands,OpenHands,swe-bench,1
 openhands-plus-4x-scaled-2024-02-03,OpenHands + 4x Scaled (2024-02-03),swe-bench,1
+openhands-plus-claude-opus-4-5,OpenHands + Claude Opus 4.5,swe-bench,1
 openhands-plus-codeact-v2-1-claude-3-5-sonnet-20241022,OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022),swe-bench,2
 optimus-alpha,Optimus Alpha,aider-polyglot creative-writing-v3,7
 ox-alpha,Ox Alpha,simplebench creative-writing-v3 creative-writing-longform,8
@@ -458,6 +457,7 @@ qwq-32b-plus-qwen-2-5-coder-instruct,QwQ-32B + Qwen 2.5 Coder Instruct,aider-pol
 raft-30b-a3b,RAFT-30B-A3B,tau2-bench,5
 rag-plus-chatgpt-3-5,RAG + ChatGPT 3.5,swe-bench,3
 rag-plus-swe-llama-13b,RAG + SWE-Llama 13B,swe-bench,3
+rapidchat,rapidchat,tau2-bench,5
 refact-ai-agent,Refact.ai Agent,swe-bench,2
 refact-ai-agent-plus-claude-4-sonnet-plus-o4-mini,Refact.ai Agent + Claude 4 Sonnet + o4-mini,swe-bench,1
 reflection-llama-3-1-70b,Reflection-Llama-3.1-70B,mmlu-pro,15
@@ -519,7 +519,6 @@ tools-plus-claude-3-7-sonnet-2025-02-24,Tools + Claude 3.7 Sonnet (2025-02-24),s
 trae,TRAE,swe-bench,1
 trae-plus-claude-sonnet-4-plus-opus-4-plus-sonnet-3-7-plus-gemini-2-5-pro,TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro,swe-bench,1
 trae-plus-doubao-seed-code,TRAE + Doubao-Seed-Code,swe-bench,1
-ugaiforge,ugaiforge,swe-bench,1
 universal-3-5-pro,universal-3-5-pro,vals,5
 universal-language-model,universal-language-model,vals,4
 valkyrie-49b-v1,valkyrie-49b-v1,kagi,4
