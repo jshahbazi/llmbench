@@ -636,6 +636,7 @@
 {"id":"grok-4-6","name":"Grok 4.6","category":"llm","origin":"epoch-models","provider":"xAI","released":"2026-08","open_weights":false,"params_b":1500}
 {"id":"grok-4-7","name":"Grok 4.7","category":"llm","origin":"epoch-models","provider":"xAI","released":"2026-09","open_weights":false,"params_b":2100}
 {"id":"grok-4-fast","name":"Grok 4 Fast","category":"llm","origin":"epoch-models","provider":"xAI","released":"2025-09","open_weights":false}
+{"id":"grok-5","name":"Grok 5","category":"llm","origin":"epoch-models","provider":"xAI","released":"2026-12","open_weights":false,"params_b":1800}
 {"id":"grok-build-0-1","name":"Grok Build 0.1","category":"llm","origin":"epoch-models","provider":"xAI","released":"2026-05","open_weights":false}
 {"id":"grok-code-fast-1","name":"Grok Code Fast 1","category":"llm","origin":"epoch-models","provider":"xAI","released":"2025-08","open_weights":false}
 {"id":"grok-voice-3-0","name":"Grok Voice 3.0","category":"llm","origin":"epoch-models","provider":"xAI","released":"2026-10","open_weights":false}

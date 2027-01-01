@@ -78,6 +78,7 @@ clef-flash,clef-flash,vals,8
 clef-omni,clef-omni,vals,14
 codart-ai,Codart AI,swe-bench,1
 codefuse-aais,CodeFuse-AAIS,swe-bench,1
+codefuse-agent,CodeFuse-Agent,swe-bench,1
 codefuse-cgm,CodeFuse-CGM,swe-bench,1
 codev,Codev,swe-bench,1
 cogito-v2-preview-deepseek-671b,cogito-v2-preview-deepseek-671b,kagi,4
@@ -92,6 +93,7 @@ composio-swe-kit-2024-10-25,Composio SWE-Kit (2024-10-25),swe-bench,1
 composio-swe-kit-2024-10-30,Composio SWE-Kit (2024-10-30),swe-bench,1
 composio-swekit-plus-claude-3-5-sonnet-2024-10-16,Composio SWEkit + Claude 3.5 Sonnet (2024-10-16),swe-bench,1
 copilot-fusion,Copilot Fusion,terminal-bench,2
+corethink-agent-v1-0,CoreThink Agent v1.0,swe-bench,1
 cursor-cli-composer-1,cursor_cli_composer_1,llm-chess,4
 cursor-cli-composer-1-5,cursor_cli_composer_1.5,llm-chess,4
 cursor-cli-composer-2,cursor_cli_composer_2,llm-chess,4
@@ -309,6 +311,7 @@ joycode-plus-claude-4-sonnet-plus-gpt-4-1,JoyCode + Claude 4 Sonnet + GPT-4.1,sw
 junie-cli-plus-claude-opus-4-6-plus-gemini-3-flash-preview-plus-gemini-3-1-pro-preview-plus-gpt-5-3-codex,Junie CLI + claude-opus-4-6 + gemini-3-flash-preview + gemini-3.1-pro-preview + gpt-5.3-codex,terminal-bench,1
 k2-5-1t-a32b,K2.5-1T-A32B,mmlu-pro,1
 k2-think-iq4-xs,k2-think@iq4_xs,llm-chess,4
+kat-coder,KAT-Coder,swe-bench,1
 kimi-k2-5-thinking,Kimi K2.5 Thinking,nyt-connections lechmazur-writing lechmazur-debate lechmazur-generalization,6
 kimi-k2-thinking-64k,Kimi K2 Thinking 64K,elimination-game step-game,3
 kimi-k2-thinking-turbo,Kimi K2 Thinking Turbo,epoch arena,64
@@ -435,7 +438,7 @@ qwen-3-max-thinking,Qwen 3 Max Thinking,nyt-connections elimination-game step-ga
 qwen-audio-3-1-tts-plus,qwen-audio-3.1-tts-plus,vals,9
 qwen-decision-model,qwen-decision-model,vals,14
 qwen-max,qwen-max,llm-chess,4
-qwen-plus,qwen-plus,llm-chess,4
+qwen-plus,qwen-plus,swe-bench llm-chess,5
 qwen-plus-2025-04-28,qwen-plus (2025-04-28),epoch,1
 qwen-plus-2025-07-28,qwen-plus (2025-07-28),kagi,4
 qwen-qwq,Qwen QwQ,step-game,1
@@ -493,8 +496,10 @@ solar-decide,solar-decide,vals,8
 solar-decide-flash,solar-decide-flash,vals,8
 solver-2024-09-12,Solver (2024-09-12),swe-bench,2
 solver-2024-10-28,Solver (2024-10-28),swe-bench,1
+solvin,Solvin,swe-bench,1
 sonic-3-6,sonic-3.6,vals,9
 sonoma-sky-alpha,sonoma-sky-alpha,creative-writing-longform,3
+sortie-dogs-v0-12-24,Sortie-dogs v0.12.24,swe-bench,1
 space-bunny-alpha,space-bunny-alpha,creative-writing-v3,4
 speech-2-8-hd,speech-2.8-hd,vals,9
 speech-2-8-turbo,speech-2.8-turbo,vals,9

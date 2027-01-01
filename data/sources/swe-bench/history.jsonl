@@ -50,3 +50,25 @@
 {"t":"2026-12-31T06:43:15Z","key":"verified/20250720_mini-v0.0.0_gpt-4.1-mini-2025-04-14","model":"gpt-4.1-mini-20250414","metric":"verified/bash-only","op":"remove","from":23.94,"rev":"c3073ea38f0785791dc1d4a9864cf73c2c0bd023"}
 {"t":"2026-12-31T06:43:15Z","key":"verified/20250720_mini-v0.0.0_gpt-4.1-mini-2025-04-14","model":"gpt-4.1-mini-20250414","metric":"verified/bash-only-cost","op":"remove","from":0.4352,"rev":"c3073ea38f0785791dc1d4a9864cf73c2c0bd023"}
 {"t":"2026-12-31T06:43:15Z","key":"verified/20250924_artemis_agent_v2","model":"claude-sonnet-4-20250514","metric":"verified/agents","op":"remove","from":57,"rev":"c3073ea38f0785791dc1d4a9864cf73c2c0bd023"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20260327_Lingxi_v2_minimax-m2.5","model":"minimax-m2.5","metric":"verified/agents","op":"add","to":81.2,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20251029_InfCode","model":"claude-sonnet-4.5","metric":"verified/agents","op":"add","to":79.4,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20250916_KAT-Coder","model":"KAT-Coder","metric":"verified/agents","op":"add","to":76.4,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20260206_miniswebench_qwen3codernext","model":"qwen3-coder-next","metric":"verified/bash-only","op":"add","to":68.6,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20260326_kozuchi-mini-swe-agent_qwen3.5-27b","model":"qwen/qwen3.5-27b","metric":"verified/agents","op":"add","to":66,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20250930_tingly_qwen_plus","model":"qwen-plus","metric":"verified/agents","op":"add","to":60.8,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20260331_harmonyagent_gpt-oss-20b-high","model":"gpt-oss-20b","metric":"verified/agents","op":"add","to":60.4,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20260331_harmonyagent_gpt-oss-20b-medium","model":"gpt-oss-20b","metric":"verified/agents","op":"add","to":53.2,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20260902_DaxyBrain_claude-fable-5-1","model":"claude-fable-5-1","metric":"lite/agents","op":"add","to":88.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20260913_harness9_kimi-k3","model":"moonshotai/kimi-k3","metric":"lite/agents","op":"add","to":88.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20260908_aiwork_code_opus48","model":"claude-opus-4-8","metric":"lite/agents","op":"add","to":74.33,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20261223_solvin_lite","model":"Solvin (Gemini 4 Hydrogen + Neon Consult)","metric":"lite/agents","op":"add","to":73,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20261020_yuki_deepseek-flash-1017","model":"deepseek/deepseek-flash","metric":"lite/agents","op":"add","to":72,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20261126_repoagent","model":"glm-5.3-flash","metric":"lite/agents","op":"add","to":65.33,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20250914_CorethinkAgent","model":"CoreThink Agent v1.0","metric":"lite/agents","op":"add","to":62.33,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20251204_codefuse_agent_claude45","model":"CodeFuse-Agent","metric":"lite/agents","op":"add","to":61.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20250929_Siada_claude-4-sonnet","model":"claude-sonnet-4-20250514","metric":"lite/agents","op":"add","to":60.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20260923_Daemon","model":"deepseek/deepseek-chat","metric":"lite/agents","op":"add","to":57.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20260929_sortie-dogs-luna-max","model":"Sortie-dogs v0.12.24 (GPT-6 Luna Fast Workers)","metric":"lite/agents","op":"add","to":56.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"lite/20251009_MAYA_claude-sonnet-4-5-20250929","model":"claude-sonnet-4-5-20250929","metric":"lite/agents","op":"add","to":51.67,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high","model":"gpt-5.2-2025-12-11","metric":"verified/bash-only","op":"remove","from":71.8,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
+{"t":"2027-01-01T07:09:50Z","key":"verified/20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high","model":"gpt-5.2-2025-12-11","metric":"verified/bash-only-cost","op":"remove","from":0.5203,"rev":"eed71c11634ab3930de526d28347cb555350e854"}
